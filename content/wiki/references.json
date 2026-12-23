@@ -425,5 +425,54 @@
     "year": "2021",
     "doi": "10.34133/2021/9802673",
     "url": "https://doi.org/10.34133/2021/9802673"
+  },
+  "shlivinski2018": {
+    "citation": "A. Shlivinski, Y. Hadad, \"Beyond the Bode-Fano Bound: Wideband Impedance Matching for Short Pulses Using Temporal Switching of Transmission-Line Parameters\", Phys. Rev. Lett., vol. 121, pp. 204301, 2018.",
+    "authors": "A. Shlivinski, Y. Hadad",
+    "year": "2018",
+    "doi": "10.1103/physrevlett.121.204301",
+    "url": "https://doi.org/10.1103/physrevlett.121.204301"
+  },
+  "wheeler1947": {
+    "citation": "H. A. Wheeler, \"Fundamental Limitations of Small Antennas\", Proc. IRE, vol. 35, no. 12, pp. 1479-1484, 1947.",
+    "authors": "H. A. Wheeler",
+    "year": "1947",
+    "doi": "10.1109/jrproc.1947.226199",
+    "url": "https://doi.org/10.1109/jrproc.1947.226199"
+  },
+  "mclean1996": {
+    "citation": "J. S. McLean, \"A re-examination of the fundamental limits on the radiation Q of electrically small antennas\", IEEE Trans. Antennas Propagat., vol. 44, pp. 672-676, 1996.",
+    "authors": "J. S. McLean",
+    "year": "1996",
+    "doi": "10.1109/8.496253",
+    "url": "https://doi.org/10.1109/8.496253"
+  },
+  "yaghjian2005": {
+    "citation": "A. D. Yaghjian, S. R. Best, \"Impedance, bandwidth, and Q of antennas\", IEEE Trans. Antennas Propagat., vol. 53, no. 4, pp. 1298-1324, 2005.",
+    "authors": "A. D. Yaghjian, S. R. Best",
+    "year": "2005",
+    "doi": "10.1109/tap.2005.844443",
+    "url": "https://doi.org/10.1109/tap.2005.844443"
+  },
+  "gustafsson2015": {
+    "citation": "M. Gustafsson, B. L. G. Jonsson, \"Antenna Q and Stored Energy Expressed in the Fields, Currents, and Input Impedance\", IEEE Trans. Antennas Propagat., vol. 63, no. 1, pp. 240-249, 2015.",
+    "authors": "M. Gustafsson, B. L. G. Jonsson",
+    "year": "2015",
+    "doi": "10.1109/tap.2014.2368111",
+    "url": "https://doi.org/10.1109/tap.2014.2368111"
+  },
+  "hessel1965": {
+    "citation": "A. Hessel, A. A. Oliner, \"A New Theory of Wood's Anomalies on Optical Gratings\", Appl. Opt., vol. 4, no. 10, pp. 1275-1297, 1965.",
+    "authors": "A. Hessel, A. A. Oliner",
+    "year": "1965",
+    "doi": "10.1364/ao.4.001275",
+    "url": "https://doi.org/10.1364/ao.4.001275"
+  },
+  "mittra1988": {
+    "citation": "R. Mittra, C. H. Chan, T. Cwik, \"Techniques for Analyzing Frequency Selective Surfaces—A Review\", Proc. IEEE, vol. 76, no. 12, pp. 1593-1615, 1988.",
+    "authors": "R. Mittra, C. H. Chan, T. Cwik",
+    "year": "1988",
+    "doi": "10.1109/5.16352",
+    "url": "https://doi.org/10.1109/5.16352"
   }
 }
