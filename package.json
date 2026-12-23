@@ -1,0 +1,14 @@
+{
+  "name": "metapedia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MetaPedia — Open Theoretical Encyclopedia of Metasurface Physics, Synthesis & Fundamental Limits",
+  "scripts": {
+    "build": "node scripts/build-wiki.mjs",
+    "check": "node scripts/build-wiki.mjs --check"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

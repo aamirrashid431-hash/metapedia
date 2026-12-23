@@ -1,0 +1,429 @@
+{
+  "wang2023": {
+    "citation": "B. Wang, C. Xu, G. Duan, W. Xu, et al. \"Review of Broadband Metamaterial Absorbers: From Principles, Design Strategies, and Tunable Properties to Functional Applications\", Adv Funct Materials, vol. 33, pp. 2213818, 2023.",
+    "authors": "B. Wang, C. Xu, G. Duan, W. Xu, et al.",
+    "year": "2023",
+    "doi": "10.1002/adfm.202213818",
+    "url": "https://doi.org/10.1002/adfm.202213818"
+  },
+  "so2023": {
+    "citation": "S. So, J. Mun, J. Park, J. Rho, \"Revisiting the Design Strategies for Metasurfaces: Fundamental Physics, Optimization, and Beyond\", Advanced Materials, vol. 35, pp. 2206399, 2023.",
+    "authors": "S. So, J. Mun, J. Park, J. Rho",
+    "year": "2023",
+    "doi": "10.1002/adma.202206399",
+    "url": "https://doi.org/10.1002/adma.202206399"
+  },
+  "khaliq2023": {
+    "citation": "H. Khaliq, A. Nauman, J. Lee, H. Kim, \"Recent Progress on Plasmonic and Dielectric Chiral Metasurfaces: Fundamentals, Design Strategies, and Implementation\", Advanced Optical Materials, vol. 11, pp. 2300644, 2023.",
+    "authors": "H. Khaliq, A. Nauman, J. Lee, H. Kim",
+    "year": "2023",
+    "doi": "10.1002/adom.202300644",
+    "url": "https://doi.org/10.1002/adom.202300644"
+  },
+  "overvig2022": {
+    "citation": "A. Overvig, A. Alù, \"Diffractive Nonlocal Metasurfaces\", Laser &amp;amp; Photonics Reviews, vol. 16, pp. 2100633, 2022.",
+    "authors": "A. Overvig, A. Alù",
+    "year": "2022",
+    "doi": "10.1002/lpor.202100633",
+    "url": "https://doi.org/10.1002/lpor.202100633"
+  },
+  "fano1950": {
+    "citation": "R. Fano, \"Theoretical limitations on the broadband matching of arbitrary impedances\", Journal of the Franklin Institute, vol. 249, pp. 57-83, 1950.",
+    "authors": "R. Fano",
+    "year": "1950",
+    "doi": "10.1016/0016-0032(50)90006-8",
+    "url": "https://doi.org/10.1016/0016-0032(50)90006-8"
+  },
+  "snoek1948": {
+    "citation": "J. Snoek, \"Dispersion and absorption in magnetic ferrites at frequencies above one Mc/s\", Physica, vol. 14, pp. 207-217, 1948.",
+    "authors": "J. Snoek",
+    "year": "1948",
+    "doi": "10.1016/0031-8914(48)90038-x",
+    "url": "https://doi.org/10.1016/0031-8914(48)90038-x"
+  },
+  "yang2025": {
+    "citation": "J. YANG, Y. LI, D. YI, M. LI, et al. \"Review of progress in microwave electromagnetic stealth metasurfaces\", Chinese Journal of Aeronautics, vol. 38, pp. 103711, 2025.",
+    "authors": "J. YANG, Y. LI, D. YI, M. LI, et al.",
+    "year": "2025",
+    "doi": "10.1016/j.cja.2025.103711",
+    "url": "https://doi.org/10.1016/j.cja.2025.103711"
+  },
+  "raissi2019": {
+    "citation": "M. Raissi, P. Perdikaris, G. Karniadakis, \"Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations\", Journal of Computational Physics, vol. 378, pp. 686-707, 2019.",
+    "authors": "M. Raissi, P. Perdikaris, G. Karniadakis",
+    "year": "2019",
+    "doi": "10.1016/j.jcp.2018.10.045",
+    "url": "https://doi.org/10.1016/j.jcp.2018.10.045"
+  },
+  "glybovski2016": {
+    "citation": "S. Glybovski, S. Tretyakov, P. Belov, Y. Kivshar, et al. \"Metasurfaces: From microwaves to visible\", Physics Reports, vol. 634, pp. 1-72, 2016.",
+    "authors": "S. Glybovski, S. Tretyakov, P. Belov, Y. Kivshar, et al.",
+    "year": "2016",
+    "doi": "10.1016/j.physrep.2016.04.004",
+    "url": "https://doi.org/10.1016/j.physrep.2016.04.004"
+  },
+  "abdelraouf2022": {
+    "citation": "O. Abdelraouf, Z. Wang, H. Liu, Z. Dong, et al. \"Recent Advances in Tunable Metasurfaces: Materials, Design, and Applications\", ACS Nano, vol. 16, pp. 13339-13369, 2022.",
+    "authors": "O. Abdelraouf, Z. Wang, H. Liu, Z. Dong, et al.",
+    "year": "2022",
+    "doi": "10.1021/acsnano.2c04628",
+    "url": "https://doi.org/10.1021/acsnano.2c04628"
+  },
+  "li2022inv": {
+    "citation": "Z. Li, R. Pestourie, Z. Lin, S. Johnson, et al. \"Empowering Metasurfaces with Inverse Design: Principles and Applications\", ACS Photonics, vol. 9, pp. 2178-2192, 2022.",
+    "authors": "Z. Li, R. Pestourie, Z. Lin, S. Johnson, et al.",
+    "year": "2022",
+    "doi": "10.1021/acsphotonics.1c01850",
+    "url": "https://doi.org/10.1021/acsphotonics.1c01850"
+  },
+  "kuznetsov2024": {
+    "citation": "A. Kuznetsov, M. Brongersma, J. Yao, M. Chen, et al. \"Roadmap for Optical Metasurfaces\", ACS Photonics, vol. 11, pp. 816-865, 2024.",
+    "authors": "A. Kuznetsov, M. Brongersma, J. Yao, M. Chen, et al.",
+    "year": "2024",
+    "doi": "10.1021/acsphotonics.3c00457",
+    "url": "https://doi.org/10.1021/acsphotonics.3c00457"
+  },
+  "cui2014": {
+    "citation": "T. Cui, M. Qi, X. Wan, J. Zhao, et al. \"Coding metamaterials, digital metamaterials and programmable metamaterials\", Light Sci Appl, vol. 3, pp. e218-e218, 2014.",
+    "authors": "T. Cui, M. Qi, X. Wan, J. Zhao, et al.",
+    "year": "2014",
+    "doi": "10.1038/lsa.2014.99",
+    "url": "https://doi.org/10.1038/lsa.2014.99"
+  },
+  "hsu2016": {
+    "citation": "C. Hsu, B. Zhen, A. Stone, J. Joannopoulos, et al. \"Bound states in the continuum\", Nat Rev Mater, vol. 1, pp. 16048, 2016.",
+    "authors": "C. Hsu, B. Zhen, A. Stone, J. Joannopoulos, et al.",
+    "year": "2016",
+    "doi": "10.1038/natrevmats.2016.48",
+    "url": "https://doi.org/10.1038/natrevmats.2016.48"
+  },
+  "miroshnichenko2015": {
+    "citation": "A. Miroshnichenko, A. Evlyukhin, Y. Yu, R. Bakker, et al. \"Nonradiating anapole modes in dielectric nanoparticles\", Nat Commun, vol. 6, pp. 8069, 2015.",
+    "authors": "A. Miroshnichenko, A. Evlyukhin, Y. Yu, R. Bakker, et al.",
+    "year": "2015",
+    "doi": "10.1038/ncomms9069",
+    "url": "https://doi.org/10.1038/ncomms9069"
+  },
+  "ji2023": {
+    "citation": "W. Ji, J. Chang, H. Xu, J. Gao, et al. \"Recent advances in metasurface design and quantum optics applications with machine learning, physics-informed neural networks, and topology optimization methods\", Light Sci Appl, vol. 12, pp. 169, 2023.",
+    "authors": "W. Ji, J. Chang, H. Xu, J. Gao, et al.",
+    "year": "2023",
+    "doi": "10.1038/s41377-023-01218-y",
+    "url": "https://doi.org/10.1038/s41377-023-01218-y"
+  },
+  "zhang2018": {
+    "citation": "L. Zhang, X. Chen, S. Liu, Q. Zhang, et al. \"Space-time-coding digital metasurfaces\", Nat Commun, vol. 9, pp. 4334, 2018.",
+    "authors": "L. Zhang, X. Chen, S. Liu, Q. Zhang, et al.",
+    "year": "2018",
+    "doi": "10.1038/s41467-018-06802-0",
+    "url": "https://doi.org/10.1038/s41467-018-06802-0"
+  },
+  "chen2020natrev": {
+    "citation": "W. Chen, A. Zhu, F. Capasso, \"Flat optics with dispersion-engineered metasurfaces\", Nat Rev Mater, vol. 5, pp. 604-620, 2020.",
+    "authors": "W. Chen, A. Zhu, F. Capasso",
+    "year": "2020",
+    "doi": "10.1038/s41578-020-0203-3",
+    "url": "https://doi.org/10.1038/s41578-020-0203-3"
+  },
+  "rashid2022": {
+    "citation": "M. Amin, A. Fida, A. Rashid, O. Siddiqui, et al. \"Anti-reflecting metasurface for broadband polarization independent absorption at Ku band frequencies\", Sci Rep, vol. 12, pp. 20073, 2022.",
+    "authors": "M. Amin, A. Fida, A. Rashid, O. Siddiqui, et al.",
+    "year": "2022",
+    "doi": "10.1038/s41598-022-24691-8",
+    "url": "https://doi.org/10.1038/s41598-022-24691-8"
+  },
+  "brongersma2025": {
+    "citation": "M. Brongersma, R. Pala, H. Altug, F. Capasso, et al. \"The second optical metasurface revolution: moving from science to technology\", Nat Rev Electr Eng, vol. 2, pp. 125-143, 2025.",
+    "authors": "M. Brongersma, R. Pala, H. Altug, F. Capasso, et al.",
+    "year": "2025",
+    "doi": "10.1038/s44287-024-00136-4",
+    "url": "https://doi.org/10.1038/s44287-024-00136-4"
+  },
+  "chu1948": {
+    "citation": "L. Chu, \"Physical Limitations of Omni-Directional Antennas\", Journal of Applied Physics, vol. 19, pp. 1163-1175, 1948.",
+    "authors": "L. Chu",
+    "year": "1948",
+    "doi": "10.1063/1.1715038",
+    "url": "https://doi.org/10.1063/1.1715038"
+  },
+  "gustafsson2007": {
+    "citation": "M. Gustafsson, C. Sohl, G. Kristensson, \"Physical limitations on antennas of arbitrary shape\", Proc. R. Soc. A. vol. 463, pp. 2589-2607, 2007.",
+    "authors": "M. Gustafsson, C. Sohl, G. Kristensson",
+    "year": "2007",
+    "doi": "10.1098/rspa.2007.1893",
+    "url": "https://doi.org/10.1098/rspa.2007.1893"
+  },
+  "caloz2018": {
+    "citation": "C. Caloz, A. Alù, S. Tretyakov, D. Sounas, et al. \"Electromagnetic Nonreciprocity\", Phys. Rev. Applied, vol. 10, pp. 047001, 2018.",
+    "authors": "C. Caloz, A. Alù, S. Tretyakov, D. Sounas, et al.",
+    "year": "2018",
+    "doi": "10.1103/physrevapplied.10.047001",
+    "url": "https://doi.org/10.1103/physrevapplied.10.047001"
+  },
+  "radi2015": {
+    "citation": "Y. Ra’di, C. Simovski, S. Tretyakov, \"Thin Perfect Absorbers for Electromagnetic Waves: Theory, Design, and Realizations\", Phys. Rev. Applied, vol. 3, pp. 037001, 2015.",
+    "authors": "Y. Ra’di, C. Simovski, S. Tretyakov",
+    "year": "2015",
+    "doi": "10.1103/physrevapplied.3.037001",
+    "url": "https://doi.org/10.1103/physrevapplied.3.037001"
+  },
+  "asadchy2016": {
+    "citation": "V. Asadchy, M. Albooyeh, S. Tcvetkova, A. Díaz-Rubio, et al. \"Perfect control of reflection and refraction using spatially dispersive metasurfaces\", Phys. Rev. B, vol. 94, pp. 075142, 2016.",
+    "authors": "V. Asadchy, M. Albooyeh, S. Tcvetkova, A. Díaz-Rubio, et al.",
+    "year": "2016",
+    "doi": "10.1103/physrevb.94.075142",
+    "url": "https://doi.org/10.1103/physrevb.94.075142"
+  },
+  "pfeiffer2013": {
+    "citation": "C. Pfeiffer, A. Grbic, \"Metamaterial Huygens’ Surfaces: Tailoring Wave Fronts with Reflectionless Sheets\", Phys. Rev. Lett. vol. 110, pp. 197401, 2013.",
+    "authors": "C. Pfeiffer, A. Grbic",
+    "year": "2013",
+    "doi": "10.1103/physrevlett.110.197401",
+    "url": "https://doi.org/10.1103/physrevlett.110.197401"
+  },
+  "epstein2016prl": {
+    "citation": "A. Epstein, G. Eleftheriades, \"Synthesis of Passive Lossless Metasurfaces Using Auxiliary Fields for Reflectionless Beam Splitting and Perfect Reflection\", Phys. Rev. Lett. vol. 117, pp. 256103, 2016.",
+    "authors": "A. Epstein, G. Eleftheriades",
+    "year": "2016",
+    "doi": "10.1103/physrevlett.117.256103",
+    "url": "https://doi.org/10.1103/physrevlett.117.256103"
+  },
+  "radi2017": {
+    "citation": "Y. Ra’di, D. Sounas, A. Alù, \"Metagratings: Beyond the Limits of Graded Metasurfaces for Wave Front Control\", Phys. Rev. Lett. vol. 119, pp. 067404, 2017.",
+    "authors": "Y. Ra’di, D. Sounas, A. Alù",
+    "year": "2017",
+    "doi": "10.1103/physrevlett.119.067404",
+    "url": "https://doi.org/10.1103/physrevlett.119.067404"
+  },
+  "koshelev2018": {
+    "citation": "K. Koshelev, S. Lepeshov, M. Liu, A. Bogdanov, et al. \"Asymmetric Metasurfaces with High-\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mi>Q</mml:mi>\n                    </mml:math>\n                    Resonances Governed by Bound States in the Continuum\", Phys. Rev. Lett. vol. 121, pp. 193903, 2018.",
+    "authors": "K. Koshelev, S. Lepeshov, M. Liu, A. Bogdanov, et al.",
+    "year": "2018",
+    "doi": "10.1103/physrevlett.121.193903",
+    "url": "https://doi.org/10.1103/physrevlett.121.193903"
+  },
+  "fedotov2006": {
+    "citation": "V. Fedotov, P. Mladyonov, S. Prosvirnin, A. Rogacheva, et al. \"Asymmetric Propagation of Electromagnetic Waves through a Planar Chiral Structure\", Phys. Rev. Lett. vol. 97, pp. 167401, 2006.",
+    "authors": "V. Fedotov, P. Mladyonov, S. Prosvirnin, A. Rogacheva, et al.",
+    "year": "2006",
+    "doi": "10.1103/physrevlett.97.167401",
+    "url": "https://doi.org/10.1103/physrevlett.97.167401"
+  },
+  "mohammadiestakhri2016": {
+    "citation": "N. Mohammadi Estakhri, A. Alù, \"Wave-front Transformation with Gradient Metasurfaces\", Phys. Rev. X, vol. 6, pp. 041008, 2016.",
+    "authors": "N. Mohammadi Estakhri, A. Alù",
+    "year": "2016",
+    "doi": "10.1103/physrevx.6.041008",
+    "url": "https://doi.org/10.1103/physrevx.6.041008"
+  },
+  "sievenpiper1999": {
+    "citation": "D. Sievenpiper, Lijun Zhang, R. Broas, N. Alexopolous, et al. \"High-impedance electromagnetic surfaces with a forbidden frequency band\", IEEE Trans. Microwave Theory Techn. vol. 47, pp. 2059-2074, 1999.",
+    "authors": "D. Sievenpiper, Lijun Zhang, R. Broas, N. Alexopolous, et al.",
+    "year": "1999",
+    "doi": "10.1109/22.798001",
+    "url": "https://doi.org/10.1109/22.798001"
+  },
+  "rozanov2000": {
+    "citation": "K. Rozanov, \"Ultimate thickness to bandwidth ratio of radar absorbers\", IEEE Trans. Antennas Propagat. vol. 48, pp. 1230-1234, 2000.",
+    "authors": "K. Rozanov",
+    "year": "2000",
+    "doi": "10.1109/8.884491",
+    "url": "https://doi.org/10.1109/8.884491"
+  },
+  "alibakhshikenari2020": {
+    "citation": "M. Alibakhshikenari, F. Babaeian, B. Virdee, S. AISSA, et al. \"A Comprehensive Survey on “Various Decoupling Mechanisms With Focus on Metamaterial and Metasurface Principles Applicable to SAR and MIMO Antenna Systems”\", IEEE Access, vol. 8, pp. 192965-193004, 2020.",
+    "authors": "M. Alibakhshikenari, F. Babaeian, B. Virdee, S. AISSA, et al.",
+    "year": "2020",
+    "doi": "10.1109/access.2020.3032826",
+    "url": "https://doi.org/10.1109/access.2020.3032826"
+  },
+  "liu2021": {
+    "citation": "Y. Liu, X. Liu, X. Mu, T. Hou, et al. \"Reconfigurable Intelligent Surfaces: Principles and Opportunities\", IEEE Commun. Surv. Tutorials, vol. 23, pp. 1546-1577, 2021.",
+    "authors": "Y. Liu, X. Liu, X. Mu, T. Hou, et al.",
+    "year": "2021",
+    "doi": "10.1109/comst.2021.3077737",
+    "url": "https://doi.org/10.1109/comst.2021.3077737"
+  },
+  "zheng2022": {
+    "citation": "B. Zheng, C. You, W. Mei, R. Zhang, \"A Survey on Channel Estimation and Practical Passive Beamforming Design for Intelligent Reflecting Surface Aided Wireless Communications\", IEEE Commun. Surv. Tutorials, vol. 24, pp. 1035-1071, 2022.",
+    "authors": "B. Zheng, C. You, W. Mei, R. Zhang",
+    "year": "2022",
+    "doi": "10.1109/comst.2022.3155305",
+    "url": "https://doi.org/10.1109/comst.2022.3155305"
+  },
+  "an2023": {
+    "citation": "J. An, M. Di Renzo, M. Debbah, C. Yuen, \"Stacked Intelligent Metasurfaces for Multiuser Beamforming in the Wave Domain\", ICC 2023 - IEEE International Conference on Communications, pp. 2834-2839, 2023.",
+    "authors": "J. An, M. Di Renzo, M. Debbah, C. Yuen",
+    "year": "2023",
+    "doi": "10.1109/icc45041.2023.10279173",
+    "url": "https://doi.org/10.1109/icc45041.2023.10279173"
+  },
+  "direnzo2020": {
+    "citation": "M. Di Renzo, A. Zappone, M. Debbah, M. Alouini, et al. \"Smart Radio Environments Empowered by Reconfigurable Intelligent Surfaces: How It Works, State of Research, and The Road Ahead\", IEEE J. Select. Areas Commun. vol. 38, pp. 2450-2525, 2020.",
+    "authors": "M. Di Renzo, A. Zappone, M. Debbah, M. Alouini, et al.",
+    "year": "2020",
+    "doi": "10.1109/jsac.2020.3007211",
+    "url": "https://doi.org/10.1109/jsac.2020.3007211"
+  },
+  "holloway2012": {
+    "citation": "C. Holloway, E. Kuester, J. Gordon, J. O'Hara, et al. \"An Overview of the Theory and Applications of Metasurfaces: The Two-Dimensional Equivalents of Metamaterials\", IEEE Antennas Propag. Mag. vol. 54, pp. 10-35, 2012.",
+    "authors": "C. Holloway, E. Kuester, J. Gordon, J. O'Hara, et al.",
+    "year": "2012",
+    "doi": "10.1109/map.2012.6230714",
+    "url": "https://doi.org/10.1109/map.2012.6230714"
+  },
+  "harrington1971": {
+    "citation": "R. Harrington, J. Mautz, \"Theory of characteristic modes for conducting bodies\", IEEE Trans. Antennas Propagat. vol. 19, pp. 622-628, 1971.",
+    "authors": "R. Harrington, J. Mautz",
+    "year": "1971",
+    "doi": "10.1109/tap.1971.1139999",
+    "url": "https://doi.org/10.1109/tap.1971.1139999"
+  },
+  "kuester2003": {
+    "citation": "E. Kuester, M. Mohamed, M. Piket-May, C. Holloway, \"Averaged transition conditions for electromagnetic fields at a metafilm\", IEEE Trans. Antennas Propagat. vol. 51, pp. 2641-2651, 2003.",
+    "authors": "E. Kuester, M. Mohamed, M. Piket-May, C. Holloway",
+    "year": "2003",
+    "doi": "10.1109/tap.2003.817560",
+    "url": "https://doi.org/10.1109/tap.2003.817560"
+  },
+  "minatti2015": {
+    "citation": "G. Minatti, M. Faenzi, E. Martini, F. Caminita, et al. \"Modulated Metasurface Antennas for Space: Synthesis, Analysis and Realizations\", IEEE Trans. Antennas Propagat. vol. 63, pp. 1288-1300, 2015.",
+    "authors": "G. Minatti, M. Faenzi, E. Martini, F. Caminita, et al.",
+    "year": "2015",
+    "doi": "10.1109/tap.2014.2377718",
+    "url": "https://doi.org/10.1109/tap.2014.2377718"
+  },
+  "achouri2015": {
+    "citation": "K. Achouri, M. Salem, C. Caloz, \"General Metasurface Synthesis Based on Susceptibility Tensors\", IEEE Trans. Antennas Propagat. vol. 63, pp. 2977-2991, 2015.",
+    "authors": "K. Achouri, M. Salem, C. Caloz",
+    "year": "2015",
+    "doi": "10.1109/tap.2015.2423700",
+    "url": "https://doi.org/10.1109/tap.2015.2423700"
+  },
+  "epstein2016tap": {
+    "citation": "A. Epstein, G. Eleftheriades, \"Arbitrary Power-Conserving Field Transformations With Passive Lossless Omega-Type Bianisotropic Metasurfaces\", IEEE Trans. Antennas Propagat. vol. 64, pp. 3880-3895, 2016.",
+    "authors": "A. Epstein, G. Eleftheriades",
+    "year": "2016",
+    "doi": "10.1109/tap.2016.2588495",
+    "url": "https://doi.org/10.1109/tap.2016.2588495"
+  },
+  "imani2020": {
+    "citation": "M. Imani, J. Gollub, O. Yurduseven, A. Diebold, et al. \"Review of Metasurface Antennas for Computational Microwave Imaging\", IEEE Trans. Antennas Propagat. vol. 68, pp. 1860-1875, 2020.",
+    "authors": "M. Imani, J. Gollub, O. Yurduseven, A. Diebold, et al.",
+    "year": "2020",
+    "doi": "10.1109/tap.2020.2968795",
+    "url": "https://doi.org/10.1109/tap.2020.2968795"
+  },
+  "abeywickrama2020": {
+    "citation": "S. Abeywickrama, R. Zhang, Q. Wu, C. Yuen, \"Intelligent Reflecting Surface: Practical Phase Shift Model and Beamforming Optimization\", IEEE Trans. Commun. vol. 68, pp. 5849-5863, 2020.",
+    "authors": "S. Abeywickrama, R. Zhang, Q. Wu, C. Yuen",
+    "year": "2020",
+    "doi": "10.1109/tcomm.2020.3001125",
+    "url": "https://doi.org/10.1109/tcomm.2020.3001125"
+  },
+  "diazrubio2017": {
+    "citation": "A. Díaz-Rubio, V. Asadchy, A. Elsakka, S. Tretyakov, \"From the generalized reflection law to the realization of perfect anomalous reflectors\", Sci. Adv. vol. 3, pp. e1602714, 2017.",
+    "authors": "A. Díaz-Rubio, V. Asadchy, A. Elsakka, S. Tretyakov",
+    "year": "2017",
+    "doi": "10.1126/sciadv.1602714",
+    "url": "https://doi.org/10.1126/sciadv.1602714"
+  },
+  "yu2011": {
+    "citation": "N. Yu, P. Genevet, M. Kats, F. Aieta, et al. \"Light Propagation with Phase Discontinuities: Generalized Laws of Reflection and Refraction\", Science, vol. 334, pp. 333-337, 2011.",
+    "authors": "N. Yu, P. Genevet, M. Kats, F. Aieta, et al.",
+    "year": "2011",
+    "doi": "10.1126/science.1210713",
+    "url": "https://doi.org/10.1126/science.1210713"
+  },
+  "miller2023": {
+    "citation": "D. Miller, \"Why optics needs thickness\", Science, vol. 379, pp. 41-45, 2023.",
+    "authors": "D. Miller",
+    "year": "2023",
+    "doi": "10.1126/science.ade3395",
+    "url": "https://doi.org/10.1126/science.ade3395"
+  },
+  "li2022em": {
+    "citation": "L. Li, H. Zhao, C. Liu, L. Li, et al. \"Intelligent metasurfaces: control, communication and computing\", eLight, vol. 2, pp. 7, 2022.",
+    "authors": "L. Li, H. Zhao, C. Liu, L. Li, et al.",
+    "year": "2022",
+    "doi": "10.1186/s43593-022-00013-3",
+    "url": "https://doi.org/10.1186/s43593-022-00013-3"
+  },
+  "sun2019": {
+    "citation": "S. Sun, Q. He, J. Hao, S. Xiao, et al. \"Electromagnetic metasurfaces: physics and applications\", Adv. Opt. Photon. vol. 11, pp. 380, 2019.",
+    "authors": "S. Sun, Q. He, J. Hao, S. Xiao, et al.",
+    "year": "2019",
+    "doi": "10.1364/aop.11.000380",
+    "url": "https://doi.org/10.1364/aop.11.000380"
+  },
+  "miller2019": {
+    "citation": "D. Miller, \"Waves, modes, communications, and optics: a tutorial\", Adv. Opt. Photon. vol. 11, pp. 679, 2019.",
+    "authors": "D. Miller",
+    "year": "2019",
+    "doi": "10.1364/aop.11.000679",
+    "url": "https://doi.org/10.1364/aop.11.000679"
+  },
+  "kerker1983": {
+    "citation": "M. Kerker, D. Wang, C. Giles, \"Electromagnetic scattering by magnetic spheres\", J. Opt. Soc. Am. vol. 73, pp. 765, 1983.",
+    "authors": "M. Kerker, D. Wang, C. Giles",
+    "year": "1983",
+    "doi": "10.1364/josa.73.000765",
+    "url": "https://doi.org/10.1364/josa.73.000765"
+  },
+  "fan2003": {
+    "citation": "S. Fan, W. Suh, J. Joannopoulos, \"Temporal coupled-mode theory for the Fano resonance in optical resonators\", J. Opt. Soc. Am. A, vol. 20, pp. 569, 2003.",
+    "authors": "S. Fan, W. Suh, J. Joannopoulos",
+    "year": "2003",
+    "doi": "10.1364/josaa.20.000569",
+    "url": "https://doi.org/10.1364/josaa.20.000569"
+  },
+  "miller2016": {
+    "citation": "O. Miller, A. Polimeridis, M. Homer Reid, C. Hsu, et al. \"Fundamental limits to optical response in absorptive systems\", Opt. Express, vol. 24, pp. 3329, 2016.",
+    "authors": "O. Miller, A. Polimeridis, M. Homer Reid, C. Hsu, et al.",
+    "year": "2016",
+    "doi": "10.1364/oe.24.003329",
+    "url": "https://doi.org/10.1364/oe.24.003329"
+  },
+  "chen2020pinn": {
+    "citation": "Y. Chen, L. Lu, G. Karniadakis, L. Dal Negro, \"Physics-informed neural networks for inverse problems in nano-optics and metamaterials\", Opt. Express, vol. 28, pp. 11618, 2020.",
+    "authors": "Y. Chen, L. Lu, G. Karniadakis, L. Dal Negro",
+    "year": "2020",
+    "doi": "10.1364/oe.384875",
+    "url": "https://doi.org/10.1364/oe.384875"
+  },
+  "bomzon2002": {
+    "citation": "Z. Bomzon, G. Biener, V. Kleiner, E. Hasman, \"Space-variant Pancharatnam–Berry phase optical elements with computer-generated subwavelength gratings\", Opt. Lett. vol. 27, pp. 1141, 2002.",
+    "authors": "Z. Bomzon, G. Biener, V. Kleiner, E. Hasman",
+    "year": "2002",
+    "doi": "10.1364/ol.27.001141",
+    "url": "https://doi.org/10.1364/ol.27.001141"
+  },
+  "presutti2020": {
+    "citation": "F. Presutti, F. Monticone, \"Focusing on bandwidth: achromatic metalens limits\", Optica, vol. 7, pp. 624, 2020.",
+    "authors": "F. Presutti, F. Monticone",
+    "year": "2020",
+    "doi": "10.1364/optica.389404",
+    "url": "https://doi.org/10.1364/optica.389404"
+  },
+  "rashid2023": {
+    "citation": "A. Rashid, M. Murtaza, S. Zaidi, H. Zaki, et al. \"A single-layer, wideband and angularly stable metasurface based polarization converter for linear-to-linear cross-polarization conversion\", PLoS ONE, vol. 18, pp. e0280469, 2023.",
+    "authors": "A. Rashid, M. Murtaza, S. Zaidi, H. Zaki, et al.",
+    "year": "2023",
+    "doi": "10.1371/journal.pone.0280469",
+    "url": "https://doi.org/10.1371/journal.pone.0280469"
+  },
+  "rashid2026": {
+    "citation": "H. Abutarboush, S. Zarin, A. Rashid, Q. Awais, et al. \"Single-layer six-band metasurface absorber for microwave applications\", PLoS One, vol. 21, pp. e0353606, 2026.",
+    "authors": "H. Abutarboush, S. Zarin, A. Rashid, Q. Awais, et al.",
+    "year": "2026",
+    "doi": "10.1371/journal.pone.0353606",
+    "url": "https://doi.org/10.1371/journal.pone.0353606"
+  },
+  "zhang2021": {
+    "citation": "L. Zhang, T. Cui, \"Space-Time-Coding Digital Metasurfaces: Principles and Applications\", Research, vol. 2021, pp. 2021/9802673, 2021.",
+    "authors": "L. Zhang, T. Cui",
+    "year": "2021",
+    "doi": "10.34133/2021/9802673",
+    "url": "https://doi.org/10.34133/2021/9802673"
+  }
+}

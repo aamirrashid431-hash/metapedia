@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 320" font-family="Inter, -apple-system, sans-serif">
+  <rect width="780" height="320" fill="#FCFBF9" rx="8"/>
+
+  <!-- Left chart: Minimum thickness vs fractional bandwidth / band -->
+  <g transform="translate(30,26)">
+    <rect x="0" y="0" width="440" height="266" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="220" y="22" text-anchor="middle" font-size="11.5" font-weight="600" fill="#162647">Minimum Continuous −10 dB Thickness (μₛ = 1, non-magnetic)</text>
+
+    <!-- Axes -->
+    <line x1="60" y1="216" x2="412" y2="216" stroke="#3D4A5C" stroke-width="1.3"/>
+    <line x1="60" y1="44" x2="60" y2="216" stroke="#3D4A5C" stroke-width="1.3"/>
+
+    <!-- Horizontal grid lines (0, 2, 4, 6, 8 mm) -->
+    <line x1="60" y1="173" x2="412" y2="173" stroke="#ECE9E2" stroke-dasharray="3,3"/>
+    <line x1="60" y1="130" x2="412" y2="130" stroke="#ECE9E2" stroke-dasharray="3,3"/>
+    <line x1="60" y1="87" x2="412" y2="87" stroke="#ECE9E2" stroke-dasharray="3,3"/>
+    <line x1="60" y1="44" x2="412" y2="44" stroke="#ECE9E2" stroke-dasharray="3,3"/>
+
+    <text x="52" y="220" text-anchor="end" font-size="9.5" fill="#647182">0</text>
+    <text x="52" y="177" text-anchor="end" font-size="9.5" fill="#647182">2</text>
+    <text x="52" y="134" text-anchor="end" font-size="9.5" fill="#647182">4</text>
+    <text x="52" y="91" text-anchor="end" font-size="9.5" fill="#647182">6</text>
+    <text x="52" y="48" text-anchor="end" font-size="9.5" fill="#647182">8</text>
+    <text x="18" y="130" text-anchor="middle" font-size="10" fill="#3D4A5C" transform="rotate(-90 18 130)">d_min (mm)</text>
+
+    <!-- Bars (height = mm * 21.5) -->
+    <!-- S-band 2-4 GHz: Δλ=75mm -> 4.37 mm -> h=94 -->
+    <rect x="82" y="122" width="52" height="94" fill="#2A5480" rx="2"/>
+    <text x="108" y="116" text-anchor="middle" font-size="9.5" font-weight="600" fill="#162647">4.37</text>
+    <text x="108" y="232" text-anchor="middle" font-size="9.2" fill="#3D4A5C">S-band</text>
+    <text x="108" y="244" text-anchor="middle" font-size="8.2" fill="#647182">2–4 GHz</text>
+
+    <!-- C-band 4-8 GHz: Δλ=37.5mm -> 2.19 mm -> h=47 -->
+    <rect x="158" y="169" width="52" height="47" fill="#2A5480" rx="2"/>
+    <text x="184" y="163" text-anchor="middle" font-size="9.5" font-weight="600" fill="#162647">2.19</text>
+    <text x="184" y="232" text-anchor="middle" font-size="9.2" fill="#3D4A5C">C-band</text>
+    <text x="184" y="244" text-anchor="middle" font-size="8.2" fill="#647182">4–8 GHz</text>
+
+    <!-- X-band 8-12 GHz: Δλ=12.5mm -> 0.73 mm -> h=16 -->
+    <rect x="234" y="200" width="52" height="16" fill="#2A5480" rx="2"/>
+    <text x="260" y="194" text-anchor="middle" font-size="9.5" font-weight="600" fill="#162647">0.73</text>
+    <text x="260" y="232" text-anchor="middle" font-size="9.2" fill="#3D4A5C">X-band</text>
+    <text x="260" y="244" text-anchor="middle" font-size="8.2" fill="#647182">8–12 GHz</text>
+
+    <!-- 2.28-18.7 GHz continuous: 6.73 mm -> h=145 -->
+    <rect x="312" y="71" width="38" height="145" fill="#8B2635" rx="2"/>
+    <text x="331" y="65" text-anchor="middle" font-size="9.5" font-weight="600" fill="#8B2635">6.73</text>
+
+    <!-- 6-band discrete FR-4 example: 2.40 mm -> h=52 -->
+    <rect x="356" y="164" width="38" height="52" fill="#1B6B4A" rx="2"/>
+    <text x="375" y="158" text-anchor="middle" font-size="9.5" font-weight="600" fill="#1B6B4A">2.40</text>
+    <text x="353" y="232" text-anchor="middle" font-size="9.2" fill="#3D4A5C">2.28–18.7</text>
+    <text x="353" y="244" text-anchor="middle" font-size="8.2" fill="#647182">cont. vs 6-band</text>
+
+    <text x="220" y="259" text-anchor="middle" font-size="8.5" fill="#647182">d_min = |S₁₁,dB| · Δλ / 171.45 (rectangle profile, −10 dB target)</text>
+  </g>
+
+  <!-- Right diagram: Area budgeting intuition -->
+  <g transform="translate(490,26)">
+    <rect x="0" y="0" width="260" height="266" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="130" y="22" text-anchor="middle" font-size="11.5" font-weight="600" fill="#162647">Causal Area Budgeting</text>
+    <text x="130" y="37" text-anchor="middle" font-size="9" fill="#647182">Fixed area ≤ 2π² μₛ d</text>
+
+    <!-- Continuous box -->
+    <text x="20" y="64" font-size="9.5" font-weight="600" fill="#8B2635">Continuous Broadband (thick d)</text>
+    <line x1="20" y1="126" x2="240" y2="126" stroke="#3D4A5C" stroke-width="1"/>
+    <rect x="34" y="76" width="190" height="50" fill="#FBECEF" stroke="#8B2635" stroke-width="1.3"/>
+    <text x="129" y="105" text-anchor="middle" font-size="9.5" fill="#8B2635">ln|1/Γ(λ)| = 1.15 (−10 dB)</text>
+    <text x="130" y="140" text-anchor="middle" font-size="8.4" fill="#647182">Wavelength λ → (needs 6.73 mm)</text>
+
+    <!-- Multi-band spikes -->
+    <text x="20" y="168" font-size="9.5" font-weight="600" fill="#1B6B4A">Multi-Band Selective (thin d = 2.4 mm)</text>
+    <line x1="20" y1="230" x2="240" y2="230" stroke="#3D4A5C" stroke-width="1"/>
+    <rect x="36" y="182" width="12" height="48" fill="#EBF5F0" stroke="#1B6B4A" stroke-width="1.1"/>
+    <rect x="64" y="186" width="14" height="44" fill="#EBF5F0" stroke="#1B6B4A" stroke-width="1.1"/>
+    <rect x="96" y="180" width="15" height="50" fill="#EBF5F0" stroke="#1B6B4A" stroke-width="1.1"/>
+    <rect x="132" y="184" width="12" height="46" fill="#EBF5F0" stroke="#1B6B4A" stroke-width="1.1"/>
+    <rect x="166" y="180" width="16" height="50" fill="#EBF5F0" stroke="#1B6B4A" stroke-width="1.1"/>
+    <rect x="202" y="182" width="18" height="48" fill="#EBF5F0" stroke="#1B6B4A" stroke-width="1.1"/>
+    <text x="130" y="246" text-anchor="middle" font-size="8.4" fill="#647182">Same integral spent on 6 narrow bands (C49)</text>
+  </g>
+</svg>
