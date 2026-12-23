@@ -23,20 +23,25 @@ aliases: ['Grating Lobe Limit', 'Spatial Nyquist Limit', 'Floquet Periodicity Bo
 
 ## Exact Bound / Law
 
-For any 2D periodic metasurface, frequency-selective surface (FSS), absorber, or phased reflectarray of square-lattice period $p$ illuminated by a plane wave of free-space wavelength $\lambda_0 = c_0 / f$ at polar incidence angle $\theta$ (principal plane $\phi = 0^\circ$ or $90^\circ$), **all higher-order Floquet diffraction channels ($m, n \neq 0$) remain strictly evanescent**—guaranteeing a single pure specular reflected/transmitted $(0,0)$ beam—if and only if [@mittra1988; @holloway2012]:
+For any 2D periodic metasurface, frequency-selective surface (FSS), or absorber of square-lattice period $p$ illuminated by a plane wave of free-space wavelength $\lambda_0 = c_0 / f$ at polar incidence angle $\theta$ (valid across **all** azimuth angles $\phi$, with the tightest onset occurring in the principal planes $\phi = 0^\circ, 90^\circ$), **all higher-order Floquet diffraction channels ($(m, n) \neq (0, 0)$) remain strictly evanescent**—guaranteeing a single pure specular reflected/transmitted $(0,0)$ beam—if and only if [@mittra1988; @holloway2012]:
 
 $$
 p < \frac{\lambda_0}{1 + \sin\theta} \quad \Longleftrightarrow \quad f < f_{\text{grating}}(\theta) = \frac{c_0}{p\,(1 + \sin\theta)}
 $$
 
-Three critical specializations govern practical metasurface engineering:
+Four critical specializations govern practical metasurface and array engineering:
 
 1. **Full-hemisphere spatial Nyquist ceiling ($\theta \to 90^\circ$):** To suppress free-space grating lobes across *every* grazing incidence angle without exception, period must obey the spatial Nyquist bound $p < \lambda_{\min}/2$.
-2. **Internal substrate grating-lobe bound:** When a metasurface rests on a dielectric substrate of relative permittivity $\varepsilon_r$ (refractive index $n_s = \sqrt{\varepsilon_r}$), diffracted orders propagate inside the dielectric slab once $|\mathbf{k}_{t,mn}| < n_s k_0$, tightening the onset frequency sharply [@hessel1965; @mittra1988]:
+2. **Phased arrays & beam-steering reflectarrays ($\theta_r \neq \theta_i$):** When a progressive inter-cell phase shift steers the main beam to angle $\theta_r$, the phased-array Floquet orders sit at $k_{x,m} = k_0 \sin\theta_r + 2\pi m / p$. Suppressing parasitic grating lobes of both the steered beam and any unsteered specular leakage demands:
+   $$
+   p < \frac{\lambda_{\min}}{1 + \max(|\sin\theta_i|,\,|\sin\theta_r|)}
+   $$
+3. **Internal substrate grating-lobe & surface-wave bound:** When a metasurface rests on a thick dielectric half-space of relative permittivity $\varepsilon_r$ (refractive index $n_s = \sqrt{\varepsilon_r}$), diffracted orders propagate inside the dielectric once $|\mathbf{k}_{t,mn}| < n_s k_0$, tightening the onset frequency sharply [@hessel1965; @mittra1988]:
    $$
    p < \frac{\lambda_{\min}}{\sqrt{\varepsilon_r} + \sin\theta_{\max}} \quad \Longleftrightarrow \quad f_{\text{sub}}(\theta) = \frac{c_0}{p\,(\sqrt{\varepsilon_r} + \sin\theta)}
    $$
-3. **Hexagonal (triangular) lattice relaxation:** Arranging identical unit cells on an equilateral triangular grid of center-to-center spacing $a$ expands the shortest reciprocal lattice vector by $2/\sqrt{3} \approx 1.155\times$, relaxing the worst-case bound to $a < \frac{2}{\sqrt{3}}\,\frac{\lambda_0}{1 + \sin\theta}$ (giving $13.4\%$ fewer elements per unit area than a square lattice at identical grating-lobe cutoff).
+   On a **thin grounded dielectric slab** ($h \ll \lambda_d$), propagating slab radiation does not fill the entire $k_0 < |\mathbf{k}_{t,mn}| < n_s k_0$ annulus; instead, sharp **scan-blindness / resonant Wood anomalies** occur whenever $|\mathbf{k}_{t,mn}|$ matches a discrete grounded-slab surface-wave constant $\beta_{\text{SW}}$ ($k_0 < \beta_{\text{SW}} < n_s k_0$, starting with $\text{TM}_0$), at $f_{\text{SW}}(\theta) = c_0 / [p(\beta_{\text{SW}}/k_0 + \sin\theta)] \in (f_{\text{sub}}, f_{\text{grating}})$ [@hessel1965].
+4. **Hexagonal (triangular) lattice relaxation:** Arranging identical unit cells on an equilateral triangular grid of center-to-center spacing $a$ expands the shortest reciprocal lattice vector by $2/\sqrt{3} \approx 1.155\times$, relaxing the worst-case bound to $a < \frac{2}{\sqrt{3}}\,\frac{\lambda_0}{1 + \sin\theta}$ (giving $13.4\%$ fewer elements per unit area than a square lattice at identical grating-lobe cutoff).
 
 ![First-order Floquet grating-lobe onset frequency versus incidence angle for square-lattice periods p = 6, 8, 10, and 15 mm in air plus p = 6 mm inside FR-4 substrate, paired with a reciprocal k-space visible-disk diagram illustrating the Wood-Rayleigh grazing cutoff.](diagrams/l04-floquet-grating-limit.svg)
 
@@ -48,12 +53,12 @@ This bound is the electromagnetic analogue of the **Nyquist–Shannon sampling t
    $$
    k_{x,m} = k_0 \sin\theta\cos\phi + \frac{2\pi m}{p_x}, \qquad k_{y,n} = k_0 \sin\theta\sin\phi + \frac{2\pi n}{p_y}
    $$
-2. **Propagation vs. evanescence (visible light disk):** In a homogeneous medium of index $n_s$ (with $n_s = 1$ in air), the normal wavenumber of order $(m, n)$ is determined by the Helmholtz dispersion relation:
+2. **Propagation vs. evanescence (visible light disk):** In a homogeneous medium of index $n_s$ (with $n_s = 1$ in air), the normal wavenumber of order $(m, n)$ is fixed by the Helmholtz dispersion relation:
    $$
    k_{z,mn} = \sqrt{(n_s k_0)^2 - k_{x,m}^2 - k_{y,n}^2}
    $$
    If $k_{x,m}^2 + k_{y,n}^2 < (n_s k_0)^2$, then $k_{z,mn}$ is purely **real** and order $(m, n)$ radiates energy away to the far field (a propagating **grating lobe**). If it exceeds $(n_s k_0)^2$, $k_{z,mn} = -j\alpha_{mn}$ is purely **imaginary** and the harmonic decays exponentially away from the surface (evanescent near field).
-3. **Worst-case mode & Wood–Rayleigh cutoff:** For a square lattice $p_x = p_y = p$ with $\phi = 0^\circ$ ($k_{x,0} = +k_0 \sin\theta$), the first backward-shifted harmonic $(m, n) = (-1, 0)$ approaches the boundary of the visible circle $k_{x,-1} = -n_s k_0$ first. (Checking diagonal azimuth $\phi = 45^\circ$ yields a strictly weaker cutoff, e.g., $0.732\lambda_0$ vs. $0.586\lambda_0$ at $\theta = 45^\circ$.) Setting $k_0\sin\theta - 2\pi/p = -n_s k_0$ gives the exact grazing **Rayleigh cutoff** [@hessel1965]:
+3. **Global worst-case mode & Wood–Rayleigh cutoff:** For a square lattice $p_x = p_y = p$, the squared tangential wavenumber of the $(-1, 0)$ order is $|\mathbf{k}_{t,-1,0}|^2 = k_0^2\sin^2\theta - 2(2\pi/p)k_0\sin\theta\cos\phi + (2\pi/p)^2$, which is **strictly minimized over all azimuths $\phi$ when $\cos\phi = 1$ ($\phi = 0^\circ$)**. (Diagonal modes such as $(-1,-1)$ at $\phi = 45^\circ$ yield a strictly larger reciprocal vector $\sqrt{2}\cdot 2\pi/p$ and weaker cutoff $p < \sqrt{2}\lambda_0/(n_s+\sin\theta)$.) Setting $k_0\sin\theta - 2\pi/p = -n_s k_0$ gives the exact grazing **Rayleigh cutoff** [@hessel1965]:
    $$
    \frac{2\pi}{p} = k_0\,(n_s + \sin\theta) \quad \Longleftrightarrow \quad p = \frac{\lambda_0}{n_s + \sin\theta}
    $$
@@ -73,6 +78,7 @@ This bound is the electromagnetic analogue of the **Nyquist–Shannon sampling t
 | $G_x = 2\pi/p_x$ | Fundamental reciprocal lattice vector | $\text{rad/m}$ | $1047\text{ rad/m}$ ($p = 6\text{ mm}$) |
 | $k_{z,mn}$ | Normal wavenumber of Floquet order $(m, n)$ | $\text{rad/m}$ | Real (propagating) or $-j\alpha$ (evanescent) |
 | $n_s = \sqrt{\varepsilon_r}$ | Substrate refractive index | dimensionless | $1.0$ (air), $1.48$ (RO5880), $2.10$ (FR-4) |
+| $\beta_{\text{SW}}$ | Grounded-slab surface-wave wavenumber ($\text{TM}_0$) | $\text{rad/m}$ | $k_0 < \beta_{\text{SW}} < n_s k_0$ |
 | $f_{\text{grating}}(\theta)$ | First-order free-space grating-lobe onset frequency | $\text{Hz}$ | $11.7\text{ GHz}$ ($p=15\text{ mm}, 45^\circ$) |
 
 ## Regime of Validity & Related Bounds
@@ -80,7 +86,7 @@ This bound is the electromagnetic analogue of the **Nyquist–Shannon sampling t
 The grating-lobe onset inequality is an **exact kinematic theorem** of linear wave propagation on any infinite periodic lattice—independent of meta-atom shape, thickness, ohmic loss, or active gain.
 
 - **Homogenization & GSTCs ([[C04]], [[C07]], [[C08]]):** Effective surface susceptibility descriptions ([[C04]]) require strictly sub-wavelength homogenization ($p \lesssim \lambda_0/4$ to $\lambda_0/5$) far *below* the L04 cutoff so higher-order evanescent Floquet modes die out before reaching adjacent surfaces and spatial dispersion stays mild [@holloway2012].
-- **Phase-gradient apertures & [[L05]] ([[C23]], [[C28]], [[C29]]):** For beam-steering metasurfaces synthesized via [[C23|Generalized Snell's Law]] [@yu2011], the *macro-period* $\Lambda = \lambda_0 / |\sin\theta_r - \sin\theta_i|$ is intentionally super-wavelength to channel energy into order $m = +1$. Here L04 governs the **sub-cell sampling period** $p = \Lambda/N$ (avoiding unwanted alias lobes), while [[L05|local power conservation]] caps scalar reflection efficiency at $\eta_{\max} = 4\cos\theta_i\cos\theta_r / (\cos\theta_i + \cos\theta_r)^2$ [@asadchy2016; @diazrubio2017].
+- **Phase-gradient apertures & [[L05]] ([[C23]], [[C28]], [[C29]]):** For beam-steering metasurfaces synthesized via [[C23|Generalized Snell's Law]] [@yu2011], the *macro-period* $\Lambda = \lambda_0 / |\sin\theta_r - \sin\theta_i|$ is intentionally super-wavelength to channel energy into order $m = +1$. Here L04 governs the **sub-cell sampling period** $p = \Lambda/N$ (requiring $p < \lambda_0/(1 + \max(|\sin\theta_i|, |\sin\theta_r|))$ to avoid alias lobes), while [[L05|local power conservation]] caps scalar reflection efficiency at $\eta_{\max} = 4\cos\theta_i\cos\theta_r / (\cos\theta_i + \cos\theta_r)^2$ [@asadchy2016; @diazrubio2017].
 - **Deliberate diffraction engineering ([[C31|Metagratings]]):** Instead of dense $N \ge 6$ sub-cells, metagratings exploit L04 intentionally—setting $\Lambda$ so *only* $2\text{–}3$ Floquet orders propagate and placing $1\text{–}2$ optimized scatterers per period to cancel specular $(0,0)$ reflection completely [@radi2017].
 - **Absorption audits ([[L01]]) & phase quantization ([[L10]]):** Above $f_{\text{grating}}$, energy escapes into off-specular beams and can be falsely counted as absorption ($1 - |S_{11}^{(0,0)}|^2$) in single-mode Floquet simulations ([[C73]]). Digital 1-bit coding arrays ([[L10]]) introduce an additional macro-periodic mirror lobe at $-\theta_0$.
 - **Finite-array truncation ([[C83]]):** On a finite panel of width $L$, grating lobes broaden into finite-beamwidth sidelobes around the same Floquet angles, verified experimentally via free-space VNA gating ([[C84]]).
@@ -89,7 +95,7 @@ The grating-lobe onset inequality is an **exact kinematic theorem** of linear wa
 
 Maximum permissible square-lattice period $p_{\max}/\lambda_0$ and exact free-space first-order grating-lobe onset frequencies $f_{\text{grating}}(\theta)$ in air ($\varepsilon_r = 1$):
 
-| Incidence Angle $\theta$ | Max Period $p_{\max}/\lambda_0$ (Square) | Max Spacing $a_{\max}/\lambda_0$ (Hex) | $f_{\text{grating}}$ ($p=15\text{ mm}$) | $f_{\text{grating}}$ ($p=10\text{ mm}$) | $f_{\text{grating}}$ ($p=8\text{ mm}$) | $f_{\text{grating}}$ ($p=6\text{ mm}$) |
+| Incidence / Scan Angle $\theta$ | Max Period $p_{\max}/\lambda_0$ (Square) | Max Spacing $a_{\max}/\lambda_0$ (Hex) | $f_{\text{grating}}$ ($p=15\text{ mm}$) | $f_{\text{grating}}$ ($p=10\text{ mm}$) | $f_{\text{grating}}$ ($p=8\text{ mm}$) | $f_{\text{grating}}$ ($p=6\text{ mm}$) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **$0^\circ$ (normal)** | $1.000$ | $1.155$ | $19.99\text{ GHz}$ | $29.98\text{ GHz}$ | $37.47\text{ GHz}$ | $49.97\text{ GHz}$ |
 | **$15^\circ$** | $0.794$ | $0.917$ | $15.88\text{ GHz}$ | $23.82\text{ GHz}$ | $29.77\text{ GHz}$ | $39.69\text{ GHz}$ |
@@ -100,7 +106,7 @@ Maximum permissible square-lattice period $p_{\max}/\lambda_0$ and exact free-sp
 | **$75^\circ$** | $0.509$ | $0.587$ | $10.17\text{ GHz}$ | $15.25\text{ GHz}$ | $19.06\text{ GHz}$ | $25.42\text{ GHz}$ |
 | **$90^\circ$ (Nyquist)** | **$0.500$** | **$0.577$** | $9.99\text{ GHz}$ | $14.99\text{ GHz}$ | $18.74\text{ GHz}$ | $24.98\text{ GHz}$ |
 
-**Substrate-Internal Cutoff Check ($p = 6.0\text{ mm}$, $\theta = 45^\circ$):** While free-space grating lobes stay clear until **$29.27\text{ GHz}$**, internal dielectric diffraction begins at **$22.81\text{ GHz}$** in Rogers 5880 ($\varepsilon_r = 2.2$), **$17.81\text{ GHz}$** in FR-4 ($\varepsilon_r = 4.4$), and **$12.81\text{ GHz}$** in Rogers RO3010 ($\varepsilon_r = 10.2$).
+**Substrate-Internal Cutoff Check ($p = 6.0\text{ mm}$, $\theta = 45^\circ$):** While free-space grating lobes stay clear until **$29.27\text{ GHz}$**, the conservative half-space dielectric diffraction threshold $f_{\text{sub}}$ begins at **$22.81\text{ GHz}$** in Rogers 5880 ($\varepsilon_r = 2.2$), **$17.81\text{ GHz}$** in FR-4 ($\varepsilon_r = 4.4$), and **$12.81\text{ GHz}$** in Rogers RO3010 ($\varepsilon_r = 10.2$)—with thin-slab $\text{TM}_0$ scan blindness occurring between $f_{\text{sub}}$ and $29.27\text{ GHz}$.
 
 ## Worked Numerical Example
 
@@ -111,9 +117,9 @@ Maximum permissible square-lattice period $p_{\max}/\lambda_0$ and exact free-sp
    $$
    \Lambda = \frac{\lambda_0}{|\sin 70^\circ - \sin 0^\circ|} = \frac{19.99\text{ mm}}{0.9397} = 21.27\text{ mm}
    $$
-   With $N = 6$ sub-cells per gradient period, $p = \Lambda / 6 = \mathbf{3.54\text{ mm}}$ ($0.177\lambda_0 < \lambda_0/4$). Checking L04 at $\theta_{\max} = 70^\circ$:
-   - Air ceiling: $p_{\max,\text{air}} = 19.99 / (1 + 0.9397) = \mathbf{10.30\text{ mm}}$ (huge safety margin).
-   - FR-4 internal ceiling: $p_{\max,\text{FR4}} = 19.99 / (\sqrt{4.4} + 0.9397) = \mathbf{6.58\text{ mm}}$ (still safely above $3.54\text{ mm}$, avoiding internal guided-mode glitches).
+   With $N = 6$ sub-cells per gradient period, $p = \Lambda / 6 = \mathbf{3.54\text{ mm}}$ ($0.177\lambda_0 < \lambda_0/4$). Checking the phased-array L04 ceiling at $\max(|\sin\theta_i|, |\sin\theta_r|) = \sin 70^\circ = 0.9397$:
+   - Air ceiling: $p_{\max,\text{air}} = 19.99 / (1 + 0.9397) = \mathbf{10.30\text{ mm}}$ (large safety margin).
+   - FR-4 conservative internal ceiling: $p_{\max,\text{FR4}} = 19.99 / (\sqrt{4.4} + 0.9397) = \mathbf{6.58\text{ mm}}$ (safely above $3.54\text{ mm}$, guaranteeing immunity to both half-space diffraction and thin-slab $\text{TM}_0$ scan blindness).
 2. **Oversized $p = 15.0\text{ mm}$ absorber audit:**
    - At $\theta = 0^\circ$: $f_{\text{grating}} = 19.99\text{ GHz}$ (clear across X- and Ku-bands).
    - At $\theta = 45^\circ$: $f_{\text{grating}} = 11.71\text{ GHz}$ (**in-band X-band glitch**!).
@@ -134,7 +140,7 @@ Maximum permissible square-lattice period $p_{\max}/\lambda_0$ and exact free-sp
 
 1. **"Fake broadband absorption" above $f_{\text{grating}}(\theta)$:** If an absorber paper computes $A = 1 - |S_{11}^{(0,0)}|^2$ from only the specular Floquet port in CST/HFSS ([[C73]]) at frequencies above $c_0/[p(1+\sin\theta)]$, power radiated into the $(-1,0)$ or $(0,-1)$ grating lobes is **falsely reported as heat absorption**—often producing apparent [[L01|Rozanov]] violations! Demand summation over *all* propagating Floquet modes: $A = 1 - \sum_{m,n} (|r_{mn}|^2 + |t_{mn}|^2)$.
 2. **Checking $p/\lambda$ only at $\theta = 0^\circ$ or center frequency $f_0$:** A cell listed as "$0.5\lambda_0$ at $10\text{ GHz}$" ($p = 15\text{ mm}$) fails grating-lobe purity at $11.8\text{ GHz}$ once tilted to $45^\circ$ and fails at $10\text{ GHz}$ at grazing. Always audit $(f_{\max}, \theta_{\max})$.
-3. **Unexplained sharp dips near Wood–Rayleigh frequencies:** Narrow Fano-like spikes right near $f_{\text{sub}} = c_0/[p(\sqrt{\varepsilon_r}+\sin\theta)]$ are often substrate-trapped Wood–Rayleigh surface waves ([[C18]]) rather than intended localized meta-atom resonances—they shift rapidly with incidence angle $\theta$ and vanish on a finite truncated panel ([[C83]]).
+3. **Unexplained sharp dips near Wood–Rayleigh / surface-wave frequencies:** Narrow Fano-like spikes between $f_{\text{sub}} = c_0/[p(\sqrt{\varepsilon_r}+\sin\theta)]$ and $f_{\text{grating}}$ are often substrate-trapped Wood–Rayleigh surface waves ([[C18]]) rather than intended localized meta-atom resonances—they shift rapidly with incidence angle $\theta$ and degrade on a finite truncated panel ([[C83]]).
 4. **Assuming LPA validity right up to $p = 0.5\lambda_0$:** Avoiding propagating grating lobes does not automatically validate the [[C28|Local Periodic Approximation]] or constant susceptibility tensors ([[C08]]); steep gradients still excite strong evanescent inter-cell coupling.
 
 ## Revision History
@@ -143,3 +149,4 @@ Maximum permissible square-lattice period $p_{\max}/\lambda_0$ and exact free-sp
 | :--- | :--- |
 | 2026-12-23 | Bootstrapped baseline physical-limit entry from the *Master Concept & Limits Shortlister*. |
 | 2026-12-23 | Expanded to complete flagship limit article including free-space, internal substrate, and hexagonal lattice bounds, reciprocal k-space proof sketch (`e^{+jωt}`), custom SVG onset-frequency & Ewald-disk diagram, quantitative angle/period audit table, 15 GHz anomalous-reflector worked example, workarounds table, and paper-review red flags. |
+| 2026-12-23 | Technical & visual audit refinement: corrected `(m, n) ≠ (0, 0)` notation, added explicit phased-array steered-beam bound, distinguished thick-substrate half-space cutoff from thin-slab `TM₀` surface-wave scan blindness, proved global azimuth worst case, and rebuilt SVG diagram without label collisions. |

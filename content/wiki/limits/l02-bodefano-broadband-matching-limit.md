@@ -23,7 +23,7 @@ aliases: ['Bode-Fano Bound', 'Fano Matching Criterion', 'Gain-Bandwidth Matching
 
 ## Exact Bound / Law
 
-Using the $e^{+j\omega t}$ time-harmonic convention, suppose a passive, linear, time-invariant (LTI), lossless matching two-port $[M]$ connects a resistive generator port to a complex reactive load. Hendrik Bode (for a parallel $RC$ load) and Robert Fano (for arbitrary rational reactive loads) proved [@fano1950] that the frequency-integrated logarithmic reflection magnitude $\ln|1/\Gamma(\omega)|$ is strictly bounded by the load time constant or quality factor alone—**independent of how many lossless inductors, capacitors, stubs, or transmission-line sections are placed inside $[M]$**.
+Using the $e^{+j\omega t}$ time-harmonic convention, suppose a passive, linear, time-invariant (LTI), lossless matching two-port $[M]$ connects a resistive generator port to a complex reactive load. Hendrik Bode (1945, for a parallel $RC$ load) and Robert Fano (1950, for arbitrary rational reactive loads) proved [@fano1950] that the frequency-integrated logarithmic reflection magnitude $\ln|1/\Gamma(\omega)|$ is strictly bounded by the load time constant or quality factor alone—**independent of how many lossless inductors, capacitors, stubs, or transmission-line sections are placed inside $[M]$**.
 
 For the four canonical equivalent-circuit loads encountered in metasurface unit cells ([[C19|RLC Equivalent Circuit Modeling]]):
 
@@ -34,7 +34,7 @@ For the four canonical equivalent-circuit loads encountered in metasurface unit 
 | **Series $RC$** (capacitively loaded patch/slot) | $Z_L(\omega) = R + \frac{1}{j\omega C}$ | $\int_0^\infty \frac{1}{\omega^2}\ln\!\left|\frac{1}{\Gamma(\omega)}\right| d\omega \le \pi RC$ | $\frac{1}{\omega_1} - \frac{1}{\omega_2} \le \frac{\pi RC}{\ln(1/\Gamma_m)}$ |
 | **Parallel $RL$** (grounded dielectric slab stub) | $Y_L(\omega) = R^{-1} + \frac{1}{j\omega L}$ | $\int_0^\infty \frac{1}{\omega^2}\ln\!\left|\frac{1}{\Gamma(\omega)}\right| d\omega \le \frac{\pi L}{R}$ | $\frac{1}{\omega_1} - \frac{1}{\omega_2} \le \frac{\pi L}{R\,\ln(1/\Gamma_m)}$ |
 
-For a **resonant bandpass meta-atom** modeled as a parallel (or series) $RLC$ tank centered at $\omega_0 = 1/\sqrt{LC}$ with intrinsic unloaded quality factor $Q_L = \omega_0 R C$ (parallel) or $Q_L = \omega_0 L / R$ (series), the low-pass-to-bandpass transformation maps $\omega' = \omega_0(\omega/\omega_0 - \omega_0/\omega)$ and yields the universal **fractional bandwidth (FBW)** ceiling:
+For a **resonant bandpass meta-atom** modeled as a parallel (or series) $RLC$ tank centered at $\omega_0 = 1/\sqrt{LC}$ with intrinsic unloaded quality factor $Q_L = \omega_0 R C$ (parallel) or $Q_L = \omega_0 L / R$ (series), the low-pass-to-bandpass transformation maps $\omega' = \omega_0(\omega/\omega_0 - \omega_0/\omega)$ (preserving the total area $\int_0^\infty d\omega$) and yields the universal **fractional bandwidth (FBW)** ceiling:
 
 $$
 \int_{0}^{\infty} \ln\!\left|\frac{1}{\Gamma(\omega)}\right| d\omega \le \frac{\pi\,\omega_0}{Q_L} \quad \implies \quad Q_L \cdot \text{FBW}_{\max} = \frac{\pi}{\ln(1/\Gamma_m)} = \frac{20\pi}{|S_{11,\text{dB}}|\,\ln(10)}
@@ -42,23 +42,27 @@ $$
 
 where $\text{FBW} = (\omega_2 - \omega_1)/\omega_0 = \Delta f / f_0$ and $|S_{11,\text{dB}}| = -20\log_{10}\Gamma_m > 0$. Doubling the required return-loss depth from $-10\text{ dB}$ ($\Gamma_m = 0.3162$) to $-20\text{ dB}$ ($\Gamma_m = 0.1000$) doubles $\ln(1/\Gamma_m)$ from $1.1513$ to $2.3026$ and **cuts the maximum achievable bandwidth strictly in half**.
 
-![Maximum Q_L times fractional bandwidth product versus in-band return loss for finite-order Fano matching (n = 1, 2, 3) and the infinite-order Bode-Fano ceiling, paired with a parallel RC schematic and constant-area integral budget.](diagrams/l02-bodefano-limit.svg)
+![Maximum Q_L times fractional bandwidth product versus in-band return loss for finite-order Fano matching (n = 1, 2, 3) and the shaded infinite-order Bode-Fano forbidden ceiling, paired with a parallel RC schematic and constant-area integral budget.](diagrams/l02-bodefano-limit.svg)
 
 ## Physical Origin & Proof Sketch
 
 The Bode–Fano integral arises directly from **causality, passivity, and complex-variable analyticity** of the port reflection coefficient $\Gamma(s)$ (with Laplace variable $s = \sigma + j\omega$ under $e^{st}$):
 
-1. **Right-half-plane (RHP) analyticity and losslessness:** Because the combined system (lossless matching network $[M]$ plus passive load) is causal and passive, $|\Gamma(j\omega)| \le 1$ on the real frequency axis and $\Gamma(s)$ has no poles in the open RHP ($\operatorname{Re}(s) > 0$). By conservation of power across a lossless reciprocal two-port $[M]$, the reflection magnitude viewed from the generator equals the reflection magnitude viewed from the load resistance: $|\Gamma_{\text{in}}(j\omega)| = |\Gamma_L(j\omega)|$.
-2. **Cauchy integral theorem and Blaschke factorization:** Factor out any RHP zeros $\{z_k\}$ of $\Gamma_L(s)$ via an all-pass Blaschke product $B(s) = \prod_k (s - z_k)/(s + z_k^*)$, so that $\tilde{\Gamma}(s) = \Gamma_L(s)/B(s)$ is analytic and zero-free in the RHP with $|\tilde{\Gamma}(j\omega)| = |\Gamma_L(j\omega)|$. Consequently, $\ln[1/\tilde{\Gamma}(s)]$ is analytic throughout $\operatorname{Re}(s) > 0$. Integrating $\ln[1/\tilde{\Gamma}(s)]$ around the closed Bromwich semicircle in the RHP gives zero by Cauchy's theorem.
-3. **High-frequency asymptotic anchor (transmission zero at $s = \infty$):** For a parallel $RC$ load $Y_L(s) = G + sC$, the shunt capacitance shorts the load as $s \to \infty$ regardless of any finite lossless network placed ahead of it. Expanding $\ln[1/\Gamma_L(s)]$ as $s \to \infty$ fixes the first coefficient $A_1 = 2/(RC)$ (equivalently $2G/C$). Evaluating the imaginary-axis integral against the semicircular arc residue and observing that each RHP zero $z_k$ contributes a strictly **non-negative subtraction** yields Fano's exact inequality [@fano1950]:
+1. **Absorbing the reactive load element into the lossless network:** For a parallel $RC$ load $Y_L(s) = G + sC$ ($G = 1/R$), group the shunt capacitor $C$ together with the lossless reciprocal matching two-port $[M]$ into a composite lossless two-port $[M']$ terminated by the pure load conductance $G$. By power conservation across $[M']$, the input reflection magnitude equals the reflection magnitude viewed from $G$ into $[M']$: $|\Gamma_{\text{in}}(j\omega)| = |\Gamma_L(j\omega)|$. Causality and passivity guarantee that $\Gamma_L(s)$ is analytic with $|\Gamma_L(s)| \le 1$ throughout the open right half-plane (RHP, $\operatorname{Re}(s) > 0$).
+2. **Blaschke factorization and Cauchy's integral theorem:** Factor out any open-RHP zeros $\{z_k\}$ of $\Gamma_L(s)$ using an all-pass Blaschke product $B(s) = \prod_k (s - z_k)/(s + z_k^*)$, so that $\tilde{\Gamma}(s) = \Gamma_L(s)/B(s)$ is analytic and zero-free in $\operatorname{Re}(s) > 0$ with $|\tilde{\Gamma}(j\omega)| = |\Gamma_L(j\omega)|$. Thus $\ln[-1/\tilde{\Gamma}(s)]$ is analytic throughout the RHP, and integrating it around the closed Bromwich semicircle (up the $j\omega$-axis and clockwise around $|s| = R \to \infty$) equals zero by Cauchy's theorem.
+3. **High-frequency asymptotic anchor (transmission zero at $s = \infty$):** Viewed from $G$, the shunt capacitor shorts the port as $s \to \infty$ regardless of any finite lossless network $[M]$ ahead of it:
+   $$
+   \Gamma_L(s) = \frac{G - sC - Y_M(s)}{G + sC + Y_M(s)} = -1 + \frac{2}{sRC} + \mathcal{O}(s^{-2}) \quad (s \to \infty)
+   $$
+   Meanwhile, each RHP zero $z_k$ contributes $\ln[1/B(s)] = 2\sum_k \operatorname{Re}(z_k)/s + \mathcal{O}(s^{-2})$. Equating the $j\omega$-axis integral to the semicircular residue at infinity yields Fano's exact identity [@fano1950]:
    $$
    \int_{0}^{\infty} \ln\!\left|\frac{1}{\Gamma(\omega)}\right|\, d\omega = \frac{\pi}{RC} - \pi \sum_k \operatorname{Re}(z_k) \le \frac{\pi}{RC}
    $$
-   Adding *any* additional shunt capacitance across the matching port only shrinks the RHS; adding *any* lossless ladder sections introduces finite RHP zeros that subtract non-negative terms unless carefully distributed in a Chebyshev equal-ripple polynomial.
-4. **Connection to metasurface physics:** The [[L01|Rozanov causal thickness–bandwidth limit]] [@rozanov2000] is the distributed electromagnetic analogue of Bode–Fano—replacing the lumped shunt $RC$ transmission zero at $s = \infty$ with the low-frequency inductive short-circuit zero of a PEC-backed slab at $\lambda \to \infty$ ($s = 0$).
+   Adding any extra shunt capacitance directly across the load only shrinks $\pi/(RC)$, and any RHP zeros of $\Gamma_L(s)$ (for example, an under-coupled termination $Y_0 < G$) strictly subtract area. Even when all zeros of $\Gamma_L(s)$ lie safely in the left half-plane ($\sum \operatorname{Re}(z_k) = 0$, as in optimal finite-$n$ Chebyshev matching of a single-$RC$ load), a finite-order rational matching network cannot drop to $|\Gamma| = 1$ instantaneously outside the passband—so its **unavoidable out-of-band tail** consumes part of the $\pi/(RC)$ area and caps the usable in-band width below the $n \to \infty$ ceiling.
+4. **Connection to metasurface physics:** The [[L01|Rozanov causal thickness–bandwidth limit]] [@rozanov2000] is the distributed electromagnetic analogue of Bode–Fano—replacing the lumped shunt-$C$ transmission zero at $s = \infty$ with the low-frequency inductive short-circuit zero of a PEC-backed slab at $\lambda \to \infty$ ($s = 0$). Likewise, stacking $n$ resistive/reactive layers in a [[C45|Jaumann]] or [[C46|circuit-analog]] absorber corresponds directly to moving up the finite-order Fano matching ladder ($n = 1 \to 2 \to 3$).
 
 > [!IMPORTANT] Equality Requires Infinite-Order Matching and Zero Out-of-Band Match
-> The rectangular ceiling $Q_L \cdot \text{FBW}_{\max} = \pi/\ln(1/\Gamma_m)$ is strictly an **asymptotic supremum**: it demands (i) an infinite-order ($n \to \infty$) lossless Chebyshev network, (ii) zero RHP zeros ($\sum \operatorname{Re}(z_k) = 0$), and (iii) $|\Gamma(\omega)| = 1$ (total reflection) at every frequency outside $[\omega_1, \omega_2]$. Any practical finite-order unit cell or multi-layer absorber ([[C46]]) captures only a fraction of this area.
+> The rectangular ceiling $Q_L \cdot \text{FBW}_{\max} = \pi/\ln(1/\Gamma_m)$ is strictly an **asymptotic supremum**: it demands (i) an infinite-order ($n \to \infty$) lossless Chebyshev network, (ii) zero open-RHP zeros of $\Gamma_L(s)$ ($\sum \operatorname{Re}(z_k) = 0$), and (iii) $|\Gamma(\omega)| = 1$ (total reflection) at every frequency outside $[\omega_1, \omega_2]$. Any practical finite-order unit cell or multi-layer absorber ([[C46]]) captures only a fraction of this area.
 
 ## SI Symbol & Parameter Table
 
@@ -84,7 +88,7 @@ Bode–Fano holds strictly under **four assumptions**: (1) **linear** response, 
 
 ## Quantitative Engineering Audit
 
-For a resonant load of unloaded quality factor $Q_L$, Fano's finite-order equal-ripple Chebyshev matching theory [@fano1950] quantifies the exact achievable $Q_L \cdot \text{FBW}$ product as the number of matching sections increases from $n = 1$ (optimal real source resistance alone, $Q_L\cdot\text{FBW} = 2\Gamma_m/(1-\Gamma_m^2)$) to $n = 2$ (1 extra reactive resonator), $n = 3$ (2 extra resonators), and $n \to \infty$ (the Bode–Fano ceiling):
+For a resonant load of unloaded quality factor $Q_L$, Fano's finite-order equal-ripple Chebyshev matching theory [@fano1950] quantifies the exact achievable $Q_L \cdot \text{FBW}$ product as the total network order increases from $n = 1$ (optimal real source conductance $Y_0 = G(1+\Gamma_m^2)/(1-\Gamma_m^2)$ alone, giving $Q_L\cdot\text{FBW} = 2\Gamma_m/(1-\Gamma_m^2)$ vs. critical $Y_0 = G$, giving $2\Gamma_m/\sqrt{1-\Gamma_m^2}$) to $n = 2$ (1 extra reactive resonator), $n = 3$ (2 extra resonators), and $n \to \infty$ (the Bode–Fano ceiling):
 
 | Target $|S_{11}|$ | $\Gamma_m$ | VSWR | $\ln(1/\Gamma_m)$ | $n=1$ Critical ($Y_0=G$) | $n=1$ Optimal ($Y_0>G$) | $n=2$ (1 Extra) | $n=3$ (2 Extra) | $n=\infty$ Bode–Fano | $n=2$ Share of Ceiling |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -95,11 +99,11 @@ For a resonant load of unloaded quality factor $Q_L$, Fano's finite-order equal-
 | **$-30\text{ dB}$** | $0.0316$ | $1.07$ | $3.4539$ | $0.063$ | $0.063$ | $0.367$ | $0.560$ | **$0.910$** | $40.3\%$ |
 
 > [!TIP] The Diminishing-Returns Knee at $n = 2$ and $n = 3$
-> Adding a **single** well-tuned reactive matching section ($n = 1 \to n = 2$, e.g., stacking a second resonant metasurface layer or parasitic patch) yields a **$2.34\times$ bandwidth jump** at $-10\text{ dB}$ ($0.703 \to 1.645$) and a **$3.48\times$ jump** at $-20\text{ dB}$ ($0.202 \to 0.703$). Beyond $n = 3$ ($74.8\%$ of the $-10\text{ dB}$ ceiling), extra layers deliver rapidly diminishing bandwidth while increasing fabrication sensitivity, insertion loss, and profile thickness.
+> Adding a **single** well-tuned reactive matching resonator ($n = 1 \to n = 2$, e.g., stacking a second resonant metasurface layer or parasitic patch) yields a **$2.34\times$ bandwidth jump** at $-10\text{ dB}$ ($0.703 \to 1.645$) and a **$3.48\times$ jump** at $-20\text{ dB}$ ($0.202 \to 0.703$). Beyond $n = 3$ ($74.8\%$ of the $-10\text{ dB}$ ceiling), extra layers deliver rapidly diminishing bandwidth while increasing fabrication sensitivity, insertion loss, and profile thickness.
 
 ## Worked Numerical Example
 
-**Problem:** An X-band resonant metasurface port (or microstrip-fed reflectarray element) centered at $f_0 = 10.0\text{ GHz}$ ($\omega_0 = 6.283 \times 10^{10}\text{ rad/s}$) is represented by a parallel $RLC$ equivalent circuit with $R = 50\;\Omega$ and $Q_L = 10.0$. (a) Find $C$, $L$, and the Bode–Fano integral budget. (b) Compute the maximum achievable $-10\text{ dB}$ and $-20\text{ dB}$ bandwidths for $n = 1$ (optimal resistive match), $n = 2$ (single added matching section), and $n = \infty$ (Bode–Fano ceiling).
+**Problem:** An X-band resonant metasurface port (or microstrip-fed reflectarray element) centered at $f_0 = 10.0\text{ GHz}$ ($\omega_0 = 6.283 \times 10^{10}\text{ rad/s}$) is represented by a parallel $RLC$ equivalent circuit with $R = 50\;\Omega$ and $Q_L = 10.0$. (a) Find $C$, $L$, and the Bode–Fano integral budget. (b) Compute the maximum achievable $-10\text{ dB}$ and $-20\text{ dB}$ bandwidths for $n = 1$ (optimal resistive match), $n = 2$ (one added series-$LC$ bandpass resonator or coupled stacked patch), and $n = \infty$ (Bode–Fano ceiling).
 
 **Solution:**
 1. **Equivalent-circuit elements and integral budget:**
@@ -111,8 +115,8 @@ For a resonant load of unloaded quality factor $Q_L$, Fano's finite-order equal-
    \int_0^\infty \ln\!\left|\frac{1}{\Gamma(\omega)}\right|\, d\omega \le \frac{\pi}{RC} = \frac{\pi}{(50)(3.183 \times 10^{-12})} = 19.74\text{ Grad/s} \quad \left(\frac{1}{2RC} = 3.142\text{ GHz}\right)
    $$
 2. **At $|S_{11}| \le -10\text{ dB}$ ($\Gamma_m = 0.3162$, $\ln(1/\Gamma_m) = 1.1513$):**
-   - $n = 1$ (optimal real $Y_0 > G$): $\text{FBW} = 0.703 / 10 = 7.03\%$ ($\Delta f = 0.70\text{ GHz}$).
-   - $n = 2$ (single series $L$ or coupled patch): $\text{FBW} = 1.645 / 10 = 16.45\%$ ($\Delta f = 1.64\text{ GHz}$).
+   - $n = 1$ (optimal over-coupled real $Y_0 = 1.222\,G$): $\text{FBW} = 0.703 / 10 = 7.03\%$ ($\Delta f = 0.70\text{ GHz}$).
+   - $n = 2$ (one added series-$LC$ bandpass resonator or coupled stacked patch): $\text{FBW} = 1.645 / 10 = 16.45\%$ ($\Delta f = 1.65\text{ GHz}$).
    - $n = \infty$ (Bode–Fano ceiling): $\text{FBW}_{\max} = 2.729 / 10 = 27.29\%$ ($\Delta f_{\max} = 2.73\text{ GHz}$).
 3. **At $|S_{11}| \le -20\text{ dB}$ ($\Gamma_m = 0.1000$, $\ln(1/\Gamma_m) = 2.3026$):**
    - $n = 1$: $\text{FBW} = 2.02\%$ ($\Delta f = 0.20\text{ GHz}$).
@@ -147,3 +151,4 @@ When evaluating a broadband matching network, antenna-backed metasurface, or abs
 | :--- | :--- |
 | 2026-12-23 | Bootstrapped baseline physical-limit entry from the *Master Concept & Limits Shortlister*. |
 | 2026-12-23 | Expanded to complete flagship limit article with all four canonical load inequalities, Blaschke-product proof sketch (`e^{+jωt}`), custom SVG trade-off & equal-area diagram, exact Fano finite-order audit table (`n = 1, 2, 3, ∞`), 10 GHz worked example, workarounds table, and paper-review red flags. |
+| 2026-12-23 | Technical & visual audit refinement: corrected finite-order RHP-zero vs. out-of-band-tail explanation, fixed bandpass `n = 2` matching element terminology (series `LC` resonator), added shaded forbidden zone and resolved label collisions in SVG diagram. |

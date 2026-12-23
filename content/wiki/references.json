@@ -474,5 +474,12 @@
     "year": "1988",
     "doi": "10.1109/5.16352",
     "url": "https://doi.org/10.1109/5.16352"
+  },
+  "harrington1960": {
+    "citation": "R. F. Harrington, \"Effect of antenna size on gain, bandwidth, and efficiency\", J. Res. Natl. Bur. Stand., Sect. D (Radio Propag.), vol. 64D, no. 1, pp. 1-12, 1960.",
+    "authors": "R. F. Harrington",
+    "year": "1960",
+    "doi": "10.6028/jres.064d.003",
+    "url": "https://doi.org/10.6028/jres.064d.003"
   }
 }

@@ -1,108 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 320" font-family="Inter, -apple-system, sans-serif">
-  <rect width="780" height="320" fill="#FCFBF9" rx="8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 326" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="326" fill="#FCFBF9" rx="8"/>
 
   <!-- Left panel: Q_min vs ka (log-linear) -->
-  <g transform="translate(30,26)">
-    <rect x="0" y="0" width="440" height="266" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
-    <text x="220" y="22" text-anchor="middle" font-size="11.5" font-weight="600" fill="#162647">Minimum Radiation Q vs. Electrical Size ka</text>
+  <g transform="translate(26,22)">
+    <rect x="0" y="0" width="444" height="282" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="222" y="23" text-anchor="middle" font-size="11.5" font-weight="600" fill="#162647">Minimum Radiation Q vs. Electrical Size ka</text>
 
     <!-- Loss-limited FR-4 ceiling band (Q > 50) -->
-    <rect x="62" y="44" width="350" height="80.7" fill="#FDF2F2" opacity="0.65"/>
-    <line x1="62" y1="124.7" x2="412" y2="124.7" stroke="#B45309" stroke-width="1.2" stroke-dasharray="5,3"/>
-    <text x="406" y="119.7" text-anchor="end" font-size="8.0" font-weight="600" fill="#B45309">FR-4 ceiling Q_abs ≈ 50 (L13)</text>
+    <rect x="58" y="44" width="354" height="85.1" fill="#FDF2F2" opacity="0.65"/>
+    <line x1="58" y1="129.1" x2="412" y2="129.1" stroke="#B45309" stroke-width="1.3" stroke-dasharray="5,3"/>
+    <text x="406" y="124.1" text-anchor="end" font-size="8.0" font-weight="600" fill="#B45309">FR-4 dielectric ceiling Q<tspan dy="2" font-size="72%">abs</tspan><tspan dy="-2"> ≈ 50 (L13)</tspan></text>
 
-    <!-- Horizontal grid (1, 10, 100, 1000) -->
-    <line x1="62" y1="162.2" x2="412" y2="162.2" stroke="#ECE9E2" stroke-dasharray="3,3"/>
-    <line x1="62" y1="108.5" x2="412" y2="108.5" stroke="#ECE9E2" stroke-dasharray="3,3"/>
-    <line x1="62" y1="54.8" x2="412" y2="54.8" stroke="#ECE9E2" stroke-dasharray="3,3"/>
+    <!-- Horizontal grid (10, 100, 1000) -->
+    <line x1="58" y1="164.0" x2="412" y2="164.0" stroke="#ECE9E2" stroke-dasharray="3,3"/>
+    <line x1="58" y1="114.0" x2="412" y2="114.0" stroke="#ECE9E2" stroke-dasharray="3,3"/>
+    <line x1="58" y1="64.0" x2="412" y2="64.0" stroke="#ECE9E2" stroke-dasharray="3,3"/>
 
     <!-- Vertical grid (0.2, 0.3, 0.5, 0.7, 0.9) -->
-    <line x1="100.9" y1="44" x2="100.9" y2="216" stroke="#ECE9E2" stroke-dasharray="3,3"/>
-    <line x1="139.8" y1="44" x2="139.8" y2="216" stroke="#ECE9E2" stroke-dasharray="3,3"/>
-    <line x1="217.6" y1="44" x2="217.6" y2="216" stroke="#ECE9E2" stroke-dasharray="3,3"/>
-    <line x1="295.3" y1="44" x2="295.3" y2="216" stroke="#ECE9E2" stroke-dasharray="3,3"/>
-    <line x1="373.1" y1="44" x2="373.1" y2="216" stroke="#ECE9E2" stroke-dasharray="3,3"/>
+    <line x1="97.3" y1="44" x2="97.3" y2="214" stroke="#ECE9E2" stroke-dasharray="3,3"/>
+    <line x1="136.7" y1="44" x2="136.7" y2="214" stroke="#ECE9E2" stroke-dasharray="3,3"/>
+    <line x1="215.3" y1="44" x2="215.3" y2="214" stroke="#ECE9E2" stroke-dasharray="3,3"/>
+    <line x1="294.0" y1="44" x2="294.0" y2="214" stroke="#ECE9E2" stroke-dasharray="3,3"/>
+    <line x1="372.7" y1="44" x2="372.7" y2="214" stroke="#ECE9E2" stroke-dasharray="3,3"/>
 
     <!-- Axes -->
-    <line x1="62" y1="216" x2="412" y2="216" stroke="#3D4A5C" stroke-width="1.3"/>
-    <line x1="62" y1="44" x2="62" y2="216" stroke="#3D4A5C" stroke-width="1.3"/>
+    <line x1="58" y1="214" x2="412" y2="214" stroke="#3D4A5C" stroke-width="1.3"/>
+    <line x1="58" y1="44" x2="58" y2="214" stroke="#3D4A5C" stroke-width="1.3"/>
 
     <!-- Curves -->
-    <path d="M67.8,44.2 L73.7,52.7 L79.5,60.3 L85.3,67.1 L91.2,73.2 L97.0,78.9 L102.8,84.1 L108.7,88.9 L114.5,93.3 L120.3,97.5 L126.2,101.4 L132.0,105.1 L137.8,108.6 L143.7,111.8 L149.5,114.9 L155.3,117.9 L161.2,120.7 L167.0,123.4 L172.8,125.9 L178.7,128.4 L184.5,130.7 L190.3,132.9 L196.2,135.1 L202.0,137.1 L207.8,139.1 L213.7,141.0 L219.5,142.8 L225.3,144.6 L231.2,146.3 L237.0,148.0 L242.8,149.5 L248.7,151.1 L254.5,152.6 L260.3,154.0 L266.2,155.4 L272.0,156.7 L277.8,158.0 L283.7,159.3 L289.5,160.5 L295.3,161.7 L301.2,162.9 L307.0,164.0 L312.8,165.1 L318.7,166.1 L324.5,167.2 L330.3,168.2 L336.2,169.1 L342.0,170.1 L347.8,171.0 L353.7,171.9 L359.5,172.8 L365.3,173.7 L371.2,174.5 L377.0,175.3 L382.8,176.1 L388.7,176.9 L394.5,177.6 L400.3,178.4 L406.2,179.1 L412.0,179.8" fill="none" stroke="#2A5480" stroke-width="1.8" stroke-dasharray="5,3"/>
-    <path d="M62.0,54.5 L67.8,64.2 L73.7,72.7 L79.5,80.3 L85.3,87.1 L91.2,93.2 L97.0,98.9 L102.8,104.1 L108.7,108.9 L114.5,113.3 L120.3,117.5 L126.2,121.4 L132.0,125.1 L137.8,128.6 L143.7,131.8 L149.5,134.9 L155.3,137.9 L161.2,140.7 L167.0,143.4 L172.8,145.9 L178.7,148.4 L184.5,150.7 L190.3,152.9 L196.2,155.1 L202.0,157.1 L207.8,159.1 L213.7,161.0 L219.5,162.9 L225.3,164.6 L231.2,166.3 L237.0,168.0 L242.8,169.6 L248.7,171.1 L254.5,172.6 L260.3,174.0 L266.2,175.4 L272.0,176.7 L277.8,178.0 L283.7,179.3 L289.5,180.5 L295.3,181.7 L301.2,182.9 L307.0,184.0 L312.8,185.1 L318.7,186.1 L324.5,187.2 L330.3,188.2 L336.2,189.1 L342.0,190.1 L347.8,191.0 L353.7,191.9 L359.5,192.8 L365.3,193.7 L371.2,194.5 L377.0,195.3 L382.8,196.1 L388.7,196.9 L394.5,197.6 L400.3,198.4 L406.2,199.1 L412.0,199.8" fill="none" stroke="#8B2635" stroke-width="2.2"/>
-    <path d="M62.0,70.5 L67.8,80.1 L73.7,88.5 L79.5,96.0 L85.3,102.7 L91.2,108.7 L97.0,114.3 L102.8,119.3 L108.7,124.0 L114.5,128.3 L120.3,132.3 L126.2,136.1 L132.0,139.6 L137.8,142.9 L143.7,146.1 L149.5,149.0 L155.3,151.8 L161.2,154.4 L167.0,156.9 L172.8,159.3 L178.7,161.5 L184.5,163.7 L190.3,165.7 L196.2,167.7 L202.0,169.6 L207.8,171.4 L213.7,173.1 L219.5,174.7 L225.3,176.3 L231.2,177.8 L237.0,179.3 L242.8,180.7 L248.7,182.0 L254.5,183.3 L260.3,184.6 L266.2,185.8 L272.0,187.0 L277.8,188.1 L283.7,189.2 L289.5,190.2 L295.3,191.3 L301.2,192.2 L307.0,193.2 L312.8,194.1 L318.7,195.0 L324.5,195.9 L330.3,196.8 L336.2,197.6 L342.0,198.4 L347.8,199.2 L353.7,199.9 L359.5,200.7 L365.3,201.4 L371.2,202.1 L377.0,202.8 L382.8,203.4 L388.7,204.1 L394.5,204.7 L400.3,205.3 L406.2,205.9 L412.0,206.5" fill="none" stroke="#1B6B4A" stroke-width="2.0"/>
+    <path d="M63.9,45.7 L69.8,53.7 L75.7,60.8 L81.6,67.2 L87.5,73.0 L93.4,78.4 L99.3,83.3 L105.2,87.9 L111.1,92.2 L117.0,96.3 L122.9,100.1 L128.8,103.7 L134.7,107.1 L140.6,110.3 L146.5,113.4 L152.4,116.3 L158.3,119.1 L164.2,121.8 L170.1,124.4 L176.0,126.9 L181.9,129.3 L187.8,131.6 L193.7,133.8 L199.6,136.0 L205.5,138.1 L211.4,140.1 L217.3,142.1 L223.2,144.0 L229.1,145.8 L235.0,147.6 L240.9,149.4 L246.8,151.1 L252.7,152.8 L258.6,154.4 L264.5,156.0 L270.4,157.5 L276.3,159.0 L282.2,160.5 L288.1,161.9 L294.0,163.3 L299.9,164.7 L305.8,166.1 L311.7,167.4 L317.6,168.7 L323.5,170.0 L329.4,171.2 L335.3,172.5 L341.2,173.7 L347.1,174.8 L353.0,176.0" fill="none" stroke="#2A5480" stroke-width="1.8" stroke-dasharray="5,3"/>
+    <path d="M58.0,63.8 L63.9,72.8 L69.8,80.7 L75.7,87.8 L81.6,94.1 L87.5,99.8 L93.4,105.0 L99.3,109.9 L105.2,114.3 L111.1,118.5 L117.0,122.4 L122.9,126.0 L128.8,129.4 L134.7,132.7 L140.6,135.7 L146.5,138.6 L152.4,141.3 L158.3,144.0 L164.2,146.4 L170.1,148.8 L176.0,151.1 L181.9,153.3 L187.8,155.3 L193.7,157.3 L199.6,159.2 L205.5,161.1 L211.4,162.9 L217.3,164.6 L223.2,166.2 L229.1,167.8 L235.0,169.3 L240.9,170.8 L246.8,172.2 L252.7,173.6 L258.6,174.9 L264.5,176.2 L270.4,177.5 L276.3,178.7 L282.2,179.9 L288.1,181.0 L294.0,182.1 L299.9,183.2 L305.8,184.2 L311.7,185.2 L317.6,186.2 L323.5,187.2 L329.4,188.1 L335.3,189.0 L341.2,189.9 L347.1,190.8 L353.0,191.6 L358.9,192.4 L364.8,193.2 L370.7,194.0 L376.6,194.8 L382.5,195.5 L388.4,196.2 L394.3,196.9 L400.2,197.6 L406.1,198.3 L412.0,198.9" fill="none" stroke="#8B2635" stroke-width="2.2"/>
+    <path d="M58.0,78.6 L63.9,87.6 L69.8,95.4 L75.7,102.4 L81.6,108.6 L87.5,114.2 L93.4,119.4 L99.3,124.1 L105.2,128.4 L111.1,132.4 L117.0,136.2 L122.9,139.7 L128.8,143.0 L134.7,146.0 L140.6,148.9 L146.5,151.7 L152.4,154.3 L158.3,156.7 L164.2,159.0 L170.1,161.2 L176.0,163.3 L181.9,165.3 L187.8,167.2 L193.7,169.1 L199.6,170.8 L205.5,172.5 L211.4,174.1 L217.3,175.6 L223.2,177.1 L229.1,178.5 L235.0,179.8 L240.9,181.1 L246.8,182.4 L252.7,183.6 L258.6,184.8 L264.5,185.9 L270.4,187.0 L276.3,188.0 L282.2,189.1 L288.1,190.0 L294.0,191.0 L299.9,191.9 L305.8,192.8 L311.7,193.7 L317.6,194.5 L323.5,195.3 L329.4,196.1 L335.3,196.9 L341.2,197.6 L347.1,198.3 L353.0,199.1 L358.9,199.7 L364.8,200.4 L370.7,201.1 L376.6,201.7 L382.5,202.3 L388.4,202.9 L394.3,203.5 L400.2,204.1 L406.1,204.6 L412.0,205.2" fill="none" stroke="#1B6B4A" stroke-width="2.0"/>
 
-    <!-- Benchmark markers on single-mode Chu curve -->
-    <circle cx="100.9" cy="102.4" r="3.3" fill="#8B2635"/>
-    <text x="106.9" y="97.4" font-size="8.0" font-weight="600" fill="#8B2635">130</text>
-    <circle cx="139.8" cy="129.7" r="3.3" fill="#8B2635"/>
-    <text x="145.8" y="124.7" font-size="8.0" font-weight="600" fill="#8B2635">40.4</text>
-    <circle cx="217.6" cy="162.2" r="3.3" fill="#8B2635"/>
-    <text x="223.6" y="157.2" font-size="8.0" font-weight="600" fill="#8B2635">10.0</text>
-    <circle cx="368.4" cy="194.1" r="3.2" fill="#8B2635"/>
-    <text x="366.4" y="186.1" text-anchor="middle" font-size="7.8" font-weight="600" fill="#8B2635">2.55</text>
+    <!-- Benchmark markers on single-mode Chu curve (placed cleanly away from lines!) -->
+    <circle cx="97.3" cy="108.3" r="3.2" fill="#8B2635"/>
+    <text x="103.3" y="110.3" font-size="8.0" font-weight="600" fill="#8B2635">130</text>
+
+    <circle cx="136.7" cy="133.7" r="3.2" fill="#8B2635"/>
+    <text x="148.5" y="137.5" font-size="8.0" font-weight="600" fill="#8B2635">40.4</text>
+
+    <circle cx="215.3" cy="164.0" r="3.2" fill="#8B2635"/>
+    <text x="221.3" y="159.0" font-size="8.0" font-weight="600" fill="#8B2635">10.0</text>
+
+    <circle cx="368.3" cy="193.7" r="3.1" fill="#8B2635"/>
+    <text x="368.3" y="185.7" text-anchor="middle" font-size="7.9" font-weight="600" fill="#8B2635">2.55</text>
 
     <!-- Y-axis ticks -->
-    <text x="54" y="219" text-anchor="end" font-size="9" fill="#647182">1</text>
-    <text x="54" y="165.2" text-anchor="end" font-size="9" fill="#647182">10</text>
-    <text x="54" y="111.5" text-anchor="end" font-size="9" fill="#647182">100</text>
-    <text x="54" y="57.8" text-anchor="end" font-size="9" fill="#647182">10³</text>
-    <text x="19" y="130" text-anchor="middle" font-size="9.5" fill="#3D4A5C" transform="rotate(-90 19 130)">Minimum Quality Factor Q_min (log)</text>
+    <text x="50" y="217.5" text-anchor="end" font-size="9" fill="#647182">1</text>
+    <text x="50" y="167.0" text-anchor="end" font-size="9" fill="#647182">10</text>
+    <text x="50" y="117.0" text-anchor="end" font-size="9" fill="#647182">100</text>
+    <text x="50" y="67.0" text-anchor="end" font-size="9" fill="#647182">10<tspan dy="-3" font-size="72%">3</tspan></text>
+    <text x="19" y="130" text-anchor="middle" font-size="9.5" fill="#3D4A5C" transform="rotate(-90 19 130)">Minimum Radiation Q<tspan dy="2" font-size="72%">min</tspan><tspan dy="-2"> (log scale)</tspan></text>
 
     <!-- X-axis ticks -->
-    <text x="62.0" y="230" text-anchor="middle" font-size="9" fill="#647182">0.1</text>
-    <text x="100.9" y="230" text-anchor="middle" font-size="9" fill="#647182">0.2</text>
-    <text x="139.8" y="230" text-anchor="middle" font-size="9" fill="#647182">0.3</text>
-    <text x="217.6" y="230" text-anchor="middle" font-size="9" fill="#647182">0.5</text>
-    <text x="295.3" y="230" text-anchor="middle" font-size="9" fill="#647182">0.7</text>
-    <text x="373.1" y="230" text-anchor="middle" font-size="9" fill="#647182">0.9</text>
-    <text x="412.0" y="230" text-anchor="middle" font-size="9" fill="#647182">1.0</text>
-    <text x="237" y="246" text-anchor="middle" font-size="9.5" fill="#3D4A5C">Electrical Size ka = 2πa / λ₀</text>
+    <text x="58.0" y="229" text-anchor="middle" font-size="9" fill="#647182">0.1</text>
+    <text x="97.3" y="229" text-anchor="middle" font-size="9" fill="#647182">0.2</text>
+    <text x="136.7" y="229" text-anchor="middle" font-size="9" fill="#647182">0.3</text>
+    <text x="215.3" y="229" text-anchor="middle" font-size="9" fill="#647182">0.5</text>
+    <text x="294.0" y="229" text-anchor="middle" font-size="9" fill="#647182">0.7</text>
+    <text x="372.7" y="229" text-anchor="middle" font-size="9" fill="#647182">0.9</text>
+    <text x="412.0" y="229" text-anchor="middle" font-size="9" fill="#647182">1.0</text>
+    <text x="235" y="247" text-anchor="middle" font-size="9.5" fill="#3D4A5C">Electrical Size ka = 2πa / λ<tspan dy="2" font-size="72%">0</tspan></text>
 
     <!-- Legend -->
-    <rect x="236" y="50" width="170" height="54" rx="4" fill="#FFFFFF" stroke="#E6E3DC"/>
-    <line x1="245" y1="63" x2="264" y2="63" stroke="#2A5480" stroke-width="1.8" stroke-dasharray="4,2"/>
-    <text x="269" y="66" font-size="8.1" fill="#3D4A5C">PEC disk (Gustafsson, ≈2.36×)</text>
-    <line x1="245" y1="78" x2="264" y2="78" stroke="#8B2635" stroke-width="2.2"/>
-    <text x="269" y="81" font-size="8.1" fill="#162647">Single TE₁ or TM₁ (Chu–McLean)</text>
-    <line x1="245" y1="93" x2="264" y2="93" stroke="#1B6B4A" stroke-width="2.0"/>
-    <text x="269" y="96" font-size="8.1" fill="#3D4A5C">Dual TE₁ + TM₁ (equal power)</text>
+    <rect x="220" y="48" width="186" height="56" rx="4" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <line x1="229" y1="62" x2="248" y2="62" stroke="#2A5480" stroke-width="1.8" stroke-dasharray="4,2"/>
+    <text x="254" y="65" font-size="8.0" fill="#3D4A5C">PEC disk (Gustafsson, 9π/8 · (ka)<tspan dy="-2.5" font-size="72%">−3</tspan><tspan dy="2.5">)</tspan></text>
+    <line x1="229" y1="77" x2="248" y2="77" stroke="#8B2635" stroke-width="2.2"/>
+    <text x="254" y="80" font-size="8.0" fill="#162647">Single TE<tspan dy="2" font-size="72%">1</tspan><tspan dy="-2">/TM</tspan><tspan dy="2" font-size="72%">1</tspan><tspan dy="-2"> (Chu–McLean)</tspan></text>
+    <line x1="229" y1="92" x2="248" y2="92" stroke="#1B6B4A" stroke-width="2.0"/>
+    <text x="254" y="95" font-size="8.0" fill="#3D4A5C">Dual TE<tspan dy="2" font-size="72%">1</tspan><tspan dy="-2"> + TM</tspan><tspan dy="2" font-size="72%">1</tspan><tspan dy="-2"> (equal power)</tspan></text>
 
-    <text x="220" y="259" text-anchor="middle" font-size="8.1" fill="#647182">Q_min(ka) = 1/(ka)³ + 1/(ka)  [single];  1/(2ka³) + 1/(ka)  [dual TE+TM]</text>
+    <text x="222" y="268" text-anchor="middle" font-size="8.0" fill="#647182">Q<tspan dy="2" font-size="72%">min</tspan><tspan dy="-2">(ka) = (ka)</tspan><tspan dy="-2.5" font-size="72%">−3</tspan><tspan dy="2.5"> + (ka)</tspan><tspan dy="-2.5" font-size="72%">−1</tspan><tspan dy="2.5"> [single];  ½(ka)</tspan><tspan dy="-2.5" font-size="72%">−3</tspan><tspan dy="2.5"> + (ka)</tspan><tspan dy="-2.5" font-size="72%">−1</tspan><tspan dy="2.5"> [dual]</tspan></text>
   </g>
 
   <!-- Right panel: Chu sphere & reactive near field vs Gustafsson planar -->
-  <g transform="translate(490,26)">
-    <rect x="0" y="0" width="260" height="266" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
-    <text x="130" y="22" text-anchor="middle" font-size="11.5" font-weight="600" fill="#162647">Bounding Volume &amp; Near Field</text>
-    <text x="130" y="36" text-anchor="middle" font-size="8.8" fill="#647182">Stored reactive energy vs. radiation</text>
+  <g transform="translate(486,22)">
+    <rect x="0" y="0" width="268" height="282" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="134" y="23" text-anchor="middle" font-size="11.5" font-weight="600" fill="#162647">Bounding Volume &amp; Near Field</text>
+    <text x="134" y="38" text-anchor="middle" font-size="8.6" fill="#647182">Stored reactive energy vs. radiated power</text>
 
-    <!-- Chu sphere schematic -->
-    <circle cx="130" cy="112" r="56" fill="#EBF2F8" stroke="#2A5480" stroke-width="1.3" stroke-dasharray="4,3"/>
-    <circle cx="130" cy="112" r="32" fill="#FFFFFF" stroke="#8B2635" stroke-width="1.1" stroke-dasharray="2,2"/>
+    <!-- Chu sphere schematic (cleanly sized with callout above sphere!) -->
+    <text x="134" y="54" text-anchor="middle" font-size="7.8" font-weight="600" fill="#8B2635">Exterior reactive W<tspan dy="2" font-size="72%">e</tspan><tspan dy="-2">, W</tspan><tspan dy="2" font-size="72%">m</tspan><tspan dy="-2"> ∝ (ka)</tspan><tspan dy="-2.5" font-size="72%">−3</tspan></text>
+    <circle cx="134" cy="116" r="52" fill="#EBF2F8" stroke="#2A5480" stroke-width="1.3" stroke-dasharray="4,3"/>
+    <circle cx="134" cy="116" r="28" fill="#FFFFFF" stroke="#8B2635" stroke-width="1.1" stroke-dasharray="2,2"/>
     <!-- Meta-atom dipole bar -->
-    <rect x="108" y="106" width="44" height="12" rx="3" fill="#162647"/>
-    <text x="130" y="114.5" text-anchor="middle" font-size="6.8" font-weight="600" fill="#FFFFFF">meta-atom</text>
+    <rect x="112" y="110" width="44" height="12" rx="3" fill="#162647"/>
+    <text x="134" y="118.5" text-anchor="middle" font-size="6.8" font-weight="600" fill="#FFFFFF">meta-atom</text>
     <!-- Radius line -->
-    <line x1="130" y1="112" x2="176" y2="82" stroke="#162647" stroke-width="1.2"/>
-    <text x="158" y="92" font-size="8.5" font-weight="600" fill="#162647">a</text>
-    <!-- Reactive loops -->
-    <text x="130" y="72" text-anchor="middle" font-size="7.6" fill="#8B2635">Reactive Wₑ, Wₘ ∝ (ka)⁻³</text>
+    <line x1="134" y1="116" x2="176" y2="86" stroke="#162647" stroke-width="1.2"/>
+    <text x="160" y="95" font-size="8.5" font-weight="600" fill="#162647">a</text>
     <!-- Far-field arrows -->
-    <line x1="186" y1="112" x2="215" y2="112" stroke="#1B6B4A" stroke-width="1.5"/>
-    <polygon points="215,108 223,112 215,116" fill="#1B6B4A"/>
-    <line x1="74" y1="112" x2="45" y2="112" stroke="#1B6B4A" stroke-width="1.5"/>
-    <polygon points="45,108 37,112 45,116" fill="#1B6B4A"/>
-    <text x="220" y="103" text-anchor="middle" font-size="7.5" font-weight="600" fill="#1B6B4A">P_rad</text>
-    <text x="42" y="103" text-anchor="middle" font-size="7.5" font-weight="600" fill="#1B6B4A">P_rad</text>
+    <line x1="186" y1="116" x2="218" y2="116" stroke="#1B6B4A" stroke-width="1.5"/>
+    <polygon points="218,112 226,116 218,120" fill="#1B6B4A"/>
+    <line x1="82" y1="116" x2="50" y2="116" stroke="#1B6B4A" stroke-width="1.5"/>
+    <polygon points="50,112 42,116 50,120" fill="#1B6B4A"/>
+    <text x="224" y="106" text-anchor="middle" font-size="7.8" font-weight="600" fill="#1B6B4A">P<tspan dy="2" font-size="72%">rad</tspan></text>
+    <text x="44" y="106" text-anchor="middle" font-size="7.8" font-weight="600" fill="#1B6B4A">P<tspan dy="2" font-size="72%">rad</tspan></text>
 
-    <!-- Gustafsson planar comparison box -->
-    <rect x="18" y="182" width="224" height="72" rx="4" fill="#FCFBF9" stroke="#E6E3DC"/>
-    <text x="130" y="198" text-anchor="middle" font-size="8.8" font-weight="600" fill="#162647">Gustafsson Shape Tightening</text>
-    <ellipse cx="66" cy="222" rx="26" ry="5" fill="#2A5480" opacity="0.85"/>
-    <circle cx="66" cy="222" r="26" fill="none" stroke="#8B2635" stroke-width="0.9" stroke-dasharray="3,2"/>
-    <text x="166" y="216" text-anchor="middle" font-size="7.8" fill="#3D4A5C">Flat disk wastes sphere volume:</text>
-    <text x="166" y="229" text-anchor="middle" font-size="8.1" font-weight="600" fill="#2A5480">γₑ,disk = (16/3)a³ vs. 4πa³</text>
-    <text x="166" y="243" text-anchor="middle" font-size="7.8" fill="#647182">⇒ Q_disk ≥ 2.36 × Q_sphere (TM₁)</text>
+    <!-- Gustafsson planar comparison box (zero overlap with header!) -->
+    <rect x="16" y="182" width="236" height="86" rx="4" fill="#FCFBF9" stroke="#E6E3DC"/>
+    <text x="134" y="198" text-anchor="middle" font-size="8.8" font-weight="600" fill="#162647">Gustafsson Planar Shape Tightening</text>
+    <circle cx="56" cy="233" r="24" fill="none" stroke="#8B2635" stroke-width="1.0" stroke-dasharray="3,2"/>
+    <ellipse cx="56" cy="233" rx="24" ry="4.5" fill="#2A5480" opacity="0.88"/>
+    <text x="166" y="218" text-anchor="middle" font-size="7.8" fill="#3D4A5C">Flat disk wastes spherical volume:</text>
+    <text x="166" y="233" text-anchor="middle" font-size="8.1" font-weight="600" fill="#2A5480">γ<tspan dy="2" font-size="72%">e,disk</tspan><tspan dy="-2"> = (16/3)a</tspan><tspan dy="-2.5" font-size="72%">3</tspan><tspan dy="2.5"> vs. 4πa</tspan><tspan dy="-2.5" font-size="72%">3</tspan></text>
+    <text x="166" y="249" text-anchor="middle" font-size="7.8" fill="#647182">⇒ Q<tspan dy="2" font-size="72%">disk</tspan><tspan dy="-2"> ≥ 3.53(ka)</tspan><tspan dy="-2.5" font-size="72%">−3</tspan><tspan dy="2.5"> (2.36× shell)</tspan></text>
   </g>
 </svg>
