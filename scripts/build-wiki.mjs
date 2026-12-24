@@ -671,6 +671,29 @@ function main() {
     if (!checkBalancedDisplayMath(e.body)) {
       errors.push(`Unbalanced $$ display math delimiters in ${e.relPath}`);
     }
+
+    // Validate embedded custom SVG diagrams (required for all complete entries)
+    const diagramMatches = [...e.body.matchAll(/!\[[^\]]*\]\((?:\.\/)?(diagrams\/[^)\s]+\.svg)\)/gi)];
+    let validDiagramCount = 0;
+    for (const m of diagramMatches) {
+      const relDiag = m[1];
+      const absDiag = path.join(CONTENT_DIR, relDiag);
+      if (!fs.existsSync(absDiag)) {
+        errors.push(`Missing SVG diagram "${relDiag}" referenced in ${e.relPath}`);
+        continue;
+      }
+      const svgContent = fs.readFileSync(absDiag, "utf8");
+      if (!/<svg[\s>]/i.test(svgContent) || !/<\/svg>/i.test(svgContent)) {
+        errors.push(`Malformed SVG diagram "${relDiag}" (missing <svg>...</svg>) referenced in ${e.relPath}`);
+        continue;
+      }
+      validDiagramCount++;
+    }
+    if (String(e.status).toLowerCase() === "complete" && validDiagramCount === 0) {
+      errors.push(
+        `Missing required custom SVG diagram (![caption](diagrams/${e.id.toLowerCase()}-<slug>.svg)) in complete entry ${e.relPath} — every complete MetaPedia article MUST include a custom SVG schematic (see WIKI_WORKFLOW.md).`
+      );
+    }
   }
 
   // 2. Validate frontmatter cross-links & references

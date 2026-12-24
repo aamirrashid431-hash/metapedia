@@ -26,15 +26,17 @@ You can edit any Markdown file directly in GitHub's web editor (`Edit on GitHub 
 3. Bump `last_updated` in frontmatter and append a row to the article's `## Revision History` table.
 4. Commit to `main`—every page's **View History** link automatically points to Git's full commit history.
 
-## 3. Custom SVG Diagrams
+## 3. Custom SVG Diagrams (Required)
 
-Place clean, self-contained SVG diagrams inside `content/wiki/diagrams/` and reference them in Markdown as:
+Every `status: 'complete'` article **must** include at least one dedicated, publication-quality custom SVG schematic placed inside `content/wiki/diagrams/<id>-<slug>.svg` and embedded in Markdown as:
 
 ```markdown
 ![Caption describing the schematic](diagrams/c01-surface-equivalence.svg)
 ```
 
-Use the palette `#162647` (Oxford Navy), `#2A5480` (Slate Blue), `#8B2635` (Crimson for limits/magnetic terms), `#1B6B4A` (Emerald), and `#8C6D3F` (Muted Gold) on transparent or `#FCFBF9` backgrounds so figures blend seamlessly into articles.
+- **Build-time enforcement:** `scripts/build-wiki.mjs` and GitHub Actions CI automatically fail if any `complete` article lacks an embedded local `.svg` diagram, points to a missing file, or contains malformed `<svg>...</svg>` markup.
+- **Visual standards:** Include an explicit `viewBox`, crisp high-contrast labels, zero overlapping text, and well-formed XML (verify with `python3 -c "import xml.etree.ElementTree as ET; ET.parse('content/wiki/diagrams/<file>.svg')"`).
+- **Color palette:** `#162647` (Oxford Navy), `#2A5480` (Slate Blue), `#8B2635` (Crimson for limits/magnetic terms), `#1B6B4A` (Emerald), and `#8C6D3F` (Muted Gold) on transparent or `#FCFBF9` backgrounds so figures blend seamlessly into articles.
 
 ## 4. Twice-Daily Automated Expansion Schedule
 

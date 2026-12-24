@@ -10,7 +10,7 @@ An open, Wikipedia-style academic encyclopedia consolidating **84 core theoretic
 ## Architecture
 
 - **Source-only repository:** Clean Markdown articles (`content/wiki/concepts/`, `content/wiki/limits/`), custom SVGs (`content/wiki/diagrams/`), and a single DOI-verified bibliography (`content/wiki/references.json`).
-- **Zero-dependency static build:** `scripts/build-wiki.mjs` validates frontmatter, `[[ID]]` wiki-links, `[@key]` citations, and balanced KaTeX blocks before compiling `dist/`.
+- **Zero-dependency static build:** `scripts/build-wiki.mjs` validates frontmatter, `[[ID]]` wiki-links, `[@key]` citations, balanced KaTeX blocks, and mandatory custom `.svg` diagrams for all `complete` articles before compiling `dist/`.
 - **Automatic deployment:** Every push to `main` triggers GitHub Actions (`.github/workflows/deploy.yml`) to rebuild and publish to GitHub Pages.
 
 ## Local Build & Validation
