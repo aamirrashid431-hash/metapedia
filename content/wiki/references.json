@@ -481,5 +481,96 @@
     "year": "1960",
     "doi": "10.6028/jres.064d.003",
     "url": "https://doi.org/10.6028/jres.064d.003"
+  },
+  "asadchy2017prx": {
+    "citation": "V. S. Asadchy, A. Díaz-Rubio, S. N. Tcvetkova, D.-H. Kwon, et al. \"Flat Engineered Multichannel Reflectors\", Phys. Rev. X, vol. 7, pp. 031046, 2017.",
+    "authors": "V. S. Asadchy, A. Díaz-Rubio, S. N. Tcvetkova, D.-H. Kwon, et al.",
+    "year": "2017",
+    "doi": "10.1103/physrevx.7.031046",
+    "url": "https://doi.org/10.1103/physrevx.7.031046"
+  },
+  "wong2018": {
+    "citation": "A. M. H. Wong, G. V. Eleftheriades, \"Perfect Anomalous Reflection with a Bipartite Huygens' Metasurface\", Phys. Rev. X, vol. 8, pp. 011036, 2018.",
+    "authors": "A. M. H. Wong, G. V. Eleftheriades",
+    "year": "2018",
+    "doi": "10.1103/physrevx.8.011036",
+    "url": "https://doi.org/10.1103/physrevx.8.011036"
+  },
+  "landy2008": {
+    "citation": "N. I. Landy, S. Sajuyigbe, J. J. Mock, D. R. Smith, et al. \"Perfect Metamaterial Absorber\", Phys. Rev. Lett., vol. 100, pp. 207402, 2008.",
+    "authors": "N. I. Landy, S. Sajuyigbe, J. J. Mock, D. R. Smith, et al.",
+    "year": "2008",
+    "doi": "10.1103/physrevlett.100.207402",
+    "url": "https://doi.org/10.1103/physrevlett.100.207402"
+  },
+  "chong2010": {
+    "citation": "Y. D. Chong, L. Ge, H. Cao, A. D. Stone, \"Coherent Perfect Absorbers: Time-Reversed Lasers\", Phys. Rev. Lett., vol. 105, pp. 053901, 2010.",
+    "authors": "Y. D. Chong, L. Ge, H. Cao, A. D. Stone",
+    "year": "2010",
+    "doi": "10.1103/physrevlett.105.053901",
+    "url": "https://doi.org/10.1103/physrevlett.105.053901"
+  },
+  "thongrattanasiri2012": {
+    "citation": "S. Thongrattanasiri, F. H. L. Koppens, F. J. García de Abajo, \"Complete Optical Absorption in Periodically Patterned Graphene\", Phys. Rev. Lett., vol. 108, pp. 047401, 2012.",
+    "authors": "S. Thongrattanasiri, F. H. L. Koppens, F. J. García de Abajo",
+    "year": "2012",
+    "doi": "10.1103/physrevlett.108.047401",
+    "url": "https://doi.org/10.1103/physrevlett.108.047401"
+  },
+  "tretyakov2015": {
+    "citation": "S. A. Tretyakov, \"Metasurfaces for general transformations of electromagnetic fields\", Phil. Trans. R. Soc. A, vol. 373, pp. 20140362, 2015.",
+    "authors": "S. A. Tretyakov",
+    "year": "2015",
+    "doi": "10.1098/rsta.2014.0362",
+    "url": "https://doi.org/10.1098/rsta.2014.0362"
+  },
+  "tucker2005": {
+    "citation": "R. S. Tucker, P.-C. Ku, C. J. Chang-Hasnain, \"Slow-light optical buffers: capabilities and fundamental limitations\", J. Lightwave Technol., vol. 23, pp. 4046-4066, 2005.",
+    "authors": "R. S. Tucker, P.-C. Ku, C. J. Chang-Hasnain",
+    "year": "2005",
+    "doi": "10.1109/jlt.2005.853125",
+    "url": "https://doi.org/10.1109/jlt.2005.853125"
+  },
+  "miller2007": {
+    "citation": "D. A. B. Miller, \"Fundamental Limit to Linear One-Dimensional Slow Light Structures\", Phys. Rev. Lett., vol. 99, pp. 203903, 2007.",
+    "authors": "D. A. B. Miller",
+    "year": "2007",
+    "doi": "10.1103/physrevlett.99.203903",
+    "url": "https://doi.org/10.1103/physrevlett.99.203903"
+  },
+  "chen2018nn": {
+    "citation": "W. T. Chen, A. Y. Zhu, V. Sanjeev, M. Khorasaninejad, et al. \"A broadband achromatic metalens for focusing and imaging in the visible\", Nat. Nanotechnol., vol. 13, pp. 220-226, 2018.",
+    "authors": "W. T. Chen, A. Y. Zhu, V. Sanjeev, M. Khorasaninejad, et al.",
+    "year": "2018",
+    "doi": "10.1038/s41565-017-0034-6",
+    "url": "https://doi.org/10.1038/s41565-017-0034-6"
+  },
+  "wang2018nn": {
+    "citation": "S. Wang, P. C. Wu, V.-C. Su, Y.-C. Lai, et al. \"A broadband achromatic metalens in the visible\", Nat. Nanotechnol., vol. 13, pp. 227-232, 2018.",
+    "authors": "S. Wang, P. C. Wu, V.-C. Su, Y.-C. Lai, et al.",
+    "year": "2018",
+    "doi": "10.1038/s41565-017-0052-4",
+    "url": "https://doi.org/10.1038/s41565-017-0052-4"
+  },
+  "shrestha2018": {
+    "citation": "S. Shrestha, A. C. Overvig, M. Lu, A. Stein, et al. \"Broadband achromatic dielectric metalenses\", Light Sci. Appl., vol. 7, pp. 85, 2018.",
+    "authors": "S. Shrestha, A. C. Overvig, M. Lu, A. Stein, et al.",
+    "year": "2018",
+    "doi": "10.1038/s41377-018-0078-x",
+    "url": "https://doi.org/10.1038/s41377-018-0078-x"
+  },
+  "fathnan2018": {
+    "citation": "A. A. Fathnan, D. A. Powell, \"Bandwidth and size limits of achromatic printed-circuit metasurfaces\", Opt. Express, vol. 26, pp. 29440-29450, 2018.",
+    "authors": "A. A. Fathnan, D. A. Powell",
+    "year": "2018",
+    "doi": "10.1364/oe.26.029440",
+    "url": "https://doi.org/10.1364/oe.26.029440"
+  },
+  "engelberg2021": {
+    "citation": "J. Engelberg, U. Levy, \"Achromatic flat lens performance limits\", Optica, vol. 8, pp. 834-845, 2021.",
+    "authors": "J. Engelberg, U. Levy",
+    "year": "2021",
+    "doi": "10.1364/optica.422843",
+    "url": "https://doi.org/10.1364/optica.422843"
   }
 }
