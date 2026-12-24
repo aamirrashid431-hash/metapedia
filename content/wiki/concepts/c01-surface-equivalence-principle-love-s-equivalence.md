@@ -87,7 +87,7 @@ Setting the normalized electric admittance equal to the normalized magnetic impe
 
 Love's Surface Equivalence Principle is **exact mathematically** as a Maxwellian identity, but its *physical realization* as a single homogenized sheet is constrained by several bounds:
 
-- **[[L06|Free-Standing Electric Sheet 50% Absorption Limit]]:** Setting $\mathbf{M}_s = 0$ forces $T = 1 + R$, which caps power absorption $A = 1 - |R|^2 - |T|^2$ at strictly $0.50$ (reached at $R_s = \eta_0/2 \approx 188.4\;\Omega/\square$). Breaking $50\%$ requires either backing the sheet with a PEC reflector ([[C43]]) or adding a collocated magnetic response $\mathbf{M}_s$ [@radi2015].
+- **[[L06|Free-Standing Electric Sheet 50% Absorption Limit]]:** Setting $\mathbf{M}_s = 0$ forces $T = 1 + R$, which caps power absorption $A = 1 - |R|^2 - |T|^2$ at strictly $0.50$ (reached at $R_s = \eta_0/2 \approx 188.4\;\Omega/\text{sq}$). Breaking $50\%$ requires either backing the sheet with a PEC reflector ([[C43]]) or adding a collocated magnetic response $\mathbf{M}_s$ [@radi2015].
 - **[[L05|Local Power-Conservation Bound]]:** A *passive, lossless, local* Huygens sheet realizing anomalous refraction or reflection ($\theta_i \neq \theta_t$) still cannot conserve local normal Poynting flux pointwise unless bianisotropy ($\chi_{em}, \chi_{me} \neq 0$) or auxiliary surface waves are introduced [@achouri2015].
 - **[[L09|Lorentz Reciprocity & Unitarity]]:** Linear, passive, time-invariant realizations of $(\mathbf{J}_s, \mathbf{M}_s)$ must satisfy $\mathbf{S} = \mathbf{S}^T$ and $\mathbf{S}^\dagger\mathbf{S} \le \mathbf{I}$.
 - **Sub-wavelength homogenization ([[C07]]):** Replacing discrete meta-atoms with continuous $(\mathbf{J}_s, \mathbf{M}_s)$ breaks down once cell periodicity approaches $\lambda_0/2$ ([[L04]]) or finite slab thickness $h$ introduces non-negligible normal polarization currents (addressed in [[C04|GSTCs]]) [@kuester2003].
@@ -120,7 +120,7 @@ We demand zero reflection and a $+90^\circ$ transmission phase shift ($\mathbf{E
    - $\mathbf{J}_s = \hat{z} \times \Delta\mathbf{H} = \frac{1 - j}{\eta_0}\hat{x}\;\text{A/m}$.
    - $\mathbf{M}_s = -\hat{z} \times \Delta\mathbf{E} = (1 - j)\hat{y}\;\text{V/m}$.
 3. **Constitutive electric admittance & magnetic impedance:**
-   - $Y_{se} = \frac{J_{s,x}}{E_{\text{av},x}} = \frac{2(1 - j)}{\eta_0(1 + j)} = -\frac{j\,2}{\eta_0} \implies Y_{se}\eta_0 = -j\,2$ (purely **inductive** sheet, $X_{se} = +\eta_0/2 \approx +188.4\;\Omega/\square$).
+   - $Y_{se} = \frac{J_{s,x}}{E_{\text{av},x}} = \frac{2(1 - j)}{\eta_0(1 + j)} = -\frac{j\,2}{\eta_0} \implies Y_{se}\eta_0 = -j\,2$ (purely **inductive** sheet, $X_{se} = +\eta_0/2 \approx +188.4\;\Omega/\text{sq}$).
    - $Z_{sm} = \frac{M_{s,y}}{H_{\text{av},y}} = \frac{2\eta_0(1 - j)}{1 + j} = -j\,2\eta_0 \implies Z_{sm}/\eta_0 = -j\,2$ (purely **capacitive** magnetic loop response!).
 4. **Sanity check:** Both $Y_{se}$ and $Z_{sm}$ are purely imaginary (zero real part $\implies$ **strictly lossless**) and satisfy the exact balance $Y_{se}\eta_0 = Z_{sm}/\eta_0 = -j2$. Substituting back gives $R = 0$ and $T = (2 - (-4)/2)/(2 - j4 + (-4)/2) = 4/(-j4) = +j$ — exact $100\%$ transmission with $+90^\circ$ phase shift!
 

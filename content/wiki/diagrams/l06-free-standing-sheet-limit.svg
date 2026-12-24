@@ -32,8 +32,8 @@
 
     <!-- Key markers at x = 0.5 -->
     <circle cx="211.8" cy="129.0" r="3.8" fill="#8B2635"/>
-    <rect x="150.8" y="104.0" width="122" height="16" rx="3" fill="#FFFFFF" stroke="#E6C5CC" stroke-width="0.7" opacity="0.97"/>
-    <text x="211.8" y="115.0" text-anchor="middle" font-size="7.7" font-weight="600" fill="#8B2635">Peak: 50% (188.4 Ω/□)</text>
+    <rect x="147.8" y="104.0" width="128" height="16" rx="3" fill="#FFFFFF" stroke="#E6C5CC" stroke-width="0.7" opacity="0.97"/>
+    <text x="211.8" y="115.0" text-anchor="middle" font-size="7.7" font-weight="600" fill="#8B2635">Peak: 50% (188.4 Ω/sq)</text>
 
     <circle cx="211.8" cy="171.5" r="3.2" fill="#162647"/>
     <rect x="168.8" y="183.0" width="86" height="14" rx="2" fill="#FFFFFF" stroke="#E6E3DC" stroke-width="0.6" opacity="0.96"/>
@@ -41,8 +41,8 @@
 
     <!-- Salisbury value marker x = 1.0 on A curve -->
     <circle cx="258.2" cy="138.4" r="2.9" fill="#8C6D3F"/>
-    <rect x="271.0" y="141.0" width="76" height="14" rx="2" fill="#FFFFFF" stroke="#E6E3DC" stroke-width="0.6" opacity="0.96"/>
-    <text x="309.0" y="150.8" text-anchor="middle" font-size="7.1" font-weight="600" fill="#8C6D3F">377 Ω/□: 44.4%</text>
+    <rect x="270.0" y="141.0" width="84" height="14" rx="2" fill="#FFFFFF" stroke="#E6E3DC" stroke-width="0.6" opacity="0.96"/>
+    <text x="312.0" y="150.8" text-anchor="middle" font-size="7.1" font-weight="600" fill="#8C6D3F">377 Ω/sq: 44.4%</text>
     <line x1="261.0" y1="139.5" x2="271.0" y2="146.5" stroke="#8C6D3F" stroke-width="0.8"/>
 
     <!-- Direct curve labels -->

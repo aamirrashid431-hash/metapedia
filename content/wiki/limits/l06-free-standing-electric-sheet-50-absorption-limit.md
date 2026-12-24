@@ -10,7 +10,7 @@ track: 'Track B — Included'
 module: 'Module 3: Polarization, Absorbers, Oblique & Rozanov'
 status: 'complete'
 last_updated: '2026-12-24'
-summary: 'An ultrathin, non-magnetic, purely electric sheet suspended in symmetric free space can never absorb more than 50% of a single-sided incident plane wave—peaking at Rs = η₀/2 ≈ 188.4 Ω/□ with 25% reflection and 25% transmission.'
+summary: 'An ultrathin, non-magnetic, purely electric sheet suspended in symmetric free space can never absorb more than 50% of a single-sided incident plane wave—peaking at Rs = η₀/2 ≈ 188.4 Ω/sq with 25% reflection and 25% transmission.'
 core_equation: 'A_{\max} = \frac{4(R_s/\eta_0)}{(1 + 2 R_s/\eta_0)^2} \le 0.50'
 prerequisites: ['C01', 'C02']
 related_concepts: ['C01', 'C02', 'C03', 'C04', 'C12', 'C43', 'C44', 'C46', 'C47', 'C48']
@@ -32,7 +32,7 @@ $$
 The global maximum $A_{\max} = \mathbf{50.0\%}$ is reached if and only if the sheet is **purely resistive** ($X_s = \operatorname{Im}(Z_s) = 0$) at exactly half the free-space wave impedance:
 
 $$
-Z_s = R_s = \frac{\eta_0}{2} \approx \mathbf{188.37\text{ }\Omega/\square} \quad \Longrightarrow \quad R = -\tfrac{1}{2},\;\; T = +\tfrac{1}{2},\;\; |R|^2 = |T|^2 = 25\%,\;\; A = 50\%
+Z_s = R_s = \frac{\eta_0}{2} \approx \mathbf{188.37\text{ }\Omega/\text{sq}} \quad \Longrightarrow \quad R = -\tfrac{1}{2},\;\; T = +\tfrac{1}{2},\;\; |R|^2 = |T|^2 = 25\%,\;\; A = 50\%
 $$
 
 Two important generalizations govern practical thin-film and optical absorbers:
@@ -48,7 +48,7 @@ Two important generalizations govern practical thin-film and optical absorbers:
    $$
    (yielding $49.7\%$ at $30^\circ$, $48.5\%$ at $45^\circ$, and $44.4\%$ at $60^\circ$).
 
-![Two-panel figure showing normalized absorption, reflectance, and transmittance of a free-standing electric sheet versus normalized sheet resistance Rs/η0 with the 50% L06 ceiling and 188.4 Ω/□ peak, paired with architectural schematics explaining why symmetric radiation caps unbacked sheets at 50% and how PEC backing, Huygens balanced dipoles, or two-sided CPA reach 100%.](diagrams/l06-free-standing-sheet-limit.svg)
+![Two-panel figure showing normalized absorption, reflectance, and transmittance of a free-standing electric sheet versus normalized sheet resistance Rs/η0 with the 50% L06 ceiling and 188.4 Ω/sq peak, paired with architectural schematics explaining why symmetric radiation caps unbacked sheets at 50% and how PEC backing, Huygens balanced dipoles, or two-sided CPA reach 100%.](diagrams/l06-free-standing-sheet-limit.svg)
 
 ## Physical Origin & Proof Sketch
 
@@ -84,7 +84,7 @@ This limit follows directly from **[[C01|Love's surface equivalence]]** and **mi
 
 | Symbol | Physical Meaning | SI Unit | Benchmark Value |
 | :--- | :--- | :--- | :--- |
-| $Z_s = R_s + jX_s$ | Complex electric sheet impedance | $\Omega/\square$ | $188.37 + j0\text{ }\Omega/\square$ (optimal) |
+| $Z_s = R_s + jX_s$ | Complex electric sheet impedance ($R_s = \rho/t$, "ohms per square"; dimensionally $\Omega$, not $\Omega/\text{m}$) | $\Omega/\text{sq}$ | $188.37 + j0\text{ }\Omega/\text{sq}$ (optimal) |
 | $\eta_0 = \sqrt{\mu_0/\varepsilon_0}$ | Free-space intrinsic wave impedance | $\Omega$ | $376.73\text{ }\Omega$ |
 | $x = R_s / \eta_0$ | Normalized sheet resistance | dimensionless | $x = 0.50$ at peak $A = 50\%$ |
 | $R,\; T$ | Complex electric-field reflection / transmission coefficients | dimensionless | $R = -0.5,\; T = +0.5$ at peak |
@@ -96,7 +96,7 @@ This limit follows directly from **[[C01|Love's surface equivalence]]** and **mi
 
 - **Ultrathin, single-sided, non-magnetic assumption:** L06 strictly holds for any single-layer resistive film (e.g., ITO, nichrome, graphene, carbon-nanotube ink), thin metallic FSS, or patterned conductive sheet whose thickness $t \ll \lambda_0$ forbids significant circulating loop currents ($\mathbf{M}_s = \mathbf{0}$) and whose substrate is absent or index-matched. It holds for **patterned** resonant metasurfaces just as rigorously as for uniform films—resonant copper loops or graphene nanodisks simply cancel $X_s(\omega_0) = 0$ at $\omega_0$ and still cannot pass $50\%$ in symmetric air [@thongrattanasiri2012; @radi2015].
 - **Single-port vs. two-port ([[C47|CPA]]):** Under coherent **two-sided** illumination with equal amplitudes and zero relative phase ($E_1^+ = E_2^-$, symmetric excitation), the electric field at the sheet doubles while $H_t$ cancels—removing radiation into both ports simultaneously and raising absorption of the *exact same* $R_s = \eta_0/2$ sheet to **100%** [@chong2010] (coherent perfect absorption, the time-reversed laser!).
-- **Grounded absorbers & [[L01|Rozanov Limit]]:** Placing a PEC ground plane behind a $\lambda_d/4$ spacer closes the transmission port ($T = 0$), breaking the 50% ceiling to achieve **100%** absorption at $R_s = \eta_0 = 376.7\text{ }\Omega/\square$ ([[C44|Salisbury screen]]). However, bandwidth is immediately capped by [[L01|Rozanov's causal thickness–bandwidth bound]] [@rozanov2000; @wang2023].
+- **Grounded absorbers & [[L01|Rozanov Limit]]:** Placing a PEC ground plane behind a $\lambda_d/4$ spacer closes the transmission port ($T = 0$), breaking the 50% ceiling to achieve **100%** absorption at $R_s = \eta_0 = 376.7\text{ }\Omega/\text{sq}$ ([[C44|Salisbury screen]]). However, bandwidth is immediately capped by [[L01|Rozanov's causal thickness–bandwidth bound]] [@rozanov2000; @wang2023].
 - **Single-sheet diffraction ([[L04]]) & optical response bounds ([[L12]]):** Above $f_{\text{grating}}(\theta)$, power escapes into propagating Floquet orders ($|r_{mn}|^2, |t_{mn}|^2$), which strictly *lowers* absorption below 50% (never raising it, though single-mode post-processing can falsely report $A > 50\%$). Fundamental volumetric limits for arbitrary absorptive scatterers are treated in [[L12]].
 - **Reciprocity ([[L09]]):** Any passive linear symmetric electric sheet obeys $S_{11} = S_{22}$ and $S_{12} = S_{21}$; asymmetric absorption from opposite sides requires asymmetric environments ($n_1 \neq n_2$), finite thickness with loss asymmetry, or bianisotropy ([[C06]]).
 
@@ -104,16 +104,16 @@ This limit follows directly from **[[C01|Love's surface equivalence]]** and **mi
 
 Exact normal-incidence power partition ($A$, $|R|^2$, $|T|^2$) for a purely resistive free-standing sheet ($X_s = 0$) in air ($\eta_0 = 376.73\text{ }\Omega$):
 
-| Normalized Resistance $x = R_s/\eta_0$ | Sheet Resistance $R_s$ ($\Omega/\square$) | Reflectance $\lvert R\rvert^2$ | Transmittance $\lvert T\rvert^2$ | Absorptance $A$ | Typical Physical Realization |
+| Normalized Resistance $x = R_s/\eta_0$ | Sheet Resistance $R_s$ ($\Omega/\text{sq}$) | Reflectance $\lvert R\rvert^2$ | Transmittance $\lvert T\rvert^2$ | Absorptance $A$ | Typical Physical Realization |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **$0.05$** | $18.8\text{ }\Omega/\square$ | $82.64\%$ | $0.83\%$ | $16.53\%$ | Thick copper/Ag flash film / EMI shield |
-| **$0.10$** | $37.7\text{ }\Omega/\square$ | $69.44\%$ | $2.78\%$ | $27.78\%$ | Low-resistance ITO transparent conductor |
-| **$0.25$** | $94.2\text{ }\Omega/\square$ | $44.44\%$ | $11.11\%$ | $44.44\%$ | Dual partner of $R_s = 377\text{ }\Omega/\square$ |
-| **$0.50$ (optimum)** | **$188.4\text{ }\Omega/\square$** | **$25.00\%$** | **$25.00\%$** | **$50.00\%$** | **Exact L06 global peak** (tuned ITO / NiCr) |
-| **$1.00$** | $376.7\text{ }\Omega/\square$ | $11.11\%$ | $44.44\%$ | $44.44\%$ | Standard Salisbury sheet (without PEC) |
-| **$2.00$** | $753.5\text{ }\Omega/\square$ | $4.00\%$ | $64.00\%$ | $32.00\%$ | High-resistance resistive ink / carbon film |
-| **$5.00$** | $1883.7\text{ }\Omega/\square$ | $0.83\%$ | $82.64\%$ | $16.53\%$ | Nearly transparent antistatic coating |
-| **$43.62$** | $16.43\text{ k}\Omega/\square$ | $0.01\%$ | $97.74\%$ | $2.24\%$ | Undoped monolayer graphene ($\approx \pi\alpha \approx 2.29\%$) |
+| **$0.05$** | $18.8\text{ }\Omega/\text{sq}$ | $82.64\%$ | $0.83\%$ | $16.53\%$ | Thick copper/Ag flash film / EMI shield |
+| **$0.10$** | $37.7\text{ }\Omega/\text{sq}$ | $69.44\%$ | $2.78\%$ | $27.78\%$ | Low-resistance ITO transparent conductor |
+| **$0.25$** | $94.2\text{ }\Omega/\text{sq}$ | $44.44\%$ | $11.11\%$ | $44.44\%$ | Dual partner of $R_s = 377\text{ }\Omega/\text{sq}$ |
+| **$0.50$ (optimum)** | **$188.4\text{ }\Omega/\text{sq}$** | **$25.00\%$** | **$25.00\%$** | **$50.00\%$** | **Exact L06 global peak** (tuned ITO / NiCr) |
+| **$1.00$** | $376.7\text{ }\Omega/\text{sq}$ | $11.11\%$ | $44.44\%$ | $44.44\%$ | Standard Salisbury sheet (without PEC) |
+| **$2.00$** | $753.5\text{ }\Omega/\text{sq}$ | $4.00\%$ | $64.00\%$ | $32.00\%$ | High-resistance resistive ink / carbon film |
+| **$5.00$** | $1883.7\text{ }\Omega/\text{sq}$ | $0.83\%$ | $82.64\%$ | $16.53\%$ | Nearly transparent antistatic coating |
+| **$43.62$** | $16.43\text{ k}\Omega/\text{sq}$ | $0.01\%$ | $97.74\%$ | $2.24\%$ | Undoped monolayer graphene ($\approx \pi\alpha \approx 2.29\%$) |
 
 *Note:* Notice the exact duality pairs $(0.05, 5.0)$, $(0.25, 1.0)$ where $x_1 x_2 = 1/4$: both achieve identical absorption $A$ while exchanging reflectance and transmittance.
 
@@ -121,7 +121,7 @@ Exact normal-incidence power partition ($A$, $|R|^2$, $|T|^2$) for a purely resi
 
 | Strategy | Mechanism Reaching $A \to 100\%$ | Secondary Limit / Trade-Off |
 | :--- | :--- | :--- |
-| **PEC backing + spacer ([[C44]], [[C46]])** | Enforces $T = 0$ and creates a destructive reflection zero at $h = \lambda_d/4$ ($R_s = 377\text{ }\Omega/\square$) | Strictly bounded in bandwidth-to-thickness by [[L01|Rozanov]] and in angle by [[C48]] |
+| **PEC backing + spacer ([[C44]], [[C46]])** | Enforces $T = 0$ and creates a destructive reflection zero at $h = \lambda_d/4$ ($R_s = 377\text{ }\Omega/\text{sq}$) | Strictly bounded in bandwidth-to-thickness by [[L01|Rozanov]] and in angle by [[C48]] |
 | **Balanced Huygens' / bianisotropic absorber ([[C12]], [[C06]])** | Collocates matched electric ($\mathbf{J}_s$) and magnetic ($\mathbf{M}_s$) dipoles ($R_e = \eta_0/2$, $R_m = 2\eta_0$) to cancel both $R$ and $T$ with **zero ground plane** [@radi2015; @landy2008] | Narrowband resonant operation (limited by [[L03]] & [[L02]]); requires finite thickness for magnetic loops |
 | **Two-sided coherent illumination ([[C47|CPA]])** | Illuminates the exact same $R_s = \eta_0/2$ sheet symmetrically from both sides in phase so $R$ and $T$ interfere destructively [@chong2010] | Requires phase-locked dual beams; detuning relative phase by $\pi$ switches $A$ from $100\%$ to $0\%$ |
 | **Total internal reflection (TIR) / asymmetric medium** | Eliminates the transmitted wave ($T = 0$ beyond critical angle $\theta_c$) so a single electric sheet absorbs $100\%$ [@thongrattanasiri2012] | Restricted to prism/high-index incidence geometries above $\theta_c$ |
@@ -129,10 +129,10 @@ Exact normal-incidence power partition ($A$, $|R|^2$, $|T|^2$) for a purely resi
 
 ## Worked Numerical Example
 
-**Problem:** An engineer designs an optically transparent RF-absorbing window pane using a single free-standing ITO-coated polymer sheet (no metal backplane, negligible substrate permittivity effect) with sheet resistance $R_s = 100\text{ }\Omega/\square$. (a) Compute $|R|^2$, $|T|^2$, and $A$ at normal incidence. (b) Find the optimal $R_s$ to maximize absorption, and compute TE/TM absorption at $\theta = 60^\circ$. (c) If the same film is mounted on a thick glass pane ($n_2 = 1.50$), what is the maximum achievable absorption for air-side vs. glass-side illumination?
+**Problem:** An engineer designs an optically transparent RF-absorbing window pane using a single free-standing ITO-coated polymer sheet (no metal backplane, negligible substrate permittivity effect) with sheet resistance $R_s = 100\text{ }\Omega/\text{sq}$. (a) Compute $|R|^2$, $|T|^2$, and $A$ at normal incidence. (b) Find the optimal $R_s$ to maximize absorption, and compute TE/TM absorption at $\theta = 60^\circ$. (c) If the same film is mounted on a thick glass pane ($n_2 = 1.50$), what is the maximum achievable absorption for air-side vs. glass-side illumination?
 
 **Solution:**
-1. **Free-standing $R_s = 100\text{ }\Omega/\square$ window:**
+1. **Free-standing $R_s = 100\text{ }\Omega/\text{sq}$ window:**
    $$
    x = \frac{100}{376.73} = 0.2654 \implies |R|^2 = \frac{1}{(1 + 0.5309)^2} = \mathbf{42.67\%},\quad |T|^2 = \frac{(0.5309)^2}{(1.5309)^2} = \mathbf{12.03\%}
    $$
@@ -140,14 +140,14 @@ Exact normal-incidence power partition ($A$, $|R|^2$, $|T|^2$) for a purely resi
    A = \frac{4(0.2654)}{(1.5309)^2} = \mathbf{45.30\%} \qquad (\text{check: } 42.67 + 12.03 + 45.30 = 100.00\%)
    $$
 2. **Normal-incidence optimum & $60^\circ$ oblique check:**
-   - Setting $x = 0.50$ gives $R_s^{\text{opt}} = \eta_0/2 = \mathbf{188.4\text{ }\Omega/\square}$ and $A = \mathbf{50.00\%}$ ($|R|^2 = |T|^2 = 25.00\%$).
+   - Setting $x = 0.50$ gives $R_s^{\text{opt}} = \eta_0/2 = \mathbf{188.4\text{ }\Omega/\text{sq}}$ and $A = \mathbf{50.00\%}$ ($|R|^2 = |T|^2 = 25.00\%$).
    - At $\theta = 60^\circ$ ($\cos 60^\circ = 0.50$), both TE and TM polarizations give:
      $$
      A_{\text{TE}}(60^\circ) = A_{\text{TM}}(60^\circ) = \frac{2(0.5)}{(1 + 0.5)^2} = \frac{1.0}{2.25} = \mathbf{44.44\%}
      $$
      (For TE polarization, $|R|^2 = 44.44\%$ and $|T|^2 = 11.11\%$; for TM polarization, $|R|^2 = 11.11\%$ and $|T|^2 = 44.44\%$—exact duality swap!)
 3. **Asymmetric glass substrate ($n = 1.50$, air $n = 1.00$):**
-   - Optimal sheet resistance drops to $R_s^{\text{opt}} = 376.73 / (1 + 1.5) = \mathbf{150.7\text{ }\Omega/\square}$.
+   - Optimal sheet resistance drops to $R_s^{\text{opt}} = 376.73 / (1 + 1.5) = \mathbf{150.7\text{ }\Omega/\text{sq}}$.
    - Air-side illumination ($1.0 \to 1.5$): $A_{\max} = 1 / 2.5 = \mathbf{40.0\%}$.
    - Glass-side illumination ($1.5 \to 1.0$): $A_{\max} = 1.5 / 2.5 = \mathbf{60.0\%}$.
    - (To absorb $>90\%$ from air on a transparent pane without an opaque metal mirror, use a **transparent double-sheet** Salisbury/Jaumann stack with a mesh ground plane or a finite-thickness balanced magnetic–electric Huygens' cell.)
@@ -165,3 +165,4 @@ Exact normal-incidence power partition ($A$, $|R|^2$, $|T|^2$) for a purely resi
 | :--- | :--- |
 | 2026-12-23 | Bootstrapped baseline physical-limit entry from the *Master Concept & Limits Shortlister*. |
 | 2026-12-24 | Expanded to complete flagship limit article with full Love-equivalence & TCMT proof (`e^{+jωt}`), asymmetric-interface and oblique TE/TM invariance laws, custom two-panel SVG power-partition & architecture diagram, quantitative resistance table (including graphene monolayer), ITO window worked example, workarounds table (PEC, Huygens, CPA, TIR, Jaumann), and paper-review red flags. |
+| 2026-12-24 | Replaced Unicode/LaTeX per-square box notation with unambiguous `Ω/sq` / `\Omega/\text{sq}` across prose, tables, frontmatter, and SVG, and clarified sheet-resistance dimensions (`Ω`, not `Ω/m`). |
