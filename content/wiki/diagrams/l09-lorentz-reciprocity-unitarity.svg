@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs>
+    <marker id="arrNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#162647"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2A5480"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1B6B4A"/>
+    </marker>
+    <marker id="arrCrim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#8B2635"/>
+    </marker>
+  </defs>
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+
+  <!-- Left panel: Asymmetric Transmission vs True Nonreciprocity -->
+  <g transform="translate(22,22)">
+    <rect x="0" y="0" width="388" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="194" y="23" text-anchor="middle" font-size="11.2" font-weight="600" fill="#162647">Asymmetric Transmission vs. True Nonreciprocity</text>
+
+    <!-- Box A: Reciprocal Chiral Slab -->
+    <rect x="16" y="38" width="356" height="110" rx="5" fill="#F8F7F4" stroke="#E6E3DC"/>
+    <text x="28" y="55" font-size="9.0" font-weight="600" fill="#2A5480">(A) Reciprocal Chiral Slab — S = S<tspan dy="-2.5" font-size="72%">T</tspan><tspan dy="2.5"> (NOT an isolator!)</tspan></text>
+
+    <!-- Slab -->
+    <rect x="176" y="64" width="36" height="72" rx="3" fill="#DDE6F0" stroke="#2A5480" stroke-width="1.2"/>
+    <text x="194" y="103" text-anchor="middle" font-size="7.1" font-weight="600" fill="#162647" transform="rotate(-90 194 103)">Chiral LTI</text>
+
+    <!-- Forward x+ -> y- (HIGH) -->
+    <text x="30" y="80" font-size="7.6" font-weight="600" fill="#1B6B4A">x-pol (+z)</text>
+    <line x1="88" y1="77" x2="170" y2="77" stroke="#1B6B4A" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+    <line x1="216" y1="77" x2="296" y2="77" stroke="#1B6B4A" stroke-width="2.2" marker-end="url(#arrGreen)"/>
+    <text x="302" y="80" font-size="7.6" font-weight="600" fill="#1B6B4A">y-pol: 0.85</text>
+
+    <!-- Backward x- -> y+ (LOW) -->
+    <text x="30" y="104" font-size="7.6" fill="#8B2635">y-pol: 0.10</text>
+    <line x1="170" y1="101" x2="90" y2="101" stroke="#8B2635" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arrCrim)"/>
+    <line x1="296" y1="101" x2="218" y2="101" stroke="#8B2635" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arrCrim)"/>
+    <text x="302" y="104" font-size="7.6" fill="#8B2635">x-pol (−z)</text>
+
+    <!-- Time-reversed y- -> x+ (HIGH = SAME 0.85!) -->
+    <text x="30" y="128" font-size="7.6" font-weight="600" fill="#162647">x-pol: 0.85</text>
+    <line x1="170" y1="125" x2="90" y2="125" stroke="#162647" stroke-width="2.2" marker-end="url(#arrNavy)"/>
+    <line x1="296" y1="125" x2="218" y2="125" stroke="#162647" stroke-width="2.2" marker-end="url(#arrNavy)"/>
+    <text x="302" y="128" font-size="7.6" font-weight="600" fill="#162647">y-pol (−z)</text>
+
+    <text x="194" y="143" text-anchor="middle" font-size="6.9" fill="#647182">|t<tspan dy="1.4" font-size="72%">yx</tspan><tspan dy="-1.4">| ≠ |t</tspan><tspan dy="1.4" font-size="72%">xy</tspan><tspan dy="-1.4">| gives +11.8 dB x-pol contrast, yet t</tspan><tspan dy="1.4" font-size="72%">xy</tspan><tspan dy="-1.4" font-size="72%">−</tspan><tspan> = t</tspan><tspan dy="1.4" font-size="72%">yx</tspan><tspan dy="-1.4" font-size="72%">+</tspan><tspan> = 0.85</tspan></text>
+
+    <!-- Box B: True Nonreciprocal STC Metasurface -->
+    <rect x="16" y="158" width="356" height="114" rx="5" fill="#F8F7F4" stroke="#E6E3DC"/>
+    <text x="28" y="175" font-size="9.0" font-weight="600" fill="#8B2635">(B) Space-Time-Coding Metasurface — S ≠ S<tspan dy="-2.5" font-size="72%">T</tspan><tspan dy="2.5"> (f</tspan><tspan dy="1.5" font-size="72%">m</tspan><tspan dy="-1.5"> breaks T-inv.)</tspan></text>
+
+    <!-- STC metasurface -->
+    <rect x="44" y="238" width="300" height="16" rx="2" fill="#8B2635" opacity="0.2" stroke="#8B2635" stroke-width="1.2"/>
+    <rect x="52" y="241" width="32" height="10" fill="#162647" rx="1"/><text x="68" y="249" text-anchor="middle" font-size="6.2" fill="#FFF">0°</text>
+    <rect x="92" y="241" width="32" height="10" fill="#2A5480" rx="1"/><text x="108" y="249" text-anchor="middle" font-size="6.2" fill="#FFF">90°</text>
+    <rect x="132" y="241" width="32" height="10" fill="#8C6D3F" rx="1"/><text x="148" y="249" text-anchor="middle" font-size="6.2" fill="#FFF">180°</text>
+    <rect x="172" y="241" width="32" height="10" fill="#8B2635" rx="1"/><text x="188" y="249" text-anchor="middle" font-size="6.2" fill="#FFF">270°</text>
+    <rect x="212" y="241" width="32" height="10" fill="#162647" rx="1"/><text x="228" y="249" text-anchor="middle" font-size="6.2" fill="#FFF">0°</text>
+    <rect x="252" y="241" width="32" height="10" fill="#2A5480" rx="1"/><text x="268" y="249" text-anchor="middle" font-size="6.2" fill="#FFF">90°</text>
+    <rect x="292" y="241" width="32" height="10" fill="#8C6D3F" rx="1"/><text x="308" y="249" text-anchor="middle" font-size="6.2" fill="#FFF">180°</text>
+    <text x="194" y="266" text-anchor="middle" font-size="6.9" fill="#8B2635">Cyclic PIN switching Γ(x,t) → traveling phase wave (v<tspan dy="1.4" font-size="72%">p</tspan><tspan dy="-1.4"> = 2λ</tspan><tspan dy="1.4" font-size="72%">0</tspan><tspan dy="-1.4"> f</tspan><tspan dy="1.4" font-size="72%">m</tspan><tspan dy="-1.4">)</tspan></text>
+
+    <!-- Forward: 0 deg f0 -> +30 deg f0+fm -->
+    <line x1="168" y1="184" x2="168" y2="233" stroke="#1B6B4A" stroke-width="2.0" marker-end="url(#arrGreen)"/>
+    <text x="163" y="192" text-anchor="end" font-size="7.0" font-weight="600" fill="#1B6B4A">Tx: 0°, f<tspan dy="1.4" font-size="72%">0</tspan></text>
+    <line x1="176" y1="236" x2="236" y2="188" stroke="#1B6B4A" stroke-width="2.0" marker-end="url(#arrGreen)"/>
+    <text x="242" y="184" text-anchor="middle" font-size="6.9" font-weight="600" fill="#1B6B4A">+30°, f<tspan dy="1.4" font-size="72%">0</tspan><tspan dy="-1.4">+f</tspan><tspan dy="1.4" font-size="72%">m</tspan></text>
+
+    <!-- Reverse: +30 deg f0+fm -> grazing f0+2fm (NOT 0 deg f0!) -->
+    <line x1="256" y1="194" x2="196" y2="236" stroke="#8B2635" stroke-width="1.8" stroke-dasharray="4,2" marker-end="url(#arrCrim)"/>
+    <text x="262" y="201" font-size="6.9" font-weight="600" fill="#8B2635">Rx: +30°, f<tspan dy="1.4" font-size="72%">0</tspan><tspan dy="-1.4">+f</tspan><tspan dy="1.4" font-size="72%">m</tspan></text>
+    <line x1="188" y1="236" x2="62" y2="226" stroke="#8B2635" stroke-width="1.8" stroke-dasharray="4,2" marker-end="url(#arrCrim)"/>
+    <text x="86" y="218" text-anchor="middle" font-size="6.9" font-weight="600" fill="#8B2635">−90°, f<tspan dy="1.4" font-size="72%">0</tspan><tspan dy="-1.4">+2f</tspan><tspan dy="1.4" font-size="72%">m</tspan></text>
+    <text x="72" y="196" text-anchor="middle" font-size="6.4" font-weight="500" fill="#647182">0 return at (0°, f<tspan dy="1.2" font-size="72%">0</tspan><tspan dy="-1.2">)!</tspan></text>
+  </g>
+
+  <!-- Right panel: 2x2 Reciprocity & Unitarity Classification Matrix -->
+  <g transform="translate(424,22)">
+    <rect x="0" y="0" width="334" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="167" y="23" text-anchor="middle" font-size="11.2" font-weight="600" fill="#162647">Reciprocity &amp; Unitarity Classification</text>
+    <text x="167" y="37" text-anchor="middle" font-size="7.8" fill="#647182">S-matrix laws across electromagnetic media</text>
+
+    <!-- 2x2 grid headers -->
+    <text x="128" y="57" text-anchor="middle" font-size="8.0" font-weight="600" fill="#162647">Lossless (P<tspan dy="1.4" font-size="72%">loss</tspan><tspan dy="-1.4"> = 0)</tspan></text>
+    <text x="256" y="57" text-anchor="middle" font-size="8.0" font-weight="600" fill="#162647">Lossy Passive (P<tspan dy="1.4" font-size="72%">loss</tspan><tspan dy="-1.4"> &gt; 0)</tspan></text>
+    <text x="34" y="102" text-anchor="middle" font-size="7.8" font-weight="600" fill="#2A5480" transform="rotate(-90 34 102)">Reciprocal</text>
+    <text x="34" y="185" text-anchor="middle" font-size="7.8" font-weight="600" fill="#8B2635" transform="rotate(-90 34 185)">Nonreciprocal</text>
+
+    <!-- Cell 1: Reciprocal + Lossless -->
+    <rect x="52" y="64" width="132" height="74" rx="5" fill="#EBF5F0" stroke="#1B6B4A" stroke-width="1.1"/>
+    <text x="118" y="82" text-anchor="middle" font-size="8.6" font-weight="700" fill="#1B6B4A">S = S<tspan dy="-2.5" font-size="72%">T</tspan><tspan dy="2.5"> ,  S</tspan><tspan dy="-2.5" font-size="72%">†</tspan><tspan dy="2.5">S = I</tspan></text>
+    <text x="118" y="96" text-anchor="middle" font-size="7.1" fill="#162647">T-reversal symmetric (TR)</text>
+    <text x="118" y="109" text-anchor="middle" font-size="6.8" fill="#3D4A5C">Ideal Huygens', dielectric</text>
+    <text x="118" y="120" text-anchor="middle" font-size="6.8" fill="#3D4A5C">metalens, Bragg mirror</text>
+    <text x="118" y="131" text-anchor="middle" font-size="6.6" font-weight="600" fill="#1B6B4A">All σ<tspan dy="1.2" font-size="72%">k</tspan><tspan dy="-1.2">(S) = 1</tspan></text>
+
+    <!-- Cell 2: Reciprocal + Lossy -->
+    <rect x="192" y="64" width="128" height="74" rx="5" fill="#EEF2F6" stroke="#2A5480" stroke-width="1.1"/>
+    <text x="256" y="82" text-anchor="middle" font-size="8.6" font-weight="700" fill="#2A5480">S = S<tspan dy="-2.5" font-size="72%">T</tspan><tspan dy="2.5"> ,  S</tspan><tspan dy="-2.5" font-size="72%">†</tspan><tspan dy="2.5">S ≺ I</tspan></text>
+    <text x="256" y="96" text-anchor="middle" font-size="7.1" fill="#162647">TR broken, STILL reciprocal!</text>
+    <text x="256" y="109" text-anchor="middle" font-size="6.8" fill="#3D4A5C">Absorbers (L01/L06), chiral</text>
+    <text x="256" y="120" text-anchor="middle" font-size="6.8" fill="#3D4A5C">lossy slabs, real PIN RIS</text>
+    <text x="256" y="131" text-anchor="middle" font-size="6.6" font-weight="600" fill="#2A5480">0 ≤ σ<tspan dy="1.2" font-size="72%">k</tspan><tspan dy="-1.2">(S) ≤ 1</tspan></text>
+
+    <!-- Cell 3: Nonreciprocal + Lossless -->
+    <rect x="52" y="146" width="132" height="74" rx="5" fill="#FBECEF" stroke="#8B2635" stroke-width="1.1"/>
+    <text x="118" y="164" text-anchor="middle" font-size="8.6" font-weight="700" fill="#8B2635">S ≠ S<tspan dy="-2.5" font-size="72%">T</tspan><tspan dy="2.5"> ,  S</tspan><tspan dy="-2.5" font-size="72%">†</tspan><tspan dy="2.5">S = I</tspan></text>
+    <text x="118" y="178" text-anchor="middle" font-size="7.1" fill="#162647">3-port ideal circulator</text>
+    <text x="118" y="191" text-anchor="middle" font-size="6.8" fill="#3D4A5C">Lossless magnetized ferrite</text>
+    <text x="118" y="202" text-anchor="middle" font-size="6.8" fill="#3D4A5C">gyrator, ideal Faraday cell</text>
+    <text x="118" y="213" text-anchor="middle" font-size="6.6" font-weight="600" fill="#8B2635">2-port lossless isolator: impossible!</text>
+
+    <!-- Cell 4: Nonreciprocal + Lossy -->
+    <rect x="192" y="146" width="128" height="74" rx="5" fill="#FDF6EA" stroke="#8C6D3F" stroke-width="1.1"/>
+    <text x="256" y="164" text-anchor="middle" font-size="8.6" font-weight="700" fill="#8C6D3F">S ≠ S<tspan dy="-2.5" font-size="72%">T</tspan><tspan dy="2.5"> ,  S</tspan><tspan dy="-2.5" font-size="72%">†</tspan><tspan dy="2.5">S ≺ I</tspan></text>
+    <text x="256" y="178" text-anchor="middle" font-size="7.1" fill="#162647">Real 2-port isolator</text>
+    <text x="256" y="191" text-anchor="middle" font-size="6.8" fill="#3D4A5C">Ferrite + absorber load,</text>
+    <text x="256" y="202" text-anchor="middle" font-size="6.8" fill="#3D4A5C">STC array (lossy harmonics)</text>
+    <text x="256" y="213" text-anchor="middle" font-size="6.6" font-weight="600" fill="#8C6D3F">S<tspan dy="1.2" font-size="72%">21</tspan><tspan dy="-1.2"> ≈ 1 ,  S</tspan><tspan dy="1.2" font-size="72%">12</tspan><tspan dy="-1.2"> ≈ 0 (absorbed)</tspan></text>
+
+    <!-- Footer box: 3 ways to break L09 -->
+    <rect x="16" y="232" width="304" height="42" rx="4" fill="#FCFBF9" stroke="#E6E3DC"/>
+    <text x="168" y="247" text-anchor="middle" font-size="7.6" font-weight="600" fill="#162647">3 Necessary Routes to Break S = S<tspan dy="-2" font-size="72%">T</tspan><tspan dy="2"> (Caloz et al. 2018)</tspan></text>
+    <text x="168" y="262" text-anchor="middle" font-size="6.9" fill="#3D4A5C">1. External Bias (B<tspan dy="1.3" font-size="72%">0</tspan><tspan dy="-1.3"> ferrite)  ·  2. Nonlinearity (dynamic rec.!)  ·  3. Time Mod. (STC)</tspan></text>
+  </g>
+</svg>

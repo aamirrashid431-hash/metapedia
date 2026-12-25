@@ -572,5 +572,89 @@
     "year": "2021",
     "doi": "10.1364/optica.422843",
     "url": "https://doi.org/10.1364/optica.422843"
+  },
+  "silva2014": {
+    "citation": "A. Silva, F. Monticone, G. Castaldi, V. Galdi, A. Alù, N. Engheta, \"Performing Mathematical Operations with Metamaterials\", Science, vol. 343, no. 6167, pp. 160-163, 2014.",
+    "authors": "A. Silva, F. Monticone, G. Castaldi, V. Galdi, A. Alù, N. Engheta",
+    "year": "2014",
+    "doi": "10.1126/science.1242818",
+    "url": "https://doi.org/10.1126/science.1242818"
+  },
+  "guo2020": {
+    "citation": "C. Guo, H. Wang, S. Fan, \"Squeeze free space with nonlocal flat optics\", Optica, vol. 7, no. 9, pp. 1133-1138, 2020.",
+    "authors": "C. Guo, H. Wang, S. Fan",
+    "year": "2020",
+    "doi": "10.1364/optica.392978",
+    "url": "https://doi.org/10.1364/optica.392978"
+  },
+  "reshef2021": {
+    "citation": "O. Reshef, M. P. DelMastro, K. K. M. Bearne, A. H. Alhulaymi, L. Giner, R. W. Boyd, J. S. Lundeen, \"An optic to replace space and its application towards ultra-thin imaging systems\", Nat. Commun., vol. 12, pp. 3512, 2021.",
+    "authors": "O. Reshef, M. P. DelMastro, K. K. M. Bearne, A. H. Alhulaymi, L. Giner, R. W. Boyd, J. S. Lundeen",
+    "year": "2021",
+    "doi": "10.1038/s41467-021-23358-8",
+    "url": "https://doi.org/10.1038/s41467-021-23358-8"
+  },
+  "shastri2022": {
+    "citation": "K. Shastri, O. Reshef, R. W. Boyd, J. S. Lundeen, F. Monticone, \"To what extent can space be compressed? Bandwidth limits of spaceplates\", Optica, vol. 9, no. 7, pp. 738-745, 2022.",
+    "authors": "K. Shastri, O. Reshef, R. W. Boyd, J. S. Lundeen, F. Monticone",
+    "year": "2022",
+    "doi": "10.1364/optica.455680",
+    "url": "https://doi.org/10.1364/optica.455680"
+  },
+  "shastri2023": {
+    "citation": "K. Shastri, F. Monticone, \"Nonlocal flat optics\", Nat. Photonics, vol. 17, pp. 36-47, 2023.",
+    "authors": "K. Shastri, F. Monticone",
+    "year": "2023",
+    "doi": "10.1038/s41566-022-01098-5",
+    "url": "https://doi.org/10.1038/s41566-022-01098-5"
+  },
+  "jalas2013": {
+    "citation": "D. Jalas, A. Petrov, M. Eich, W. Freude, S. Fan, Z. Yu, R. Baets, et al. \"What is — and what is not — an optical isolator\", Nat. Photonics, vol. 7, pp. 579-582, 2013.",
+    "authors": "D. Jalas, A. Petrov, M. Eich, W. Freude, S. Fan, Z. Yu, R. Baets, et al.",
+    "year": "2013",
+    "doi": "10.1038/nphoton.2013.185",
+    "url": "https://doi.org/10.1038/nphoton.2013.185"
+  },
+  "shi2015": {
+    "citation": "Y. Shi, Z. Yu, S. Fan, \"Limitations of nonlinear optical isolators due to dynamic reciprocity\", Nat. Photonics, vol. 9, pp. 388-392, 2015.",
+    "authors": "Y. Shi, Z. Yu, S. Fan",
+    "year": "2015",
+    "doi": "10.1038/nphoton.2015.79",
+    "url": "https://doi.org/10.1038/nphoton.2015.79"
+  },
+  "sounas2017": {
+    "citation": "D. L. Sounas, A. Alù, \"Non-reciprocal photonics based on time modulation\", Nat. Photonics, vol. 11, pp. 774-783, 2017.",
+    "authors": "D. L. Sounas, A. Alù",
+    "year": "2017",
+    "doi": "10.1038/s41566-017-0051-x",
+    "url": "https://doi.org/10.1038/s41566-017-0051-x"
+  },
+  "guo2019": {
+    "citation": "X. Guo, Y. Ding, Y. Duan, X. Ni, \"Nonreciprocal metasurface with space–time phase modulation\", Light Sci. Appl., vol. 8, pp. 123, 2019.",
+    "authors": "X. Guo, Y. Ding, Y. Duan, X. Ni",
+    "year": "2019",
+    "doi": "10.1038/s41377-019-0225-z",
+    "url": "https://doi.org/10.1038/s41377-019-0225-z"
+  },
+  "kamoda2011": {
+    "citation": "H. Kamoda, T. Iwasaki, J. Tsumochi, T. Kuki, O. Hashimoto, \"60-GHz Electronically Reconfigurable Large Reflectarray Using Single-Bit Phase Shifters\", IEEE Trans. Antennas Propagat., vol. 59, no. 7, pp. 2524-2531, 2011.",
+    "authors": "H. Kamoda, T. Iwasaki, J. Tsumochi, T. Kuki, O. Hashimoto",
+    "year": "2011",
+    "doi": "10.1109/tap.2011.2152338",
+    "url": "https://doi.org/10.1109/tap.2011.2152338"
+  },
+  "yang2016": {
+    "citation": "H. Yang, F. Yang, S. Xu, Y. Mao, M. Li, X. Cao, J. Gao, \"A 1-Bit 10 × 10 Reconfigurable Reflectarray Antenna: Design, Optimization, and Experiment\", IEEE Trans. Antennas Propagat., vol. 64, no. 6, pp. 2246-2254, 2016.",
+    "authors": "H. Yang, F. Yang, S. Xu, Y. Mao, M. Li, X. Cao, J. Gao",
+    "year": "2016",
+    "doi": "10.1109/tap.2016.2550178",
+    "url": "https://doi.org/10.1109/tap.2016.2550178"
+  },
+  "tang2021": {
+    "citation": "W. Tang, M. Z. Chen, X. Chen, J. Y. Dai, Y. Han, M. Di Renzo, et al. \"Wireless Communications With Reconfigurable Intelligent Surface: Path Loss Modeling and Experimental Measurement\", IEEE Trans. Wireless Commun., vol. 20, no. 1, pp. 421-439, 2021.",
+    "authors": "W. Tang, M. Z. Chen, X. Chen, J. Y. Dai, Y. Han, M. Di Renzo, et al.",
+    "year": "2021",
+    "doi": "10.1109/twc.2020.3024887",
+    "url": "https://doi.org/10.1109/twc.2020.3024887"
   }
 }
