@@ -656,5 +656,138 @@
     "year": "2021",
     "doi": "10.1109/twc.2020.3024887",
     "url": "https://doi.org/10.1109/twc.2020.3024887"
+  },
+  "kittel1948": {
+    "citation": "C. Kittel, \"On the Theory of Ferromagnetic Resonance Absorption\", Phys. Rev., vol. 73, no. 2, pp. 155, 1948.",
+    "authors": "C. Kittel",
+    "year": "1948",
+    "doi": "10.1103/PhysRev.73.155",
+    "url": "https://doi.org/10.1103/PhysRev.73.155"
+  },
+  "gilbert2004": {
+    "citation": "T. L. Gilbert, \"A phenomenological theory of damping in ferromagnetic materials\", IEEE Trans. Magn., vol. 40, no. 6, pp. 3443-3449, 2004.",
+    "authors": "T. L. Gilbert",
+    "year": "2004",
+    "doi": "10.1109/TMAG.2004.836740",
+    "url": "https://doi.org/10.1109/TMAG.2004.836740"
+  },
+  "acher2000": {
+    "citation": "O. Acher, A. L. Adenot, \"Bounds on the dynamic properties of magnetic materials\", Phys. Rev. B, vol. 62, pp. 11324, 2000.",
+    "authors": "O. Acher, A. L. Adenot",
+    "year": "2000",
+    "doi": "10.1103/PhysRevB.62.11324",
+    "url": "https://doi.org/10.1103/PhysRevB.62.11324"
+  },
+  "acher2008": {
+    "citation": "O. Acher, S. Dubourg, \"Generalization of Snoek's law to ferromagnetic films and composites\", Phys. Rev. B, vol. 77, pp. 104440, 2008.",
+    "authors": "O. Acher, S. Dubourg",
+    "year": "2008",
+    "doi": "10.1103/PhysRevB.77.104440",
+    "url": "https://doi.org/10.1103/PhysRevB.77.104440"
+  },
+  "chai2008": {
+    "citation": "G. Chai, D. Xue, X. Fan, X. Li, D. Guo, \"Extending the Snoek's limit of single layer film in (Co96Zr4/Cu)n multilayers\", Appl. Phys. Lett., vol. 93, pp. 152516, 2008.",
+    "authors": "G. Chai, D. Xue, X. Fan, X. Li, D. Guo",
+    "year": "2008",
+    "doi": "10.1063/1.3003876",
+    "url": "https://doi.org/10.1063/1.3003876"
+  },
+  "lagarkov2009": {
+    "citation": "A. N. Lagarkov, K. N. Rozanov, \"High-frequency behavior of magnetic composites\", J. Magn. Magn. Mater., vol. 321, no. 14, pp. 2082-2092, 2009.",
+    "authors": "A. N. Lagarkov, K. N. Rozanov",
+    "year": "2009",
+    "doi": "10.1016/j.jmmm.2008.08.099",
+    "url": "https://doi.org/10.1016/j.jmmm.2008.08.099"
+  },
+  "miller2014prl": {
+    "citation": "O. D. Miller, C. W. Hsu, M. T. H. Reid, W. Qiu, B. G. DeLacy, J. D. Joannopoulos, M. Soljačić, S. G. Johnson, \"Fundamental Limits to Extinction by Metallic Nanoparticles\", Phys. Rev. Lett., vol. 112, pp. 123903, 2014.",
+    "authors": "O. D. Miller, C. W. Hsu, M. T. H. Reid, W. Qiu, B. G. DeLacy, J. D. Joannopoulos, M. Soljačić, S. G. Johnson",
+    "year": "2014",
+    "doi": "10.1103/PhysRevLett.112.123903",
+    "url": "https://doi.org/10.1103/PhysRevLett.112.123903"
+  },
+  "shim2019": {
+    "citation": "H. Shim, L. Fan, S. G. Johnson, O. D. Miller, \"Fundamental Limits to Near-Field Optical Response over Any Bandwidth\", Phys. Rev. X, vol. 9, pp. 011043, 2019.",
+    "authors": "H. Shim, L. Fan, S. G. Johnson, O. D. Miller",
+    "year": "2019",
+    "doi": "10.1103/PhysRevX.9.011043",
+    "url": "https://doi.org/10.1103/PhysRevX.9.011043"
+  },
+  "gustafsson2020": {
+    "citation": "M. Gustafsson, K. Schab, L. Jelinek, M. Capek, \"Upper bounds on absorption and scattering\", New J. Phys., vol. 22, no. 7, pp. 073013, 2020.",
+    "authors": "M. Gustafsson, K. Schab, L. Jelinek, M. Capek",
+    "year": "2020",
+    "doi": "10.1088/1367-2630/ab83d3",
+    "url": "https://doi.org/10.1088/1367-2630/ab83d3"
+  },
+  "kuang2020optica": {
+    "citation": "Z. Kuang, L. Zhang, O. D. Miller, \"Maximal single-frequency electromagnetic response\", Optica, vol. 7, no. 12, pp. 1746-1757, 2020.",
+    "authors": "Z. Kuang, L. Zhang, O. D. Miller",
+    "year": "2020",
+    "doi": "10.1364/OPTICA.398715",
+    "url": "https://doi.org/10.1364/OPTICA.398715"
+  },
+  "kuang2020prl": {
+    "citation": "Z. Kuang, O. D. Miller, \"Computational Bounds to Light–Matter Interactions via Local Conservation Laws\", Phys. Rev. Lett., vol. 125, pp. 263607, 2020.",
+    "authors": "Z. Kuang, O. D. Miller",
+    "year": "2020",
+    "doi": "10.1103/PhysRevLett.125.263607",
+    "url": "https://doi.org/10.1103/PhysRevLett.125.263607"
+  },
+  "molesky2020prr": {
+    "citation": "S. Molesky, P. Chao, A. W. Rodriguez, \"Hierarchical mean-field T operator bounds on electromagnetic scattering: Upper bounds on near-field radiative Purcell enhancement\", Phys. Rev. Research, vol. 2, pp. 043398, 2020.",
+    "authors": "S. Molesky, P. Chao, A. W. Rodriguez",
+    "year": "2020",
+    "doi": "10.1103/PhysRevResearch.2.043398",
+    "url": "https://doi.org/10.1103/PhysRevResearch.2.043398"
+  },
+  "chao2022": {
+    "citation": "P. Chao, B. Strekha, R. Kuate Defo, S. Molesky, A. W. Rodriguez, \"Physical limits in electromagnetism\", Nat. Rev. Phys., vol. 4, no. 8, pp. 543-559, 2022.",
+    "authors": "P. Chao, B. Strekha, R. Kuate Defo, S. Molesky, A. W. Rodriguez",
+    "year": "2022",
+    "doi": "10.1038/s42254-022-00468-w",
+    "url": "https://doi.org/10.1038/s42254-022-00468-w"
+  },
+  "khurgin2015": {
+    "citation": "J. B. Khurgin, \"How to deal with the loss in plasmonics and metamaterials\", Nat. Nanotechnol., vol. 10, no. 1, pp. 2-6, 2015.",
+    "authors": "J. B. Khurgin",
+    "year": "2015",
+    "doi": "10.1038/nnano.2014.310",
+    "url": "https://doi.org/10.1038/nnano.2014.310"
+  },
+  "tassin2012": {
+    "citation": "P. Tassin, T. Koschny, M. Kafesaki, C. M. Soukoulis, \"A comparison of graphene, superconductors and metals as conductors for metamaterials and plasmonics\", Nat. Photonics, vol. 6, no. 4, pp. 259, 2012.",
+    "authors": "P. Tassin, T. Koschny, M. Kafesaki, C. M. Soukoulis",
+    "year": "2012",
+    "doi": "10.1038/nphoton.2012.27",
+    "url": "https://doi.org/10.1038/nphoton.2012.27"
+  },
+  "krupka2006": {
+    "citation": "J. Krupka, \"Frequency domain complex permittivity measurements at microwave frequencies\", Meas. Sci. Technol., vol. 17, no. 6, pp. R55-R70, 2006.",
+    "authors": "J. Krupka",
+    "year": "2006",
+    "doi": "10.1088/0957-0233/17/6/R01",
+    "url": "https://doi.org/10.1088/0957-0233/17/6/R01"
+  },
+  "rybin2017": {
+    "citation": "M. V. Rybin, K. L. Koshelev, Z. F. Sadrieva, K. B. Samusev, A. A. Bogdanov, M. F. Limonov, Y. S. Kivshar, \"High-Q Supercavity Modes in Subwavelength Dielectric Resonators\", Phys. Rev. Lett., vol. 119, pp. 243901, 2017.",
+    "authors": "M. V. Rybin, K. L. Koshelev, Z. F. Sadrieva, K. B. Samusev, A. A. Bogdanov, M. F. Limonov, Y. S. Kivshar",
+    "year": "2017",
+    "doi": "10.1103/PhysRevLett.119.243901",
+    "url": "https://doi.org/10.1103/PhysRevLett.119.243901"
+  },
+  "cong2019": {
+    "citation": "L. Cong, R. Singh, \"Symmetry-Protected Dual Bound States in the Continuum in Metamaterials\", Adv. Opt. Mater., vol. 7, no. 13, pp. 1900383, 2019.",
+    "authors": "L. Cong, R. Singh",
+    "year": "2019",
+    "doi": "10.1002/adom.201900383",
+    "url": "https://doi.org/10.1002/adom.201900383"
+  },
+  "kang2023": {
+    "citation": "M. Kang, T. Liu, C. T. Chan, M. Xiao, \"Applications of bound states in the continuum in photonics\", Nat. Rev. Phys., vol. 5, no. 11, pp. 659-678, 2023.",
+    "authors": "M. Kang, T. Liu, C. T. Chan, M. Xiao",
+    "year": "2023",
+    "doi": "10.1038/s42254-023-00642-8",
+    "url": "https://doi.org/10.1038/s42254-023-00642-8"
   }
 }
