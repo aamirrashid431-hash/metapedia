@@ -789,5 +789,110 @@
     "year": "2023",
     "doi": "10.1038/s42254-023-00642-8",
     "url": "https://doi.org/10.1038/s42254-023-00642-8"
+  },
+  "slepian1961": {
+    "citation": "D. Slepian, H. O. Pollak, \"Prolate Spheroidal Wave Functions, Fourier Analysis and Uncertainty—I\", Bell Syst. Tech. J., vol. 40, pp. 43-63, 1961.",
+    "authors": "D. Slepian, H. O. Pollak",
+    "year": "1961",
+    "doi": "10.1002/j.1538-7305.1961.tb03976.x",
+    "url": "https://doi.org/10.1002/j.1538-7305.1961.tb03976.x"
+  },
+  "miller2000": {
+    "citation": "D. A. B. Miller, \"Communicating with waves between volumes: evaluating orthogonal spatial channels and limits on coupling strengths\", Appl. Opt., vol. 39, no. 11, pp. 1681-1699, 2000.",
+    "authors": "D. A. B. Miller",
+    "year": "2000",
+    "doi": "10.1364/AO.39.001681",
+    "url": "https://doi.org/10.1364/AO.39.001681"
+  },
+  "piestun2000": {
+    "citation": "R. Piestun, D. A. B. Miller, \"Electromagnetic degrees of freedom of an optical system\", J. Opt. Soc. Am. A, vol. 17, no. 5, pp. 892-902, 2000.",
+    "authors": "R. Piestun, D. A. B. Miller",
+    "year": "2000",
+    "doi": "10.1364/JOSAA.17.000892",
+    "url": "https://doi.org/10.1364/JOSAA.17.000892"
+  },
+  "poon2005": {
+    "citation": "A. S. Y. Poon, R. W. Brodersen, D. N. C. Tse, \"Degrees of Freedom in Multiple-Antenna Channels: A Signal Space Approach\", IEEE Trans. Inf. Theory, vol. 51, no. 2, pp. 523-536, 2005.",
+    "authors": "A. S. Y. Poon, R. W. Brodersen, D. N. C. Tse",
+    "year": "2005",
+    "doi": "10.1109/TIT.2004.840892",
+    "url": "https://doi.org/10.1109/TIT.2004.840892"
+  },
+  "decarli2021": {
+    "citation": "N. Decarli, D. Dardari, \"Communication Modes With Large Intelligent Surfaces in the Near Field\", IEEE Access, vol. 9, pp. 165648-165666, 2021.",
+    "authors": "N. Decarli, D. Dardari",
+    "year": "2021",
+    "doi": "10.1109/ACCESS.2021.3133707",
+    "url": "https://doi.org/10.1109/ACCESS.2021.3133707"
+  },
+  "zhu2024eit": {
+    "citation": "J. Zhu, Z. Wan, L. Dai, M. Debbah, H. V. Poor, \"Electromagnetic Information Theory: Fundamentals, Modeling, Applications, and Open Problems\", IEEE Wireless Commun., vol. 31, no. 3, pp. 156-162, 2024.",
+    "authors": "J. Zhu, Z. Wan, L. Dai, M. Debbah, H. V. Poor",
+    "year": "2024",
+    "doi": "10.1109/MWC.019.2200602",
+    "url": "https://doi.org/10.1109/MWC.019.2200602"
+  },
+  "molesky2018": {
+    "citation": "S. Molesky, Z. Lin, A. Y. Piggott, W. Jin, J. Vučković, A. W. Rodriguez, \"Inverse design in nanophotonics\", Nat. Photonics, vol. 12, pp. 659-670, 2018.",
+    "authors": "S. Molesky, Z. Lin, A. Y. Piggott, W. Jin, J. Vučković, A. W. Rodriguez",
+    "year": "2018",
+    "doi": "10.1038/s41566-018-0246-9",
+    "url": "https://doi.org/10.1038/s41566-018-0246-9"
+  },
+  "liu2018tandem": {
+    "citation": "D. Liu, Y. Tan, E. Khoram, Z. Yu, \"Training Deep Neural Networks for the Inverse Design of Nanophotonic Structures\", ACS Photonics, vol. 5, no. 4, pp. 1365-1369, 2018.",
+    "authors": "D. Liu, Y. Tan, E. Khoram, Z. Yu",
+    "year": "2018",
+    "doi": "10.1021/acsphotonics.7b01377",
+    "url": "https://doi.org/10.1021/acsphotonics.7b01377"
+  },
+  "wang2011robust": {
+    "citation": "F. Wang, B. S. Lazarov, O. Sigmund, \"On projection methods, convergence and robust formulations in topology optimization\", Struct. Multidiscip. Optim., vol. 43, no. 6, pp. 767-784, 2011.",
+    "authors": "F. Wang, B. S. Lazarov, O. Sigmund",
+    "year": "2011",
+    "doi": "10.1007/s00158-010-0602-y",
+    "url": "https://doi.org/10.1007/s00158-010-0602-y"
+  },
+  "pestourie2018": {
+    "citation": "R. Pestourie, C. Pérez-Arancibia, Z. Lin, W. Shin, F. Capasso, S. G. Johnson, \"Inverse design of large-area metasurfaces\", Opt. Express, vol. 26, no. 26, pp. 33732-33747, 2018.",
+    "authors": "R. Pestourie, C. Pérez-Arancibia, Z. Lin, W. Shin, F. Capasso, S. G. Johnson",
+    "year": "2018",
+    "doi": "10.1364/OE.26.033732",
+    "url": "https://doi.org/10.1364/OE.26.033732"
+  },
+  "diazrubio2021": {
+    "citation": "A. Díaz-Rubio, S. A. Tretyakov, \"Macroscopic Modeling of Anomalously Reflecting Metasurfaces: Angular Response and Far-Field Scattering\", IEEE Trans. Antennas Propagat., vol. 69, no. 10, pp. 6560-6571, 2021.",
+    "authors": "A. Díaz-Rubio, S. A. Tretyakov",
+    "year": "2021",
+    "doi": "10.1109/TAP.2021.3076267",
+    "url": "https://doi.org/10.1109/TAP.2021.3076267"
+  },
+  "senior1960": {
+    "citation": "T. B. A. Senior, \"Impedance boundary conditions for imperfectly conducting surfaces\", Appl. Sci. Res., Sect. B, vol. 8, pp. 418-436, 1960.",
+    "authors": "T. B. A. Senior",
+    "year": "1960",
+    "doi": "10.1007/BF02920074",
+    "url": "https://doi.org/10.1007/BF02920074"
+  },
+  "holloway2005": {
+    "citation": "C. L. Holloway, M. A. Mohamed, E. F. Kuester, A. Dienstfrey, \"Reflection and Transmission Properties of a Metafilm: With an Application to a Controllable Surface Composed of Resonant Particles\", IEEE Trans. Electromagn. Compat., vol. 47, no. 4, pp. 853-865, 2005.",
+    "authors": "C. L. Holloway, M. A. Mohamed, E. F. Kuester, A. Dienstfrey",
+    "year": "2005",
+    "doi": "10.1109/TEMC.2005.853719",
+    "url": "https://doi.org/10.1109/TEMC.2005.853719"
+  },
+  "luukkonen2008": {
+    "citation": "O. Luukkonen, C. Simovski, G. Granet, G. Goussetis, D. Lioubtchenko, A. V. Räisänen, S. A. Tretyakov, \"Simple and Accurate Analytical Model of Planar Grids and High-Impedance Surfaces Comprising Metal Strips or Patches\", IEEE Trans. Antennas Propagat., vol. 56, no. 6, pp. 1624-1632, 2008.",
+    "authors": "O. Luukkonen, C. Simovski, G. Granet, G. Goussetis, D. Lioubtchenko, A. V. Räisänen, S. A. Tretyakov",
+    "year": "2008",
+    "doi": "10.1109/TAP.2008.923327",
+    "url": "https://doi.org/10.1109/TAP.2008.923327"
+  },
+  "costa2012": {
+    "citation": "F. Costa, A. Monorchio, G. Manara, \"Efficient Analysis of Frequency-Selective Surfaces by a Simple Equivalent-Circuit Model\", IEEE Antennas Propag. Mag., vol. 54, no. 4, pp. 35-48, 2012.",
+    "authors": "F. Costa, A. Monorchio, G. Manara",
+    "year": "2012",
+    "doi": "10.1109/MAP.2012.6309153",
+    "url": "https://doi.org/10.1109/MAP.2012.6309153"
   }
 }
