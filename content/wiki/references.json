@@ -894,5 +894,82 @@
     "year": "2012",
     "doi": "10.1109/MAP.2012.6309153",
     "url": "https://doi.org/10.1109/MAP.2012.6309153"
+  },
+  "achouri2023": {
+    "citation": "K. Achouri, V. Tiukuvaara, O. J. F. Martin, \"Spatial symmetries in nonlocal multipolar metasurfaces\", Adv. Photonics, vol. 5, no. 4, 046001, 2023.",
+    "authors": "K. Achouri, V. Tiukuvaara, O. J. F. Martin",
+    "year": "2023",
+    "doi": "10.1117/1.AP.5.4.046001",
+    "url": "https://doi.org/10.1117/1.AP.5.4.046001"
+  },
+  "alu2011": {
+    "citation": "A. Alù, \"First-principles homogenization theory for periodic metamaterials\", Phys. Rev. B, vol. 84, 075153, 2011.",
+    "authors": "A. Alù",
+    "year": "2011",
+    "doi": "10.1103/PhysRevB.84.075153",
+    "url": "https://doi.org/10.1103/PhysRevB.84.075153"
+  },
+  "asadchy2018": {
+    "citation": "V. S. Asadchy, A. Díaz-Rubio, S. A. Tretyakov, \"Bianisotropic metasurfaces: physics and applications\", Nanophotonics, vol. 7, no. 6, pp. 1069–1094, 2018.",
+    "authors": "V. S. Asadchy, A. Díaz-Rubio, S. A. Tretyakov",
+    "year": "2018",
+    "doi": "10.1515/nanoph-2017-0132",
+    "url": "https://doi.org/10.1515/nanoph-2017-0132"
+  },
+  "belov2003": {
+    "citation": "P. A. Belov, R. Marqués, S. I. Maslovski, I. S. Nefedov, M. Silveirinha, C. R. Simovski, S. A. Tretyakov, \"Strong spatial dispersion in wire media in the very large wavelength limit\", Phys. Rev. B, vol. 67, no. 11, 113103, 2003.",
+    "authors": "P. A. Belov, R. Marqués, S. I. Maslovski, I. S. Nefedov, M. Silveirinha, C. R. Simovski, S. A. Tretyakov",
+    "year": "2003",
+    "doi": "10.1103/PhysRevB.67.113103",
+    "url": "https://doi.org/10.1103/PhysRevB.67.113103"
+  },
+  "bruggeman1935": {
+    "citation": "D. A. G. Bruggeman, \"Berechnung verschiedener physikalischer Konstanten von heterogenen Substanzen. I. Dielektrizitätskonstanten und Leitfähigkeiten der Mischkörper aus isotropen Substanzen\", Ann. Phys., vol. 416, no. 7, pp. 636–664, 1935.",
+    "authors": "D. A. G. Bruggeman",
+    "year": "1935",
+    "doi": "10.1002/andp.19354160705",
+    "url": "https://doi.org/10.1002/andp.19354160705"
+  },
+  "holloway2009": {
+    "citation": "C. L. Holloway, A. Dienstfrey, E. F. Kuester, J. F. O'Hara, A. K. Azad, A. J. Taylor, \"A discussion on the interpretation and characterization of metafilms/metasurfaces: The two-dimensional equivalent of metamaterials\", Metamaterials, vol. 3, no. 2, pp. 100–112, 2009.",
+    "authors": "C. L. Holloway, A. Dienstfrey, E. F. Kuester, J. F. O'Hara, A. K. Azad, A. J. Taylor",
+    "year": "2009",
+    "doi": "10.1016/j.metmat.2009.08.001",
+    "url": "https://doi.org/10.1016/j.metmat.2009.08.001"
+  },
+  "maxwellgarnett1904": {
+    "citation": "J. C. Maxwell Garnett, \"XII. Colours in metal glasses and in metallic films\", Phil. Trans. R. Soc. A, vol. 203, pp. 385–420, 1904.",
+    "authors": "J. C. Maxwell Garnett",
+    "year": "1904",
+    "doi": "10.1098/rsta.1904.0024",
+    "url": "https://doi.org/10.1098/rsta.1904.0024"
+  },
+  "sihvola2000": {
+    "citation": "A. Sihvola, \"Mixing rules with complex dielectric coefficients\", Subsurface Sensing Technologies and Applications, vol. 1, no. 4, pp. 393–415, 2000.",
+    "authors": "A. Sihvola",
+    "year": "2000",
+    "doi": "10.1023/A:1026511515005",
+    "url": "https://doi.org/10.1023/A:1026511515005"
+  },
+  "silveirinha2007": {
+    "citation": "M. G. Silveirinha, \"Metamaterial homogenization approach with application to the characterization of microstructured composites with negative parameters\", Phys. Rev. B, vol. 75, 115104, 2007.",
+    "authors": "M. G. Silveirinha",
+    "year": "2007",
+    "doi": "10.1103/PhysRevB.75.115104",
+    "url": "https://doi.org/10.1103/PhysRevB.75.115104"
+  },
+  "simovski2011": {
+    "citation": "C. R. Simovski, \"On electromagnetic characterization and homogenization of nanostructured metamaterials\", J. Opt., vol. 13, no. 1, 013001, 2011.",
+    "authors": "C. R. Simovski",
+    "year": "2011",
+    "doi": "10.1088/2040-8978/13/1/013001",
+    "url": "https://doi.org/10.1088/2040-8978/13/1/013001"
+  },
+  "smith2005": {
+    "citation": "D. R. Smith, D. C. Vier, Th. Koschny, C. M. Soukoulis, \"Electromagnetic parameter retrieval from inhomogeneous metamaterials\", Phys. Rev. E, vol. 71, no. 3, 036617, 2005.",
+    "authors": "D. R. Smith, D. C. Vier, Th. Koschny, C. M. Soukoulis",
+    "year": "2005",
+    "doi": "10.1103/PhysRevE.71.036617",
+    "url": "https://doi.org/10.1103/PhysRevE.71.036617"
   }
 }
