@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <defs>
+    <marker id="c23Navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#162647"/></marker>
+    <marker id="c23Green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1B6B4A"/></marker>
+    <marker id="c23Red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#8B2635"/></marker>
+  </defs>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178" y="21" text-anchor="middle" font-size="10.6" font-weight="600" fill="#162647">Phase-Gradient Interface (Fermat Principle)</text>
+    <text x="178" y="34" text-anchor="middle" font-size="6.9" fill="#647182">Constant gradient dΦ/dx = 2π/Λ adds tangential momentum Δkₓ</text>
+    <!-- Media -->
+    <rect x="24" y="48" width="308" height="106" fill="#F8FAFC"/>
+    <rect x="24" y="154" width="308" height="90" fill="#DCE8F4" fill-opacity="0.45"/>
+    <text x="34" y="64" font-size="6.5" font-weight="600" fill="#475569">Medium 1 (nᵢ = 1.0)</text>
+    <text x="34" y="236" font-size="6.5" font-weight="600" fill="#2A5480">Medium 2 (nₜ = 1.5)</text>
+    <!-- Metasurface gradient blocks -->
+    <rect x="24" y="150" width="308" height="8" fill="#162647"/>
+    <rect x="36" y="151" width="18" height="6" fill="#2A5480"/><rect x="60" y="151" width="18" height="6" fill="#3D709F"/>
+    <rect x="84" y="151" width="18" height="6" fill="#5F8FBC"/><rect x="108" y="151" width="18" height="6" fill="#8C6D3F"/>
+    <rect x="132" y="151" width="18" height="6" fill="#B59460"/><rect x="156" y="151" width="18" height="6" fill="#1B6B4A"/>
+    <rect x="180" y="151" width="18" height="6" fill="#2A5480"/><rect x="204" y="151" width="18" height="6" fill="#3D709F"/>
+    <rect x="228" y="151" width="18" height="6" fill="#5F8FBC"/><rect x="252" y="151" width="18" height="6" fill="#8C6D3F"/>
+    <rect x="276" y="151" width="18" height="6" fill="#B59460"/><rect x="300" y="151" width="18" height="6" fill="#1B6B4A"/>
+    <!-- Normal -->
+    <line x1="178" y1="54" x2="178" y2="238" stroke="#94A3B8" stroke-width="0.9" stroke-dasharray="3,2"/>
+    <!-- Period Λ -->
+    <line x1="36" y1="168" x2="180" y2="168" stroke="#8C6D3F" stroke-width="1.0"/>
+    <text x="108" y="177" text-anchor="middle" font-size="5.8" font-weight="600" fill="#8C6D3F">2π supercell period Λ</text>
+    <!-- Incident ray -->
+    <line x1="128" y1="68" x2="176" y2="147" stroke="#162647" stroke-width="2.0" marker-end="url(#c23Navy)"/>
+    <text x="122" y="84" text-anchor="end" font-size="6.2" font-weight="600" fill="#162647">θᵢ</text>
+    <!-- Ordinary specular reflection -->
+    <line x1="180" y1="147" x2="226" y2="72" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="3,2"/>
+    <text x="228" y="84" font-size="5.5" fill="#647182">specular</text>
+    <!-- Anomalous reflection -->
+    <line x1="180" y1="147" x2="278" y2="96" stroke="#8B2635" stroke-width="1.9" marker-end="url(#c23Red)"/>
+    <text x="281" y="96" font-size="6.0" font-weight="600" fill="#8B2635">θᵣ (anomalous)</text>
+    <!-- Anomalous refraction -->
+    <line x1="180" y1="160" x2="256" y2="228" stroke="#1B6B4A" stroke-width="1.9" marker-end="url(#c23Green)"/>
+    <text x="261" y="227" font-size="6.0" font-weight="600" fill="#1B6B4A">θₜ (anomalous)</text>
+    <!-- Equation pill -->
+    <rect x="24" y="256" width="308" height="22" rx="4" fill="#F8F6F1" stroke="#E6E3DC" stroke-width="0.6"/>
+    <text x="178" y="269.5" text-anchor="middle" font-size="6.3" font-weight="600" fill="#162647">nₜ sin θₜ − nᵢ sin θᵢ = (λ₀ / 2π)(dΦ/dx) = λ₀ / Λ</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185" y="21" text-anchor="middle" font-size="10.6" font-weight="600" fill="#162647">Refraction Curves (Air nᵢ=1.0 → Glass nₜ=1.5)</text>
+    <text x="185" y="34" text-anchor="middle" font-size="6.9" fill="#647182">Shifting θₜ(θᵢ) via normalized phase gradient g = (dΦ/dx) / k₀</text>
+    <line x1="46.0" y1="56" x2="46.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="46.0" y="242" text-anchor="middle" font-size="6.0" fill="#475569">-60°</text><line x1="120.5" y1="56" x2="120.5" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="120.5" y="242" text-anchor="middle" font-size="6.0" fill="#475569">-30°</text><line x1="195.0" y1="56" x2="195.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="195.0" y="242" text-anchor="middle" font-size="6.0" fill="#475569">+0°</text><line x1="269.5" y1="56" x2="269.5" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="269.5" y="242" text-anchor="middle" font-size="6.0" fill="#475569">+30°</text><line x1="344.0" y1="56" x2="344.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="344.0" y="242" text-anchor="middle" font-size="6.0" fill="#475569">+60°</text><line x1="46" y1="232.0" x2="344" y2="232.0" stroke="#E6E3DC" stroke-width="0.6"/><text x="41" y="234.4" text-anchor="end" font-size="6.0" fill="#475569">-90°</text><line x1="46" y1="188.0" x2="344" y2="188.0" stroke="#E6E3DC" stroke-width="0.6"/><text x="41" y="190.4" text-anchor="end" font-size="6.0" fill="#475569">-45°</text><line x1="46" y1="144.0" x2="344" y2="144.0" stroke="#94A3B8" stroke-width="0.6"/><text x="41" y="146.4" text-anchor="end" font-size="6.0" fill="#475569">+0°</text><line x1="46" y1="100.0" x2="344" y2="100.0" stroke="#E6E3DC" stroke-width="0.6"/><text x="41" y="102.4" text-anchor="end" font-size="6.0" fill="#475569">+45°</text><line x1="46" y1="56.0" x2="344" y2="56.0" stroke="#E6E3DC" stroke-width="0.6"/><text x="41" y="58.4" text-anchor="end" font-size="6.0" fill="#475569">+90°</text>
+    <rect x="46" y="56" width="298" height="176" fill="none" stroke="#CBD5E1" stroke-width="0.9"/>
+    <path d="M 46.00 178.48 L 50.97 177.66 L 55.93 176.81 L 60.90 175.91 L 65.87 174.99 L 70.83 174.03 L 75.80 173.04 L 80.77 172.02 L 85.73 170.97 L 90.70 169.90 L 95.67 168.81 L 100.63 167.69 L 105.60 166.56 L 110.57 165.40 L 115.53 164.23 L 120.50 163.04 L 125.47 161.83 L 130.43 160.61 L 135.40 159.38 L 140.37 158.14 L 145.33 156.89 L 150.30 155.62 L 155.27 154.35 L 160.23 153.08 L 165.20 151.79 L 170.17 150.50 L 175.13 149.21 L 180.10 147.91 L 185.07 146.61 L 190.03 145.30 L 195.00 144.00 L 199.97 142.70 L 204.93 141.39 L 209.90 140.09 L 214.87 138.79 L 219.83 137.50 L 224.80 136.21 L 229.77 134.92 L 234.73 133.65 L 239.70 132.38 L 244.67 131.11 L 249.63 129.86 L 254.60 128.62 L 259.57 127.39 L 264.53 126.17 L 269.50 124.96 L 274.47 123.77 L 279.43 122.60 L 284.40 121.44 L 289.37 120.31 L 294.33 119.19 L 299.30 118.10 L 304.27 117.03 L 309.23 115.98 L 314.20 114.96 L 319.17 113.97 L 324.13 113.01 L 329.10 112.09 L 334.07 111.19 L 339.03 110.34 L 344.00 109.52" fill="none" stroke="#647182" stroke-width="1.85" stroke-dasharray="3,2"/><path d="M 46.00 157.81 L 50.97 157.12 L 55.93 156.39 L 60.90 155.62 L 65.87 154.82 L 70.83 153.99 L 75.80 153.12 L 80.77 152.22 L 85.73 151.29 L 90.70 150.33 L 95.67 149.34 L 100.63 148.32 L 105.60 147.28 L 110.57 146.21 L 115.53 145.12 L 120.50 144.00 L 125.47 142.86 L 130.43 141.70 L 135.40 140.51 L 140.37 139.31 L 145.33 138.09 L 150.30 136.85 L 155.27 135.59 L 160.23 134.31 L 165.20 133.02 L 170.17 131.71 L 175.13 130.39 L 180.10 129.05 L 185.07 127.70 L 190.03 126.34 L 195.00 124.96 L 199.97 123.57 L 204.93 122.17 L 209.90 120.76 L 214.87 119.34 L 219.83 117.91 L 224.80 116.47 L 229.77 115.01 L 234.73 113.55 L 239.70 112.09 L 244.67 110.61 L 249.63 109.13 L 254.60 107.63 L 259.57 106.14 L 264.53 104.63 L 269.50 103.12 L 274.47 101.60 L 279.43 100.08 L 284.40 98.55 L 289.37 97.01 L 294.33 95.47 L 299.30 93.93 L 304.27 92.38 L 309.23 90.83 L 314.20 89.27 L 319.17 87.71 L 324.13 86.15 L 329.10 84.58 L 334.07 83.01 L 339.03 81.43 L 344.00 79.86" fill="none" stroke="#2A5480" stroke-width="1.85"/><path d="M 46.00 148.34 L 50.97 147.66 L 55.93 146.95 L 60.90 146.20 L 65.87 145.42 L 70.83 144.60 L 75.80 143.74 L 80.77 142.85 L 85.73 141.93 L 90.70 140.98 L 95.67 139.99 L 100.63 138.98 L 105.60 137.93 L 110.57 136.85 L 115.53 135.75 L 120.50 134.62 L 125.47 133.46 L 130.43 132.28 L 135.40 131.07 L 140.37 129.83 L 145.33 128.57 L 150.30 127.28 L 155.27 125.97 L 160.23 124.64 L 165.20 123.29 L 170.17 121.91 L 175.13 120.50 L 180.10 119.08 L 185.07 117.63 L 190.03 116.16 L 195.00 114.67 L 199.97 113.15 L 204.93 111.61 L 209.90 110.04 L 214.87 108.45 L 219.83 106.84 L 224.80 105.19 L 229.77 103.52 L 234.73 101.82 L 239.70 100.09 L 244.67 98.32 L 249.63 96.51 L 254.60 94.66 L 259.57 92.77 L 264.53 90.82 L 269.50 88.81 L 274.47 86.73 L 279.43 84.57 L 284.40 82.29 L 289.37 79.89 L 294.33 77.31 L 299.30 74.48 L 304.27 71.27 L 309.23 67.35 L 314.20 61.36" fill="none" stroke="#1B6B4A" stroke-width="1.85"/><path d="M 46.00 208.14 L 50.97 206.57 L 55.93 204.99 L 60.90 203.42 L 65.87 201.85 L 70.83 200.29 L 75.80 198.73 L 80.77 197.17 L 85.73 195.62 L 90.70 194.07 L 95.67 192.53 L 100.63 190.99 L 105.60 189.45 L 110.57 187.92 L 115.53 186.40 L 120.50 184.88 L 125.47 183.37 L 130.43 181.86 L 135.40 180.37 L 140.37 178.87 L 145.33 177.39 L 150.30 175.91 L 155.27 174.45 L 160.23 172.99 L 165.20 171.53 L 170.17 170.09 L 175.13 168.66 L 180.10 167.24 L 185.07 165.83 L 190.03 164.43 L 195.00 163.04 L 199.97 161.66 L 204.93 160.30 L 209.90 158.95 L 214.87 157.61 L 219.83 156.29 L 224.80 154.98 L 229.77 153.69 L 234.73 152.41 L 239.70 151.15 L 244.67 149.91 L 249.63 148.69 L 254.60 147.49 L 259.57 146.30 L 264.53 145.14 L 269.50 144.00 L 274.47 142.88 L 279.43 141.79 L 284.40 140.72 L 289.37 139.68 L 294.33 138.66 L 299.30 137.67 L 304.27 136.71 L 309.23 135.78 L 314.20 134.88 L 319.17 134.01 L 324.13 133.18 L 329.10 132.38 L 334.07 131.61 L 339.03 130.88 L 344.00 130.19" fill="none" stroke="#8B2635" stroke-width="1.85" stroke-dasharray="4,2"/>
+    <circle cx="195.0" cy="114.7" r="3.0" fill="#1B6B4A"/>
+    <rect x="200.0" y="103.7" width="78" height="9.5" rx="2" fill="#FFFFFF" opacity="0.93"/>
+    <text x="203.0" y="110.7" font-size="5.3" font-weight="600" fill="#1B6B4A">0° → +30° (g = +0.75)</text>
+    <text x="195.0" y="254" text-anchor="middle" font-size="7.1" font-weight="600" fill="#162647">Incidence Angle θᵢ (deg)</text>
+    <text x="14" y="144.0" text-anchor="middle" font-size="6.9" font-weight="600" fill="#162647" transform="rotate(-90 14 144.0)">Refracted Angle θₜ (deg)</text>
+    <rect x="18" y="261" width="334" height="17" rx="3" fill="#F8F6F1" stroke="#E6E3DC" stroke-width="0.6"/>
+    <line x1="25" y1="269.5" x2="39" y2="269.5" stroke="#647182" stroke-width="1.6" stroke-dasharray="3,1.5"/>
+    <text x="43" y="272" font-size="5.4" fill="#647182">g=0 (Snell)</text>
+    <line x1="100" y1="269.5" x2="114" y2="269.5" stroke="#2A5480" stroke-width="1.8"/>
+    <text x="118" y="272" font-size="5.4" fill="#2A5480">g=+0.50</text>
+    <line x1="168" y1="269.5" x2="182" y2="269.5" stroke="#1B6B4A" stroke-width="1.8"/>
+    <text x="186" y="272" font-size="5.4" fill="#1B6B4A">g=+0.75</text>
+    <line x1="238" y1="269.5" x2="252" y2="269.5" stroke="#8B2635" stroke-width="1.8" stroke-dasharray="3.5,1.5"/>
+    <text x="256" y="272" font-size="5.4" fill="#8B2635">g=−0.50 (neg. refr.)</text>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178" y="21" text-anchor="middle" font-size="10.6" font-weight="600" fill="#162647">Basis Transformation: Linear ↔ Circular</text>
+    <text x="178" y="34" text-anchor="middle" font-size="6.9" fill="#647182">J_circ = Λ⁻¹ J_lin Λ   (e<tspan dy="-1.8" font-size="72%">+jωt</tspan><tspan dy="1.8"/>, IEEE source-view helicity)</text>
+    <!-- Linear box -->
+    <rect x="22" y="60" width="136" height="90" rx="5" fill="#F4F8FC" stroke="#2A5480" stroke-width="1.2"/>
+    <text x="90" y="78" text-anchor="middle" font-size="7.5" font-weight="600" fill="#2A5480">Linear Basis (x̂, ŷ)</text>
+    <text x="90" y="102" text-anchor="middle" font-size="7.6" font-weight="600" fill="#162647">[ tₓₓ   tₓ_y ]</text>
+    <text x="90" y="118" text-anchor="middle" font-size="7.6" font-weight="600" fill="#162647">[ t_yx  t_yy ]</text>
+    <text x="90" y="138" text-anchor="middle" font-size="5.5" fill="#647182">CST / HFSS direct S-ports</text>
+    <!-- Transform arrow -->
+    <line x1="162" y1="105" x2="194" y2="105" stroke="#8C6D3F" stroke-width="1.6"/>
+    <text x="178" y="96" text-anchor="middle" font-size="6.2" font-weight="600" fill="#8C6D3F">Λ⁻¹·Λ</text>
+    <!-- Circular box -->
+    <rect x="198" y="60" width="136" height="90" rx="5" fill="#F4FAF6" stroke="#1B6B4A" stroke-width="1.2"/>
+    <text x="266" y="78" text-anchor="middle" font-size="7.5" font-weight="600" fill="#1B6B4A">Circular Basis (R, L)</text>
+    <text x="266" y="102" text-anchor="middle" font-size="7.6" font-weight="600" fill="#162647">[ t_RR  t_RL ]</text>
+    <text x="266" y="118" text-anchor="middle" font-size="7.6" font-weight="600" fill="#162647">[ t_LR  t_LL ]</text>
+    <text x="266" y="138" text-anchor="middle" font-size="5.5" fill="#647182">Chirality, CD, PB phase</text>
+    <!-- Transformation matrix Λ -->
+    <rect x="22" y="166" width="312" height="50" rx="4" fill="#F8F6F1" stroke="#E6E3DC"/>
+    <text x="178" y="183" text-anchor="middle" font-size="6.7" font-weight="600" fill="#162647">Unitary Basis Matrix:   Λ = (1/√2) [[1, 1], [−j, +j]]</text>
+    <text x="178" y="198" text-anchor="middle" font-size="5.7" fill="#475569">t_RR = ½[(tₓₓ + t_yy) + j(tₓ_y − t_yx)]     ·     t_RL = ½[(tₓₓ − t_yy) − j(tₓ_y + t_yx)]</text>
+    <text x="178" y="209" text-anchor="middle" font-size="5.2" fill="#8B2635">Sign flips under e<tspan dy="-1.8" font-size="72%">−jωt</tspan><tspan dy="1.8"/>! Always verify RCP/LCP definition before quoting CD.</text>
+    <!-- Rotation operator -->
+    <rect x="22" y="226" width="312" height="44" rx="4" fill="#FAF6F6" stroke="#E7C9CE"/>
+    <text x="178" y="242" text-anchor="middle" font-size="6.6" font-weight="600" fill="#8B2635">In-Plane Rotation by Angle α:   J(α) = R(−α) J(0) R(α)</text>
+    <text x="178" y="257" text-anchor="middle" font-size="5.6" fill="#475569">Reciprocity (L09) forces T_bwd = T_fwdᵀ (diag. symmetric, off-diag. swapped!)</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185" y="21" text-anchor="middle" font-size="10.6" font-weight="600" fill="#162647">Canonical Metasurface Jones Archetypes</text>
+    <text x="185" y="34" text-anchor="middle" font-size="6.9" fill="#647182">Normalized unit-cell matrices (reflection R or transmission T)</text>
+    <rect x="18" y="48" width="334" height="40" rx="4" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <text x="28" y="64" font-size="6.6" font-weight="600" fill="#162647">1. Isotropic Mirror / C₄ Absorber</text>
+    <text x="28" y="77" font-size="5.6" fill="#647182">Zero linear cross-pol; rₓₓ = r_yy = r</text>
+    <text x="342" y="71" text-anchor="end" font-size="7.2" font-weight="600" fill="#2A5480">[[r, 0], [0, r]]</text>
+
+    <rect x="18" y="96" width="334" height="40" rx="4" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="28" y="112" font-size="6.6" font-weight="600" fill="#1B6B4A">2. Half-Wave Plate (α = 45° Linear Rotator)</text>
+    <text x="28" y="125" font-size="5.6" fill="#647182">90° polarization flip (PCR = 100%, C36)</text>
+    <text x="342" y="119" text-anchor="end" font-size="7.2" font-weight="600" fill="#1B6B4A">[[0, 1], [1, 0]]</text>
+
+    <rect x="18" y="144" width="334" height="40" rx="4" fill="#FBF1DE" stroke="#E0CFA8"/>
+    <text x="28" y="160" font-size="6.6" font-weight="600" fill="#6E5227">3. Quarter-Wave Plate (Linear → Circular)</text>
+    <text x="28" y="173" font-size="5.6" fill="#647182">Δφ = 90° eigen-axis retardance (AR = 0 dB)</text>
+    <text x="342" y="167" text-anchor="end" font-size="7.2" font-weight="600" fill="#6E5227">diag(1, ±j) (u,v basis)</text>
+
+    <rect x="18" y="192" width="334" height="40" rx="4" fill="#FAF6F6" stroke="#E7C9CE"/>
+    <text x="28" y="208" font-size="6.6" font-weight="600" fill="#8B2635">4. Chiral / Optical-Activity Rotator</text>
+    <text x="28" y="221" font-size="5.6" fill="#647182">Rotates linear plane by θ_rot (non-diag.)</text>
+    <text x="342" y="215" text-anchor="end" font-size="7.2" font-weight="600" fill="#8B2635">[[cos θ, −sin θ], [sin θ, cos θ]]</text>
+
+    <rect x="18" y="240" width="334" height="36" rx="4" fill="#F8F6F1" stroke="#E6E3DC"/>
+    <text x="185" y="255" text-anchor="middle" font-size="6.2" font-weight="600" fill="#162647">5. Asymmetric Transmission Diode (C40): |t_RL| ≠ |t_LR|</text>
+    <text x="185" y="267" text-anchor="middle" font-size="5.4" fill="#647182">Allowed by Lorentz reciprocity (t_xx ≠ t_yy, broken mirror symmetry) — NOT an isolator!</text>
+  </g>
+</svg>

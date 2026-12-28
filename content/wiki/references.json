@@ -1118,5 +1118,75 @@
     "year": "1982",
     "doi": "10.1049/el:19820201",
     "url": "https://doi.org/10.1049/el:19820201"
+  },
+  "hammerstad1980": {
+    "citation": "E. Hammerstad, O. Jensen, \"Accurate Models for Microstrip Computer-Aided Design\", 1980 IEEE MTT-S Int. Microwave Symp. Digest, pp. 407-409, 1980.",
+    "authors": "E. Hammerstad, O. Jensen",
+    "year": "1980",
+    "doi": "10.1109/mwsym.1980.1124303",
+    "url": "https://doi.org/10.1109/mwsym.1980.1124303"
+  },
+  "monticone2013": {
+    "citation": "F. Monticone, N. M. Estakhri, A. Alù, \"Full Control of Nanoscale Optical Transmission with a Composite Metascreen\", Phys. Rev. Lett., vol. 110, no. 20, pp. 203903, 2013.",
+    "authors": "F. Monticone, N. M. Estakhri, A. Alù",
+    "year": "2013",
+    "doi": "10.1103/physrevlett.110.203903",
+    "url": "https://doi.org/10.1103/physrevlett.110.203903"
+  },
+  "arbabi2015nn": {
+    "citation": "A. Arbabi, Y. Horie, M. Bagheri, A. Faraon, \"Dielectric metasurfaces for complete control of phase and polarization with subwavelength spatial resolution and high transmission\", Nat. Nanotechnol., vol. 10, no. 11, pp. 937-943, 2015.",
+    "authors": "A. Arbabi, Y. Horie, M. Bagheri, A. Faraon",
+    "year": "2015",
+    "doi": "10.1038/nnano.2015.186",
+    "url": "https://doi.org/10.1038/nnano.2015.186"
+  },
+  "berry1984": {
+    "citation": "M. V. Berry, \"Quantal phase factors accompanying adiabatic changes\", Proc. R. Soc. London Ser. A, vol. 392, no. 1802, pp. 45-57, 1984.",
+    "authors": "M. V. Berry",
+    "year": "1984",
+    "doi": "10.1098/rspa.1984.0023",
+    "url": "https://doi.org/10.1098/rspa.1984.0023"
+  },
+  "huang2012": {
+    "citation": "L. Huang, X. Chen, H. Mühlenbernd, G. Li, B. Bai, et al., \"Dispersionless Phase Discontinuities for Controlling Light Propagation\", Nano Lett., vol. 12, no. 11, pp. 5750-5755, 2012.",
+    "authors": "L. Huang, X. Chen, H. Mühlenbernd, G. Li, B. Bai, et al.",
+    "year": "2012",
+    "doi": "10.1021/nl303031j",
+    "url": "https://doi.org/10.1021/nl303031j"
+  },
+  "aieta2012": {
+    "citation": "F. Aieta, P. Genevet, M. A. Kats, N. Yu, R. Blanchard, et al., \"Aberration-Free Ultrathin Flat Lenses and Axicons at Telecom Wavelengths Based on Plasmonic Metasurfaces\", Nano Lett., vol. 12, no. 9, pp. 4932-4936, 2012.",
+    "authors": "F. Aieta, P. Genevet, M. A. Kats, N. Yu, R. Blanchard, et al.",
+    "year": "2012",
+    "doi": "10.1021/nl302516v",
+    "url": "https://doi.org/10.1021/nl302516v"
+  },
+  "khorasaninejad2016": {
+    "citation": "M. Khorasaninejad, W. T. Chen, R. C. Devlin, J. Oh, A. Y. Zhu, F. Capasso, \"Metalenses at visible wavelengths: Diffraction-limited focusing and subwavelength resolution imaging\", Science, vol. 352, no. 6290, pp. 1190-1194, 2016.",
+    "authors": "M. Khorasaninejad, W. T. Chen, R. C. Devlin, J. Oh, A. Y. Zhu, F. Capasso",
+    "year": "2016",
+    "doi": "10.1126/science.aaf6644",
+    "url": "https://doi.org/10.1126/science.aaf6644"
+  },
+  "groever2017": {
+    "citation": "B. Groever, W. T. Chen, F. Capasso, \"Meta-Lens Doublet in the Visible Region\", Nano Lett., vol. 17, no. 8, pp. 4902-4907, 2017.",
+    "authors": "B. Groever, W. T. Chen, F. Capasso",
+    "year": "2017",
+    "doi": "10.1021/acs.nanolett.7b01888",
+    "url": "https://doi.org/10.1021/acs.nanolett.7b01888"
+  },
+  "menzel2010": {
+    "citation": "C. Menzel, C. Rockstuhl, F. Lederer, \"Advanced Jones calculus for the classification of periodic metamaterials\", Phys. Rev. A, vol. 82, no. 5, pp. 053811, 2010.",
+    "authors": "C. Menzel, C. Rockstuhl, F. Lederer",
+    "year": "2010",
+    "doi": "10.1103/physreva.82.053811",
+    "url": "https://doi.org/10.1103/physreva.82.053811"
+  },
+  "grady2013": {
+    "citation": "N. K. Grady, J. E. Heyes, D. R. Chowdhury, Y. Zeng, M. T. Reiten, et al., \"Terahertz Metamaterials for Linear Polarization Conversion and Anomalous Refraction\", Science, vol. 340, no. 6138, pp. 1304-1307, 2013.",
+    "authors": "N. K. Grady, J. E. Heyes, D. R. Chowdhury, Y. Zeng, M. T. Reiten, et al.",
+    "year": "2013",
+    "doi": "10.1126/science.1235399",
+    "url": "https://doi.org/10.1126/science.1235399"
   }
 }
