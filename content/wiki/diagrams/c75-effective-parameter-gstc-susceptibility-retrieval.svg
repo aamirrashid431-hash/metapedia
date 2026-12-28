@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178.0" y="21" text-anchor="middle" font-size="10.4" font-weight="600" fill="#162647">NRW Bulk Retrieval vs. GSTC Sheet Model</text>
+    <text x="178.0" y="34" text-anchor="middle" font-size="6.8" fill="#647182">Match inversion model to actual metasurface thickness (d ≪ λ₀ vs. d ~ λ₀)</text>
+    <rect x="16" y="48" width="324" height="106" rx="5" fill="#FBF1DE" stroke="#E0CFA8"/>
+    <text x="178" y="65" text-anchor="middle" font-size="7.1" font-weight="600" fill="#6E5227">1. Bulk Homogenization (NRW: S₁₁, S₂₁ → n_eff, z_eff)</text>
+    <rect x="30" y="76" width="120" height="30" rx="3" fill="#FFFFFF" stroke="#8C6D3F" stroke-width="0.9"/>
+    <text x="90" y="89" text-anchor="middle" font-size="5.4" font-weight="600" fill="#162647">cos(k₀ n d) = (1−R²+T²)/(2T)</text>
+    <text x="90" y="99" text-anchor="middle" font-size="4.8" fill="#647182">Assumes 3D effective slab thickness d</text>
+    <rect x="168" y="76" width="158" height="30" rx="3" fill="#FAF6F6" stroke="#8B2635" stroke-width="0.9"/>
+    <text x="247" y="89" text-anchor="middle" font-size="5.3" font-weight="600" fill="#8B2635">2πm branch ambiguity + d = λ_d/2 poles!</text>
+    <text x="247" y="99" text-anchor="middle" font-size="4.8" fill="#475569">Must enforce Im(n) ≤ 0, Re(z) ≥ 0 (e⁺ʲωᵗ)</text>
+    <text x="178" y="124" text-anchor="middle" font-size="5.3" fill="#475569">Best for thick bulk metamaterials / dielectric slabs (d ≈ 0.1–2 λ₀)</text>
+    <text x="178" y="139" text-anchor="middle" font-size="5.1" fill="#8B2635">Caution: artificial "negative n" or anti-Lorentzian Im(ε)&gt;0 from wrong m!</text>
+
+    <rect x="16" y="166" width="324" height="106" rx="5" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="178" y="183" text-anchor="middle" font-size="7.1" font-weight="600" fill="#1B6B4A">2. GSTC Sheet Retrieval (S₁₁, S₂₁ → χ_ee, χ_mm)</text>
+    <rect x="30" y="194" width="296" height="34" rx="3" fill="#FFFFFF" stroke="#1B6B4A" stroke-width="0.9"/>
+    <text x="178" y="209" text-anchor="middle" font-size="5.7" font-weight="600" fill="#162647">χ_ee = (−2j / k₀) · (1 − T − R) / (1 + T + R)</text>
+    <text x="178" y="221" text-anchor="middle" font-size="5.7" font-weight="600" fill="#2A5480">χ_mm = (−2j / k₀) · (1 − T + R) / (1 + T − R)</text>
+    <text x="178" y="246" text-anchor="middle" font-size="5.3" fill="#1B6B4A">Zero thickness ambiguity! Passive lossy sheet ⇔ Im(χ_ee), Im(χ_mm) ≤ 0</text>
+    <text x="178" y="260" text-anchor="middle" font-size="5.1" fill="#475569">Unique rational inverse — ideal for zero-thickness metasurfaces (d ≪ λ₀)</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185.0" y="21" text-anchor="middle" font-size="10.4" font-weight="600" fill="#162647">NRW Branch Jump (6 mm FR-4 Slab, ε_r = 4.4)</text>
+    <text x="185.0" y="34" text-anchor="middle" font-size="6.8" fill="#647182">Half-wave resonance at f = 11.91 GHz breaks naive m = 0 retrieval</text>
+    <line x1="46" y1="232.0" x2="344" y2="232.0" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="234.2" text-anchor="end" font-size="5.8" fill="#475569">-1</text><line x1="46" y1="188.0" x2="344" y2="188.0" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="190.2" text-anchor="end" font-size="5.8" fill="#475569">0</text><line x1="46" y1="144.0" x2="344" y2="144.0" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="146.2" text-anchor="end" font-size="5.8" fill="#475569">1</text><line x1="46" y1="100.0" x2="344" y2="100.0" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="102.2" text-anchor="end" font-size="5.8" fill="#475569">2</text><line x1="46" y1="56.0" x2="344" y2="56.0" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="58.2" text-anchor="end" font-size="5.8" fill="#475569">3</text><line x1="46.0" y1="56" x2="46.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="46.0" y="242" text-anchor="middle" font-size="5.8" fill="#475569">4</text><line x1="120.5" y1="56" x2="120.5" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="120.5" y="242" text-anchor="middle" font-size="5.8" fill="#475569">8</text><line x1="195.0" y1="56" x2="195.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="195.0" y="242" text-anchor="middle" font-size="5.8" fill="#475569">12</text><line x1="269.5" y1="56" x2="269.5" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="269.5" y="242" text-anchor="middle" font-size="5.8" fill="#475569">16</text><line x1="344.0" y1="56" x2="344.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="344.0" y="242" text-anchor="middle" font-size="5.8" fill="#475569">20</text>
+    <line x1="193.3" y1="56" x2="193.3" y2="232" stroke="#8B2635" stroke-width="1.0" stroke-dasharray="3,2"/>
+    <rect x="46" y="56" width="298" height="176" fill="none" stroke="#CBD5E1" stroke-width="0.9"/>
+    <path d="M 46.00 95.70 L 344.00 95.70" fill="none" stroke="#1B6B4A" stroke-width="2.2"/>
+    <path d="M 46.00 95.70 L 47.86 95.70 L 49.73 95.70 L 51.59 95.70 L 53.45 95.70 L 55.31 95.70 L 57.17 95.70 L 59.04 95.70 L 60.90 95.70 L 62.76 95.70 L 64.62 95.70 L 66.49 95.70 L 68.35 95.70 L 70.21 95.70 L 72.08 95.70 L 73.94 95.70 L 75.80 95.70 L 77.66 95.70 L 79.53 95.70 L 81.39 95.70 L 83.25 95.70 L 85.11 95.70 L 86.97 95.70 L 88.84 95.70 L 90.70 95.70 L 92.56 95.70 L 94.42 95.70 L 96.29 95.70 L 98.15 95.70 L 100.01 95.70 L 101.88 95.70 L 103.74 95.70 L 105.60 95.70 L 107.46 95.70 L 109.33 95.70 L 111.19 95.70 L 113.05 95.70 L 114.91 95.70 L 116.78 95.70 L 118.64 95.70 L 120.50 95.70 L 122.36 95.70 L 124.22 95.70 L 126.09 95.70 L 127.95 95.70 L 129.81 95.70 L 131.68 95.70 L 133.54 95.70 L 135.40 95.70 L 137.26 95.70 L 139.12 95.70 L 140.99 95.70 L 142.85 95.70 L 144.71 95.70 L 146.57 95.70 L 148.44 95.70 L 150.30 95.70 L 152.16 95.70 L 154.03 95.70 L 155.89 95.70 L 157.75 95.70 L 159.61 95.70 L 161.47 95.70 L 163.34 95.70 L 165.20 95.70 L 167.06 95.70 L 168.93 95.70 L 170.79 95.70 L 172.65 95.70 L 174.51 95.70 L 176.38 95.70 L 178.24 95.70 L 180.10 95.70 L 181.96 95.70 L 183.83 95.70 L 185.69 95.70 L 187.55 95.70 L 189.41 95.70 L 191.28 95.70 L 193.14 95.70" fill="none" stroke="#8B2635" stroke-width="1.8" stroke-dasharray="4,2"/>
+    <path d="M 195.00 97.09 L 196.86 98.60 L 198.73 100.09 L 200.59 101.56 L 202.45 103.00 L 204.31 104.42 L 206.17 105.81 L 208.04 107.19 L 209.90 108.54 L 211.76 109.87 L 213.62 111.18 L 215.49 112.47 L 217.35 113.74 L 219.21 115.00 L 221.08 116.23 L 222.94 117.44 L 224.80 118.64 L 226.66 119.82 L 228.53 120.99 L 230.39 122.13 L 232.25 123.26 L 234.11 124.37 L 235.98 125.47 L 237.84 126.56 L 239.70 127.62 L 241.56 128.68 L 243.43 129.71 L 245.29 130.74 L 247.15 131.75 L 249.01 132.75 L 250.88 133.73 L 252.74 134.70 L 254.60 135.66 L 256.46 136.60 L 258.33 137.54 L 260.19 138.46 L 262.05 139.37 L 263.91 140.26 L 265.77 141.15 L 267.64 142.03 L 269.50 142.89 L 271.36 143.74 L 273.23 144.59 L 275.09 145.42 L 276.95 146.24 L 278.81 147.05 L 280.68 147.86 L 282.54 148.65 L 284.40 149.43 L 286.26 150.21 L 288.12 150.97 L 289.99 151.73 L 291.85 152.48 L 293.71 153.22 L 295.57 153.95 L 297.44 154.67 L 299.30 155.38 L 301.16 156.09 L 303.03 156.79 L 304.89 157.48 L 306.75 158.16 L 308.61 158.83 L 310.48 159.50 L 312.34 160.16 L 314.20 160.81 L 316.06 161.46 L 317.93 162.10 L 319.79 162.73 L 321.65 163.35 L 323.51 163.97 L 325.38 164.59 L 327.24 165.19 L 329.10 165.79 L 330.96 166.38 L 332.82 166.97 L 334.69 167.55 L 336.55 168.13 L 338.41 168.70 L 340.28 169.26 L 342.14 169.82 L 344.00 170.37" fill="none" stroke="#8B2635" stroke-width="1.8" stroke-dasharray="4,2"/>
+    <rect x="149.3" y="64.0" width="88" height="10" rx="2" fill="#FFFFFF" opacity="0.92"/>
+    <text x="193.3" y="71.0" text-anchor="middle" font-size="5.2" font-weight="600" fill="#8B2635">k₀nd = π (11.91 GHz)</text>
+    <rect x="228.0" y="112.1" width="76" height="10" rx="2" fill="#FFFFFF" opacity="0.92"/>
+    <text x="266.0" y="119.1" text-anchor="middle" font-size="5.0" font-weight="600" fill="#8B2635">Wrong m=0 dives!</text>
+    <text x="120.5" y="88.6" text-anchor="middle" font-size="5.1" font-weight="600" fill="#1B6B4A">True n = 2.098</text>
+    <text x="195.0" y="254" text-anchor="middle" font-size="6.9" font-weight="600" fill="#162647">Frequency (GHz)</text>
+    <text x="14" y="144.0" text-anchor="middle" font-size="6.8" font-weight="600" fill="#162647" transform="rotate(-90 14 144.0)">Retrieved Re(n_eff)</text>
+    <rect x="20" y="261" width="330" height="17" rx="3" fill="#F8F6F1" stroke="#E6E3DC" stroke-width="0.6"/>
+    <line x1="34" y1="269.5" x2="50" y2="269.5" stroke="#1B6B4A" stroke-width="2.1"/>
+    <text x="54" y="272" font-size="5.4" fill="#1B6B4A">Unwrapped NRW (m = 0 → 1)</text>
+    <line x1="184" y1="269.5" x2="200" y2="269.5" stroke="#8B2635" stroke-width="1.8" stroke-dasharray="4,2"/>
+    <text x="204" y="272" font-size="5.4" fill="#8B2635">Naive principal branch (m = 0)</text>
+  </g>
+</svg>

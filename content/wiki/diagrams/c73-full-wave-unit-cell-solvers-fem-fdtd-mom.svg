@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178.0" y="21" text-anchor="middle" font-size="10.4" font-weight="600" fill="#162647">Solver Selection Matrix (Unit-Cell Physics)</text>
+    <text x="178.0" y="34" text-anchor="middle" font-size="6.8" fill="#647182">Match discretization method to geometry, bandwidth &amp; Q-factor</text>
+    <rect x="16" y="48" width="324" height="20" rx="3" fill="#162647"/>
+    <text x="56" y="61" text-anchor="middle" font-size="5.7" font-weight="600" fill="#FFFFFF">Solver</text>
+    <text x="128" y="61" text-anchor="middle" font-size="5.7" font-weight="600" fill="#FFFFFF">Domain / Basis</text>
+    <text x="206" y="61" text-anchor="middle" font-size="5.7" font-weight="600" fill="#FFFFFF">Best Use Case</text>
+    <text x="292" y="61" text-anchor="middle" font-size="5.7" font-weight="600" fill="#FFFFFF">Key Watch-Out</text>
+
+    <rect x="16" y="72" width="324" height="44" rx="3" fill="#F4F8FC" stroke="#C9DCEF" stroke-width="0.7"/>
+    <text x="56" y="92" text-anchor="middle" font-size="6.4" font-weight="600" fill="#2A5480">FEM</text>
+    <text x="56" y="103" text-anchor="middle" font-size="4.8" fill="#647182">HFSS / CST F</text>
+    <text x="128" y="92" text-anchor="middle" font-size="5.3" fill="#162647">Freq.-domain</text>
+    <text x="128" y="102" text-anchor="middle" font-size="5.0" fill="#647182">3D tetrahedra</text>
+    <text x="206" y="92" text-anchor="middle" font-size="5.2" fill="#1B6B4A">Oblique Floquet,</text>
+    <text x="206" y="102" text-anchor="middle" font-size="5.2" fill="#1B6B4A">high-Q, q-BICs</text>
+    <text x="292" y="92" text-anchor="middle" font-size="5.1" fill="#8B2635">3D RAM scales</text>
+    <text x="292" y="102" text-anchor="middle" font-size="5.1" fill="#8B2635">fast w/ mesh</text>
+
+    <rect x="16" y="120" width="324" height="44" rx="3" fill="#F4FAF6" stroke="#C3DDD0" stroke-width="0.7"/>
+    <text x="56" y="140" text-anchor="middle" font-size="6.4" font-weight="600" fill="#1B6B4A">FDTD / FIT</text>
+    <text x="56" y="151" text-anchor="middle" font-size="4.8" fill="#647182">CST T / Lumerical</text>
+    <text x="128" y="140" text-anchor="middle" font-size="5.3" fill="#162647">Time-domain</text>
+    <text x="128" y="150" text-anchor="middle" font-size="5.0" fill="#647182">Yee voxel grid</text>
+    <text x="206" y="140" text-anchor="middle" font-size="5.2" fill="#1B6B4A">Wideband pulse,</text>
+    <text x="206" y="150" text-anchor="middle" font-size="5.2" fill="#1B6B4A">finite arrays</text>
+    <text x="292" y="140" text-anchor="middle" font-size="5.1" fill="#8B2635">Oblique PBC &amp;</text>
+    <text x="292" y="150" text-anchor="middle" font-size="5.1" fill="#8B2635">high-Q ringing</text>
+
+    <rect x="16" y="168" width="324" height="44" rx="3" fill="#FBF1DE" stroke="#E0CFA8" stroke-width="0.7"/>
+    <text x="56" y="188" text-anchor="middle" font-size="6.4" font-weight="600" fill="#6E5227">MoM</text>
+    <text x="56" y="199" text-anchor="middle" font-size="4.8" fill="#647182">FEKO / IE3D</text>
+    <text x="128" y="188" text-anchor="middle" font-size="5.3" fill="#162647">Surface integral</text>
+    <text x="128" y="198" text-anchor="middle" font-size="5.0" fill="#647182">Green's fn. (2D)</text>
+    <text x="206" y="188" text-anchor="middle" font-size="5.2" fill="#1B6B4A">Planar PCBs,</text>
+    <text x="206" y="198" text-anchor="middle" font-size="5.2" fill="#1B6B4A">CMA (C21)</text>
+    <text x="292" y="188" text-anchor="middle" font-size="5.1" fill="#8B2635">Dense O(N²)–O(N³)</text>
+    <text x="292" y="198" text-anchor="middle" font-size="5.1" fill="#8B2635">3D dielectrics</text>
+
+    <rect x="16" y="216" width="324" height="44" rx="3" fill="#F8F6F1" stroke="#E6E3DC" stroke-width="0.7"/>
+    <text x="56" y="236" text-anchor="middle" font-size="6.4" font-weight="600" fill="#475569">RCWA</text>
+    <text x="56" y="247" text-anchor="middle" font-size="4.8" fill="#647182">S4 / Reticolo</text>
+    <text x="128" y="236" text-anchor="middle" font-size="5.3" fill="#162647">Fourier eigenmode</text>
+    <text x="128" y="246" text-anchor="middle" font-size="5.0" fill="#647182">k-space harmonics</text>
+    <text x="206" y="236" text-anchor="middle" font-size="5.2" fill="#1B6B4A">Stacked optical</text>
+    <text x="206" y="246" text-anchor="middle" font-size="5.2" fill="#1B6B4A">gratings / TMM</text>
+    <text x="292" y="236" text-anchor="middle" font-size="5.1" fill="#8B2635">Slow convergence</text>
+    <text x="292" y="246" text-anchor="middle" font-size="5.1" fill="#8B2635">on sharp metals</text>
+
+    <text x="178" y="274" text-anchor="middle" font-size="5.2" fill="#647182">Golden rule: cross-check final hero designs with a second independent solver!</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185.0" y="21" text-anchor="middle" font-size="10.4" font-weight="600" fill="#162647">FDTD Ringing Cost vs. Quality Factor Q</text>
+    <text x="185.0" y="34" text-anchor="middle" font-size="6.8" fill="#647182">Steps to −40 dB decay at 10 GHz (Δx = 0.05 mm → Δt = 91.5 fs)</text>
+    <text x="80" y="82" text-anchor="end" font-size="6.0" font-weight="600" fill="#162647">Q = 10</text><text x="80" y="92" text-anchor="end" font-size="4.8" fill="#647182">Broadband</text><rect x="88" y="75" width="195" height="20" rx="3" fill="#F3F1EC"/><rect x="88" y="75" width="3.5" height="20" rx="3" fill="#1B6B4A"/><text x="96.5" y="87.5" font-size="5.5" font-weight="600" fill="#1B6B4A">16k (1.47 ns)</text>
+    <text x="80" y="121" text-anchor="end" font-size="6.0" font-weight="600" fill="#162647">Q = 50</text><text x="80" y="131" text-anchor="end" font-size="4.8" fill="#647182">FR-4 Abs.</text><rect x="88" y="114" width="195" height="20" rx="3" fill="#F3F1EC"/><rect x="88" y="114" width="17.4" height="20" rx="3" fill="#2A5480"/><text x="110.4" y="126.5" font-size="5.5" font-weight="600" fill="#2A5480">80k (7.33 ns)</text>
+    <text x="80" y="160" text-anchor="end" font-size="6.0" font-weight="600" fill="#162647">Q = 200</text><text x="80" y="170" text-anchor="end" font-size="4.8" fill="#647182">Sharp Meta</text><rect x="88" y="153" width="195" height="20" rx="3" fill="#F3F1EC"/><rect x="88" y="153" width="69.4" height="20" rx="3" fill="#8C6D3F"/><text x="162.4" y="165.5" font-size="5.5" font-weight="600" fill="#8C6D3F">320k (29.3 ns)</text>
+    <text x="80" y="199" text-anchor="end" font-size="6.0" font-weight="600" fill="#162647">Q = 500</text><text x="80" y="209" text-anchor="end" font-size="4.8" fill="#647182">q-BIC / High-Q</text><rect x="88" y="192" width="195" height="20" rx="3" fill="#F3F1EC"/><rect x="88" y="192" width="173.6" height="20" rx="3" fill="#8B2635"/><text x="266.6" y="204.5" font-size="5.5" font-weight="600" fill="#8B2635">801k (73.3 ns)</text>
+    <rect x="20" y="232" width="330" height="44" rx="4" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <text x="185" y="247" text-anchor="middle" font-size="5.8" font-weight="600" fill="#162647">CFL Stability Limit:  Δt ≤ Δx / (c₀ √3) = 96.3 fs (used 0.95× = 91.5 fs)</text>
+    <text x="185" y="260" text-anchor="middle" font-size="5.3" fill="#475569">Q = 500 requires 50× more time steps than Q = 10 — switch to FEM / MoM!</text>
+    <text x="185" y="270" text-anchor="middle" font-size="5.0" fill="#8B2635">Truncating FDTD early adds fake ripples &amp; non-passive |S₁₁| &gt; 1 artifacts.</text>
+  </g>
+</svg>

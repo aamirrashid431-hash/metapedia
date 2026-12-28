@@ -1223,5 +1223,33 @@
     "year": "2025",
     "doi": "10.1109/ojap.2024.3465513",
     "url": "https://doi.org/10.1109/ojap.2024.3465513"
+  },
+  "yee1966": {
+    "citation": "K. Yee, \"Numerical solution of initial boundary value problems involving Maxwell's equations in isotropic media\", IEEE Trans. Antennas Propag., vol. 14, no. 3, pp. 302-307, 1966.",
+    "authors": "K. Yee",
+    "year": "1966",
+    "doi": "10.1109/tap.1966.1138693",
+    "url": "https://doi.org/10.1109/tap.1966.1138693"
+  },
+  "moharam1981": {
+    "citation": "M. G. Moharam, T. K. Gaylord, \"Rigorous coupled-wave analysis of planar-grating diffraction\", J. Opt. Soc. Am., vol. 71, no. 7, pp. 811-818, 1981.",
+    "authors": "M. G. Moharam, T. K. Gaylord",
+    "year": "1981",
+    "doi": "10.1364/josa.71.000811",
+    "url": "https://doi.org/10.1364/josa.71.000811"
+  },
+  "chen2004nrw": {
+    "citation": "X. Chen, T. M. Grzegorczyk, B.-I. Wu, J. Pacheco, J. A. Kong, \"Robust method to retrieve the constitutive effective parameters of metamaterials\", Phys. Rev. E, vol. 70, no. 1, pp. 016608, 2004.",
+    "authors": "X. Chen, T. M. Grzegorczyk, B.-I. Wu, J. Pacheco, J. A. Kong",
+    "year": "2004",
+    "doi": "10.1103/physreve.70.016608",
+    "url": "https://doi.org/10.1103/physreve.70.016608"
+  },
+  "ghodgaonkar1989": {
+    "citation": "D. K. Ghodgaonkar, V. V. Varadan, V. K. Varadan, \"A free-space method for measurement of dielectric constants and loss tangents at microwave frequencies\", IEEE Trans. Instrum. Meas., vol. 38, no. 3, pp. 789-793, 1989.",
+    "authors": "D. K. Ghodgaonkar, V. V. Varadan, V. K. Varadan",
+    "year": "1989",
+    "doi": "10.1109/19.32194",
+    "url": "https://doi.org/10.1109/19.32194"
   }
 }

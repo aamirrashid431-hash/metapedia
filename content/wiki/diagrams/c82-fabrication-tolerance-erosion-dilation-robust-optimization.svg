@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178.0" y="21" text-anchor="middle" font-size="10.4" font-weight="600" fill="#162647">Erosion / Dilation Robust Optimization</text>
+    <text x="178.0" y="34" text-anchor="middle" font-size="6.8" fill="#647182">Optimize worst-case corner min_g max_{δ∈Δ} Loss(g + δ) — not nominal peak!</text>
+    <rect x="16" y="48" width="324" height="114" rx="5" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <!-- 3 mini copper rings: Over-etched, Nominal, Under-etched -->
+    <g transform="translate(32,68)">
+      <rect x="0" y="0" width="68" height="68" rx="3" fill="#FFFFFF" stroke="#E7C9CE"/>
+      <rect x="12" y="12" width="44" height="44" fill="none" stroke="#8B2635" stroke-width="3.5"/>
+      <text x="34" y="80" text-anchor="middle" font-size="5.5" font-weight="600" fill="#8B2635">Over-etched (−Δw)</text>
+      <text x="34" y="89" text-anchor="middle" font-size="4.6" fill="#647182">Thinner trace → +L, −C</text>
+    </g>
+    <g transform="translate(144,68)">
+      <rect x="0" y="0" width="68" height="68" rx="3" fill="#FFFFFF" stroke="#C9DCEF"/>
+      <rect x="12" y="12" width="44" height="44" fill="none" stroke="#2A5480" stroke-width="6.5"/>
+      <text x="34" y="80" text-anchor="middle" font-size="5.5" font-weight="600" fill="#2A5480">Nominal (0)</text>
+      <text x="34" y="89" text-anchor="middle" font-size="4.6" fill="#647182">Target CAD mask</text>
+    </g>
+    <g transform="translate(256,68)">
+      <rect x="0" y="0" width="68" height="68" rx="3" fill="#FFFFFF" stroke="#C3DDD0"/>
+      <rect x="12" y="12" width="44" height="44" fill="none" stroke="#1B6B4A" stroke-width="9.5"/>
+      <text x="34" y="80" text-anchor="middle" font-size="5.5" font-weight="600" fill="#1B6B4A">Under-etched (+Δw)</text>
+      <text x="34" y="89" text-anchor="middle" font-size="4.6" fill="#647182">Wider trace → −L, +C</text>
+    </g>
+    <rect x="16" y="172" width="324" height="100" rx="5" fill="#FBF1DE" stroke="#E0CFA8"/>
+    <text x="178" y="189" text-anchor="middle" font-size="6.4" font-weight="600" fill="#6E5227">Typical Standard Manufacturing Tolerances</text>
+    <text x="28" y="206" font-size="5.4" fill="#162647">• Standard FR-4 PCB:   etch ±50 μm,  h ±4%,  ε_r ±5% batch-to-batch</text>
+    <text x="28" y="220" font-size="5.4" fill="#162647">• Rogers RO4003C/5880: etch ±25 μm,  h ±2%,  ε_r ±1.5% tight spec</text>
+    <text x="28" y="234" font-size="5.4" fill="#162647">• Optical EBL / DUV:   CD ±5–15 nm,  sidewall taper ±2–4°</text>
+    <text x="28" y="252" font-size="5.3" font-weight="600" fill="#8B2635">Brongersma et al. (2025): "Hero" high-Q peaks sit on sensitivity cliffs!</text>
+    <text x="28" y="264" font-size="5.1" fill="#475569">Aim for the knee of the Performance–Robustness Pareto front (L15).</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185.0" y="21" text-anchor="middle" font-size="10.4" font-weight="600" fill="#162647">10,000-Trial Monte-Carlo Yield (A ≥ 90%)</text>
+    <text x="185.0" y="34" text-anchor="middle" font-size="6.8" fill="#647182">All 5 hit 100.0% nominal at 10 GHz — tolerance decides real-world yield!</text>
+    <text x="98" y="71" text-anchor="end" font-size="5.5" font-weight="600" fill="#162647">RO4003C 0.8 mm</text><text x="98" y="80" text-anchor="end" font-size="4.6" fill="#647182">L = 10 nH (Q↑↑)</text><rect x="104" y="64" width="182" height="18" rx="3" fill="#F3F1EC"/><rect x="104" y="64" width="48.0" height="18" rx="3" fill="#8B2635"/><text x="156.0" y="72" font-size="5.4" font-weight="600" fill="#8B2635">26.4%</text><text x="156.0" y="80" font-size="4.4" fill="#647182">P05=32.3%</text>
+    <text x="98" y="107" text-anchor="end" font-size="5.5" font-weight="600" fill="#162647">RO4003C 0.8 mm</text><text x="98" y="116" text-anchor="end" font-size="4.6" fill="#647182">L = 4 nH (FR-4 tol)</text><rect x="104" y="100" width="182" height="18" rx="3" fill="#F3F1EC"/><rect x="104" y="100" width="107.0" height="18" rx="3" fill="#8C6D3F"/><text x="215.0" y="108" font-size="5.4" font-weight="600" fill="#8C6D3F">58.8%</text><text x="215.0" y="116" font-size="4.4" fill="#647182">P05=70.6%</text>
+    <text x="98" y="143" text-anchor="end" font-size="5.5" font-weight="600" fill="#162647">RO4003C 0.8 mm</text><text x="98" y="152" text-anchor="end" font-size="4.6" fill="#647182">L = 4 nH (Rogers tol)</text><rect x="104" y="136" width="182" height="18" rx="3" fill="#F3F1EC"/><rect x="104" y="136" width="174.9" height="18" rx="3" fill="#2A5480"/><text x="282.9" y="144" font-size="5.4" font-weight="600" fill="#2A5480">96.1%</text><text x="282.9" y="152" font-size="4.4" fill="#647182">P05=90.6%</text>
+    <text x="98" y="179" text-anchor="end" font-size="5.5" font-weight="600" fill="#162647">FR-4 1.6 mm</text><text x="98" y="188" text-anchor="end" font-size="4.6" fill="#647182">L = 3 nH (damped)</text><rect x="104" y="172" width="182" height="18" rx="3" fill="#F3F1EC"/><rect x="104" y="172" width="182.0" height="18" rx="3" fill="#1B6B4A"/><text x="290.0" y="180" font-size="5.4" font-weight="600" fill="#1B6B4A">100.0%</text><text x="290.0" y="188" font-size="4.4" fill="#647182">P05=97.9%</text>
+    <text x="98" y="215" text-anchor="end" font-size="5.5" font-weight="600" fill="#162647">FR-4 3.2 mm</text><text x="98" y="224" text-anchor="end" font-size="4.6" fill="#647182">L = 1.5 nH (robust)</text><rect x="104" y="208" width="182" height="18" rx="3" fill="#F3F1EC"/><rect x="104" y="208" width="182.0" height="18" rx="3" fill="#1B6B4A"/><text x="290.0" y="216" font-size="5.4" font-weight="600" fill="#1B6B4A">100.0%</text><text x="290.0" y="224" font-size="4.4" fill="#647182">P05=99.4%</text>
+    <rect x="20" y="246" width="330" height="30" rx="4" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <text x="185" y="259" text-anchor="middle" font-size="5.3" font-weight="600" fill="#162647">Standard tol: ±5% ε_r, ±4% h, ±4% C, ±2% L  ·  Rogers tol: ±1.5% / ±2% / ±2% / ±1%</text>
+    <text x="185" y="270" text-anchor="middle" font-size="5.0" fill="#1B6B4A">Trading ultra-high Q for moderate damping jumps yield from 26.4% → 100.0%!</text>
+  </g>
+</svg>

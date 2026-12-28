@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178.0" y="21" text-anchor="middle" font-size="10.4" font-weight="600" fill="#162647">Cascaded RIS Two-Hop Geometry</text>
+    <text x="178.0" y="34" text-anchor="middle" font-size="6.8" fill="#647182">Far-field passive RIS obeys product-distance loss ∝ N² / (d₁² d₂²)</text>
+    <rect x="16" y="48" width="324" height="126" rx="5" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <!-- RIS panel top center -->
+    <rect x="148" y="64" width="60" height="12" rx="2" fill="#2A5480"/>
+    <line x1="158" y1="64" x2="158" y2="76" stroke="#FFFFFF" stroke-width="0.9"/>
+    <line x1="168" y1="64" x2="168" y2="76" stroke="#FFFFFF" stroke-width="0.9"/>
+    <line x1="178" y1="64" x2="178" y2="76" stroke="#FFFFFF" stroke-width="0.9"/>
+    <line x1="188" y1="64" x2="188" y2="76" stroke="#FFFFFF" stroke-width="0.9"/>
+    <line x1="198" y1="64" x2="198" y2="76" stroke="#FFFFFF" stroke-width="0.9"/>
+    <text x="178" y="59" text-anchor="middle" font-size="6.2" font-weight="600" fill="#162647">Passive RIS (N = M×M cells, |Γ_eff|)</text>
+    <!-- Tx and Rx -->
+    <circle cx="48" cy="144" r="9" fill="#162647"/>
+    <text x="48" y="146.5" text-anchor="middle" font-size="6.2" font-weight="600" fill="#FFFFFF">Tx</text>
+    <text x="48" y="163" text-anchor="middle" font-size="5.3" fill="#475569">G_t = 20 dBi</text>
+    <circle cx="308" cy="144" r="9" fill="#1B6B4A"/>
+    <text x="308" y="146.5" text-anchor="middle" font-size="6.2" font-weight="600" fill="#FFFFFF">Rx</text>
+    <text x="308" y="163" text-anchor="middle" font-size="5.3" fill="#475569">G_r = 0 dBi</text>
+    <!-- Arrows Tx->RIS and RIS->Rx -->
+    <line x1="57" y1="138" x2="168" y2="78" stroke="#2A5480" stroke-width="1.6" stroke-dasharray="4,2"/>
+    <line x1="188" y1="78" x2="299" y2="138" stroke="#1B6B4A" stroke-width="1.6" stroke-dasharray="4,2"/>
+    <rect x="86" y="96" width="46" height="12" rx="2" fill="#FFFFFF" opacity="0.92"/>
+    <text x="109" y="104.5" text-anchor="middle" font-size="5.6" font-weight="600" fill="#2A5480">d₁ (∝ 1/d₁²)</text>
+    <rect x="224" y="96" width="46" height="12" rx="2" fill="#FFFFFF" opacity="0.92"/>
+    <text x="247" y="104.5" text-anchor="middle" font-size="5.6" font-weight="600" fill="#1B6B4A">d₂ (∝ 1/d₂²)</text>
+    <!-- Blocked LoS -->
+    <line x1="60" y1="144" x2="296" y2="144" stroke="#CBD5E1" stroke-width="1.1" stroke-dasharray="2,3"/>
+    <rect x="164" y="131" width="28" height="22" rx="2" fill="#FAF6F6" stroke="#8B2635" stroke-width="1.0"/>
+    <text x="178" y="144" text-anchor="middle" font-size="5.1" font-weight="600" fill="#8B2635">LoS</text>
+    <text x="178" y="150" text-anchor="middle" font-size="4.4" fill="#8B2635">blocked</text>
+    <!-- Scaling box -->
+    <rect x="16" y="184" width="324" height="44" rx="5" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="178" y="200" text-anchor="middle" font-size="6.3" font-weight="600" fill="#1B6B4A">28 GHz 32×32 (N = 1,024, 17.1×17.1 cm, 2-bit |Γ| = 0.85)</text>
+    <text x="178" y="213" text-anchor="middle" font-size="5.5" fill="#162647">Loss vs. ideal continuous mirror: −0.91 dB (L10) − 1.41 dB (PIN) = −2.32 dB (58.6%)</text>
+    <text x="178" y="223" text-anchor="middle" font-size="5.2" fill="#475569">Doubling panel side (2× side → 4× N) boosts far-field P_r by +12.0 dB (N²)!</text>
+    <!-- Rayleigh near-field strip -->
+    <rect x="16" y="236" width="324" height="36" rx="5" fill="#FBF1DE" stroke="#E0CFA8"/>
+    <text x="178" y="250" text-anchor="middle" font-size="6.0" font-weight="600" fill="#6E5227">Near-Field Rayleigh Boundary d_R = 2D² / λ₀ (L14)</text>
+    <text x="178" y="263" text-anchor="middle" font-size="5.3" fill="#475569">Side D:  16×16 → 1.37 m  ·  32×32 → 5.48 m  ·  64×64 → 21.9 m  (diag D: 2× larger)</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185.0" y="21" text-anchor="middle" font-size="10.4" font-weight="600" fill="#162647">100 m Corridor Placement Penalty</text>
+    <text x="185.0" y="34" text-anchor="middle" font-size="6.8" fill="#647182">Received power relative to worst-case midpoint d₁ = d₂ = 50 m</text>
+    <line x1="46" y1="232.0" x2="344" y2="232.0" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="234.2" text-anchor="end" font-size="5.8" fill="#475569">0</text><line x1="46" y1="188.0" x2="344" y2="188.0" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="190.2" text-anchor="end" font-size="5.8" fill="#475569">+4</text><line x1="46" y1="144.0" x2="344" y2="144.0" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="146.2" text-anchor="end" font-size="5.8" fill="#475569">+8</text><line x1="46" y1="100.0" x2="344" y2="100.0" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="102.2" text-anchor="end" font-size="5.8" fill="#475569">+12</text><line x1="46" y1="56.0" x2="344" y2="56.0" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="58.2" text-anchor="end" font-size="5.8" fill="#475569">+16</text><line x1="46.0" y1="56" x2="46.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="46.0" y="242" text-anchor="middle" font-size="5.8" fill="#475569">5</text><line x1="95.7" y1="56" x2="95.7" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="95.7" y="242" text-anchor="middle" font-size="5.8" fill="#475569">20</text><line x1="145.3" y1="56" x2="145.3" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="145.3" y="242" text-anchor="middle" font-size="5.8" fill="#475569">35</text><line x1="195.0" y1="56" x2="195.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="195.0" y="242" text-anchor="middle" font-size="5.8" fill="#475569">50</text><line x1="244.7" y1="56" x2="244.7" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="244.7" y="242" text-anchor="middle" font-size="5.8" fill="#475569">65</text><line x1="294.3" y1="56" x2="294.3" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="294.3" y="242" text-anchor="middle" font-size="5.8" fill="#475569">80</text><line x1="344.0" y1="56" x2="344.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="344.0" y="242" text-anchor="middle" font-size="5.8" fill="#475569">95</text>
+    <rect x="46" y="56" width="298" height="176" fill="none" stroke="#CBD5E1" stroke-width="0.9"/>
+    <path d="M 46.00 232.00 L 344.00 232.00" fill="none" stroke="#8C6D3F" stroke-width="1.2" stroke-dasharray="3,2"/>
+    <path d="M 46.00 73.33 L 48.98 88.23 L 51.96 100.88 L 54.94 111.83 L 57.92 121.45 L 60.90 130.02 L 63.88 137.71 L 66.86 144.67 L 69.84 151.02 L 72.82 156.84 L 75.80 162.19 L 78.78 167.14 L 81.76 171.73 L 84.74 175.99 L 87.72 179.97 L 90.70 183.69 L 93.68 187.16 L 96.66 190.42 L 99.64 193.48 L 102.62 196.36 L 105.60 199.06 L 108.58 201.61 L 111.56 204.00 L 114.54 206.26 L 117.52 208.38 L 120.50 210.38 L 123.48 212.26 L 126.46 214.04 L 129.44 215.70 L 132.42 217.27 L 135.40 218.74 L 138.38 220.12 L 141.36 221.40 L 144.34 222.61 L 147.32 223.73 L 150.30 224.77 L 153.28 225.73 L 156.26 226.62 L 159.24 227.43 L 162.22 228.18 L 165.20 228.85 L 168.18 229.46 L 171.16 230.00 L 174.14 230.47 L 177.12 230.88 L 180.10 231.22 L 183.08 231.50 L 186.06 231.72 L 189.04 231.88 L 192.02 231.97 L 195.00 232.00 L 197.98 231.97 L 200.96 231.88 L 203.94 231.72 L 206.92 231.50 L 209.90 231.22 L 212.88 230.88 L 215.86 230.47 L 218.84 230.00 L 221.82 229.46 L 224.80 228.85 L 227.78 228.18 L 230.76 227.43 L 233.74 226.62 L 236.72 225.73 L 239.70 224.77 L 242.68 223.73 L 245.66 222.61 L 248.64 221.40 L 251.62 220.12 L 254.60 218.74 L 257.58 217.27 L 260.56 215.70 L 263.54 214.04 L 266.52 212.26 L 269.50 210.38 L 272.48 208.38 L 275.46 206.26 L 278.44 204.00 L 281.42 201.61 L 284.40 199.06 L 287.38 196.36 L 290.36 193.48 L 293.34 190.42 L 296.32 187.16 L 299.30 183.69 L 302.28 179.97 L 305.26 175.99 L 308.24 171.73 L 311.22 167.14 L 314.20 162.19 L 317.18 156.84 L 320.16 151.02 L 323.14 144.67 L 326.12 137.71 L 329.10 130.02 L 332.08 121.45 L 335.06 111.83 L 338.04 100.88 L 341.02 88.23 L 344.00 73.33" fill="none" stroke="#1B6B4A" stroke-width="2.2"/>
+    <circle cx="46.0" cy="73.4" r="3.2" fill="#1B6B4A"/>
+    <circle cx="344.0" cy="73.4" r="3.2" fill="#1B6B4A"/>
+    <circle cx="195.0" cy="232.0" r="3.2" fill="#8B2635"/>
+    <rect x="51.0" y="69.4" width="66" height="10" rx="2" fill="#FFFFFF" opacity="0.92"/>
+    <text x="53.0" y="76.6" font-size="5.3" font-weight="600" fill="#1B6B4A">+14.4 dB (27.7×!)</text>
+    <rect x="273.0" y="69.4" width="66" height="10" rx="2" fill="#FFFFFF" opacity="0.92"/>
+    <text x="275.0" y="76.6" font-size="5.3" font-weight="600" fill="#1B6B4A">+14.4 dB (near Rx)</text>
+    <rect x="151.0" y="214.0" width="88" height="10" rx="2" fill="#FAF6F6" stroke="#E7C9CE" stroke-width="0.6"/>
+    <text x="195.0" y="221.0" text-anchor="middle" font-size="5.1" font-weight="600" fill="#8B2635">Midpoint worst: −153.3 dB</text>
+    <text x="195.0" y="254" text-anchor="middle" font-size="6.9" font-weight="600" fill="#162647">RIS Position d₁ Along 100 m Tx–Rx Corridor (m)</text>
+    <text x="14" y="144.0" text-anchor="middle" font-size="6.8" font-weight="600" fill="#162647" transform="rotate(-90 14 144.0)">Relative P_r Gain (dB)</text>
+    <rect x="20" y="261" width="330" height="17" rx="3" fill="#F8F6F1" stroke="#E6E3DC" stroke-width="0.6"/>
+    <line x1="34" y1="269.5" x2="50" y2="269.5" stroke="#1B6B4A" stroke-width="2.1"/>
+    <text x="54" y="272" font-size="5.4" fill="#1B6B4A">Far-field RIS ∝ 1/(d₁² d₂²)</text>
+    <line x1="176" y1="269.5" x2="192" y2="269.5" stroke="#8C6D3F" stroke-width="1.3" stroke-dasharray="3,2"/>
+    <text x="196" y="272" font-size="5.4" fill="#8C6D3F">0 dB midpoint ref. (50 m, 50 m)</text>
+  </g>
+</svg>

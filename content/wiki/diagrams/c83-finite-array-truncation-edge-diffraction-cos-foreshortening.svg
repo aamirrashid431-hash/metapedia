@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178.0" y="21" text-anchor="middle" font-size="10.4" font-weight="600" fill="#162647">Oblique Foreshortening L_eff = L cos θ</text>
+    <text x="178.0" y="34" text-anchor="middle" font-size="6.8" fill="#647182">Same panel looks half as wide at 60° — edge diffraction explodes!</text>
+    <rect x="16" y="48" width="324" height="122" rx="5" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <!-- Normal view -->
+    <text x="86" y="64" text-anchor="middle" font-size="6.0" font-weight="600" fill="#1B6B4A">θ = 0° (Full Width)</text>
+    <line x1="70" y1="80" x2="70" y2="112" stroke="#1B6B4A" stroke-width="1.3"/>
+    <line x1="86" y1="80" x2="86" y2="112" stroke="#1B6B4A" stroke-width="1.3"/>
+    <line x1="102" y1="80" x2="102" y2="112" stroke="#1B6B4A" stroke-width="1.3"/>
+    <rect x="54" y="114" width="64" height="9" rx="1" fill="#162647"/>
+    <line x1="54" y1="136" x2="118" y2="136" stroke="#1B6B4A" stroke-width="1.2"/>
+    <text x="86" y="148" text-anchor="middle" font-size="5.5" font-weight="600" fill="#1B6B4A">L_eff = 1.00 L</text>
+    <text x="86" y="159" text-anchor="middle" font-size="4.8" fill="#647182">Clean Floquet match</text>
+    <!-- Oblique 60 deg view -->
+    <text x="248" y="64" text-anchor="middle" font-size="6.0" font-weight="600" fill="#8B2635">θ = 60° (Foreshortened!)</text>
+    <g transform="translate(248,100) rotate(-60)">
+      <rect x="-32" y="-4.5" width="64" height="9" rx="1" fill="#162647"/>
+    </g>
+    <line x1="232" y1="72" x2="232" y2="140" stroke="#8B2635" stroke-width="0.9" stroke-dasharray="2,2"/>
+    <line x1="264" y1="72" x2="264" y2="140" stroke="#8B2635" stroke-width="0.9" stroke-dasharray="2,2"/>
+    <line x1="232" y1="136" x2="264" y2="136" stroke="#8B2635" stroke-width="1.3"/>
+    <text x="248" y="148" text-anchor="middle" font-size="5.5" font-weight="600" fill="#8B2635">L_eff = 0.50 L</text>
+    <text x="248" y="159" text-anchor="middle" font-size="4.8" fill="#8B2635">Need 2× larger PCB!</text>
+    <!-- Summary rules -->
+    <rect x="16" y="180" width="324" height="92" rx="5" fill="#FBF1DE" stroke="#E0CFA8"/>
+    <text x="178" y="197" text-anchor="middle" font-size="6.5" font-weight="600" fill="#6E5227">Three Finite-Aperture Experimental Rules (L15)</text>
+    <text x="28" y="214" font-size="5.5" fill="#162647">1. Minimum width:   L_panel ≥ 8 λ_max / cos θ_max   (10 λ_0 ideal)</text>
+    <text x="28" y="229" font-size="5.5" fill="#162647">2. 35×35 cm @ 10 GHz:  d_R = 2D²/λ₀ = 8.17 m (side) · 16.3 m (diag)</text>
+    <text x="28" y="244" font-size="5.5" fill="#162647">3. Horn spillover:  beam footprint must stay inside 70% of panel</text>
+    <text x="28" y="260" font-size="5.2" fill="#8B2635">Tiny 10×10 cm boards at 3–10 GHz give fake nulls from edge diffraction!</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185.0" y="21" text-anchor="middle" font-size="10.4" font-weight="600" fill="#162647">Minimum Anechoic Panel Width L_min(θ)</text>
+    <text x="185.0" y="34" text-anchor="middle" font-size="6.8" fill="#647182">L_min = 8 λ₀ / cos θ (log scale, cm) — 3 GHz, 10 GHz &amp; 28 GHz</text>
+    <line x1="46" y1="205.5" x2="344" y2="205.5" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="207.7" text-anchor="end" font-size="5.6" fill="#475569">10</text><line x1="46" y1="170.5" x2="344" y2="170.5" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="172.7" text-anchor="end" font-size="5.6" fill="#475569">25</text><line x1="46" y1="144.0" x2="344" y2="144.0" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="146.2" text-anchor="end" font-size="5.6" fill="#475569">50</text><line x1="46" y1="117.5" x2="344" y2="117.5" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="119.7" text-anchor="end" font-size="5.6" fill="#475569">100</text><line x1="46" y1="82.5" x2="344" y2="82.5" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="84.7" text-anchor="end" font-size="5.6" fill="#475569">250</text><line x1="46" y1="56.0" x2="344" y2="56.0" stroke="#E6E3DC" stroke-width="0.65"/><text x="41" y="58.2" text-anchor="end" font-size="5.6" fill="#475569">500</text><line x1="46.0" y1="56" x2="46.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="46.0" y="242" text-anchor="middle" font-size="5.7" fill="#475569">0°</text><line x1="105.6" y1="56" x2="105.6" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="105.6" y="242" text-anchor="middle" font-size="5.7" fill="#475569">15°</text><line x1="165.2" y1="56" x2="165.2" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="165.2" y="242" text-anchor="middle" font-size="5.7" fill="#475569">30°</text><line x1="224.8" y1="56" x2="224.8" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="224.8" y="242" text-anchor="middle" font-size="5.7" fill="#475569">45°</text><line x1="284.4" y1="56" x2="284.4" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="284.4" y="242" text-anchor="middle" font-size="5.7" fill="#475569">60°</text><line x1="344.0" y1="56" x2="344.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="344.0" y="242" text-anchor="middle" font-size="5.7" fill="#475569">75°</text>
+    <rect x="46" y="56" width="298" height="176" fill="none" stroke="#CBD5E1" stroke-width="0.9"/>
+    <path d="M 46.00 126.06 L 49.97 126.06 L 53.95 126.04 L 57.92 126.01 L 61.89 125.97 L 65.87 125.92 L 69.84 125.85 L 73.81 125.78 L 77.79 125.69 L 81.76 125.59 L 85.73 125.48 L 89.71 125.36 L 93.68 125.22 L 97.65 125.07 L 101.63 124.91 L 105.60 124.74 L 109.57 124.55 L 113.55 124.36 L 117.52 124.15 L 121.49 123.92 L 125.47 123.69 L 129.44 123.44 L 133.41 123.17 L 137.39 122.90 L 141.36 122.61 L 145.33 122.30 L 149.31 121.99 L 153.28 121.65 L 157.25 121.31 L 161.23 120.94 L 165.20 120.57 L 169.17 120.17 L 173.15 119.76 L 177.12 119.34 L 181.09 118.90 L 185.07 118.44 L 189.04 117.96 L 193.01 117.47 L 196.99 116.96 L 200.96 116.43 L 204.93 115.88 L 208.91 115.31 L 212.88 114.72 L 216.85 114.11 L 220.83 113.47 L 224.80 112.82 L 228.77 112.14 L 232.75 111.44 L 236.72 110.71 L 240.69 109.95 L 244.67 109.17 L 248.64 108.36 L 252.61 107.53 L 256.59 106.66 L 260.56 105.76 L 264.53 104.82 L 268.51 103.85 L 272.48 102.84 L 276.45 101.79 L 280.43 100.71 L 284.40 99.57 L 288.37 98.39 L 292.35 97.17 L 296.32 95.88 L 300.29 94.55 L 304.27 93.15 L 308.24 91.68 L 312.21 90.15 L 316.19 88.54 L 320.16 86.84 L 324.13 85.06 L 328.11 83.18 L 332.08 81.18 L 336.05 79.07 L 340.03 76.81 L 344.00 74.41" fill="none" stroke="#8B2635" stroke-width="2.1"/>
+    <path d="M 46.00 172.08 L 49.97 172.07 L 53.95 172.05 L 57.92 172.02 L 61.89 171.98 L 65.87 171.93 L 69.84 171.87 L 73.81 171.79 L 77.79 171.70 L 81.76 171.60 L 85.73 171.49 L 89.71 171.37 L 93.68 171.23 L 97.65 171.08 L 101.63 170.92 L 105.60 170.75 L 109.57 170.57 L 113.55 170.37 L 117.52 170.16 L 121.49 169.94 L 125.47 169.70 L 129.44 169.45 L 133.41 169.19 L 137.39 168.91 L 141.36 168.62 L 145.33 168.32 L 149.31 168.00 L 153.28 167.67 L 157.25 167.32 L 161.23 166.96 L 165.20 166.58 L 169.17 166.19 L 173.15 165.78 L 177.12 165.35 L 181.09 164.91 L 185.07 164.45 L 189.04 163.98 L 193.01 163.48 L 196.99 162.97 L 200.96 162.44 L 204.93 161.89 L 208.91 161.32 L 212.88 160.73 L 216.85 160.12 L 220.83 159.49 L 224.80 158.83 L 228.77 158.15 L 232.75 157.45 L 236.72 156.72 L 240.69 155.97 L 244.67 155.19 L 248.64 154.38 L 252.61 153.54 L 256.59 152.67 L 260.56 151.77 L 264.53 150.83 L 268.51 149.86 L 272.48 148.85 L 276.45 147.81 L 280.43 146.72 L 284.40 145.59 L 288.37 144.41 L 292.35 143.18 L 296.32 141.90 L 300.29 140.56 L 304.27 139.16 L 308.24 137.70 L 312.21 136.16 L 316.19 134.55 L 320.16 132.86 L 324.13 131.07 L 328.11 129.19 L 332.08 127.20 L 336.05 125.08 L 340.03 122.83 L 344.00 120.42" fill="none" stroke="#2A5480" stroke-width="2.1"/>
+    <path d="M 46.00 211.43 L 49.97 211.42 L 53.95 211.40 L 57.92 211.37 L 61.89 211.33 L 65.87 211.28 L 69.84 211.22 L 73.81 211.14 L 77.79 211.05 L 81.76 210.95 L 85.73 210.84 L 89.71 210.72 L 93.68 210.58 L 97.65 210.43 L 101.63 210.27 L 105.60 210.10 L 109.57 209.92 L 113.55 209.72 L 117.52 209.51 L 121.49 209.29 L 125.47 209.05 L 129.44 208.80 L 133.41 208.54 L 137.39 208.26 L 141.36 207.97 L 145.33 207.67 L 149.31 207.35 L 153.28 207.02 L 157.25 206.67 L 161.23 206.31 L 165.20 205.93 L 169.17 205.54 L 173.15 205.13 L 177.12 204.70 L 181.09 204.26 L 185.07 203.80 L 189.04 203.33 L 193.01 202.83 L 196.99 202.32 L 200.96 201.79 L 204.93 201.24 L 208.91 200.67 L 212.88 200.08 L 216.85 199.47 L 220.83 198.84 L 224.80 198.18 L 228.77 197.50 L 232.75 196.80 L 236.72 196.07 L 240.69 195.32 L 244.67 194.54 L 248.64 193.73 L 252.61 192.89 L 256.59 192.02 L 260.56 191.12 L 264.53 190.18 L 268.51 189.21 L 272.48 188.20 L 276.45 187.16 L 280.43 186.07 L 284.40 184.94 L 288.37 183.76 L 292.35 182.53 L 296.32 181.25 L 300.29 179.91 L 304.27 178.51 L 308.24 177.05 L 312.21 175.51 L 316.19 173.90 L 320.16 172.21 L 324.13 170.42 L 328.11 168.54 L 332.08 166.55 L 336.05 164.43 L 340.03 162.18 L 344.00 159.77" fill="none" stroke="#1B6B4A" stroke-width="2.1" stroke-dasharray="4,2"/>
+    <circle cx="224.8" cy="158.8" r="3.0" fill="#2A5480"/>
+    <rect x="178.8" y="142.8" width="78" height="10" rx="2" fill="#FFFFFF" opacity="0.92"/>
+    <text x="217.8" y="149.8" text-anchor="middle" font-size="5.0" font-weight="600" fill="#2A5480">10 GHz, 45°: 33.9 cm</text>
+    <text x="284.4" y="92.6" text-anchor="middle" font-size="5.0" font-weight="600" fill="#8B2635">1.60 m!</text>
+    <text x="284.4" y="196.0" text-anchor="middle" font-size="5.0" font-weight="600" fill="#1B6B4A">17.1 cm</text>
+    <text x="195.0" y="254" text-anchor="middle" font-size="6.8" font-weight="600" fill="#162647">Maximum Oblique Test Angle θ_max (deg)</text>
+    <text x="14" y="144.0" text-anchor="middle" font-size="6.7" font-weight="600" fill="#162647" transform="rotate(-90 14 144.0)">Minimum Width L_min (cm, log)</text>
+    <rect x="20" y="261" width="330" height="17" rx="3" fill="#F8F6F1" stroke="#E6E3DC" stroke-width="0.6"/>
+    <line x1="34" y1="269.5" x2="50" y2="269.5" stroke="#8B2635" stroke-width="2.1"/>
+    <text x="54" y="272" font-size="5.3" fill="#8B2635">3 GHz (S-band)</text>
+    <line x1="138" y1="269.5" x2="154" y2="269.5" stroke="#2A5480" stroke-width="2.1"/>
+    <text x="158" y="272" font-size="5.3" fill="#2A5480">10 GHz (X-band)</text>
+    <line x1="244" y1="269.5" x2="260" y2="269.5" stroke="#1B6B4A" stroke-width="2.0" stroke-dasharray="4,2"/>
+    <text x="264" y="272" font-size="5.3" fill="#1B6B4A">28 GHz (mmWave)</text>
+  </g>
+</svg>
