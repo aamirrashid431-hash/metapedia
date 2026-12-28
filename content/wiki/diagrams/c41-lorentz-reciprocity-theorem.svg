@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <defs>
+    <marker id="c41Blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2A5480"/></marker>
+    <marker id="c41Red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#8B2635"/></marker>
+    <marker id="c41Green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1B6B4A"/></marker>
+  </defs>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178" y="21" text-anchor="middle" font-size="10.6" font-weight="600" fill="#162647">Reciprocal vs. Nonreciprocal Two-Port</text>
+    <text x="178" y="34" text-anchor="middle" font-size="6.9" fill="#647182">S = Sᵀ for any LTI metasurface with symmetric ε = εᵀ, μ = μᵀ</text>
+    <!-- Reciprocal box -->
+    <rect x="16" y="48" width="324" height="106" rx="5" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="178" y="64" text-anchor="middle" font-size="7.5" font-weight="600" fill="#1B6B4A">Passive LTI Symmetric Media (S₂₁ = S₁₂)</text>
+    <rect x="128" y="80" width="100" height="44" rx="4" fill="#DCE8F4" stroke="#2A5480" stroke-width="1.3"/>
+    <text x="178" y="100" text-anchor="middle" font-size="6.3" font-weight="600" fill="#162647">Chiral / Lossy /</text>
+    <text x="178" y="111" text-anchor="middle" font-size="6.3" font-weight="600" fill="#162647">Asymmetric Stack</text>
+    <line x1="42" y1="94" x2="124" y2="94" stroke="#1B6B4A" stroke-width="2.0" marker-end="url(#c41Green)"/>
+    <line x1="232" y1="94" x2="314" y2="94" stroke="#1B6B4A" stroke-width="2.0" marker-end="url(#c41Green)"/>
+    <line x1="314" y1="112" x2="232" y2="112" stroke="#2A5480" stroke-width="2.0" marker-end="url(#c41Blue)"/>
+    <line x1="124" y1="112" x2="42" y2="112" stroke="#2A5480" stroke-width="2.0" marker-end="url(#c41Blue)"/>
+    <text x="80" y="88" text-anchor="middle" font-size="5.5" font-weight="600" fill="#1B6B4A">S₂₁ = t</text>
+    <text x="274" y="124" text-anchor="middle" font-size="5.5" font-weight="600" fill="#2A5480">S₁₂ = t</text>
+    <text x="178" y="142" text-anchor="middle" font-size="5.6" fill="#475569">Geometric asymmetry yields R⁺ ≠ R⁻ or |t_RL| ≠ |t_LR|, NEVER isolation!</text>
+    <!-- Nonreciprocal box -->
+    <rect x="16" y="166" width="324" height="106" rx="5" fill="#FAF6F6" stroke="#E7C9CE"/>
+    <text x="178" y="182" text-anchor="middle" font-size="7.5" font-weight="600" fill="#8B2635">True One-Way Isolator (|S₂₁| ≠ |S₁₂|)</text>
+    <rect x="128" y="198" width="100" height="44" rx="4" fill="#F9E7E9" stroke="#8B2635" stroke-width="1.3"/>
+    <text x="178" y="218" text-anchor="middle" font-size="6.3" font-weight="600" fill="#8B2635">Broken Reciprocity</text>
+    <text x="178" y="229" text-anchor="middle" font-size="5.5" fill="#475569">Ferrite / STC / Nonlinear</text>
+    <line x1="42" y1="212" x2="124" y2="212" stroke="#1B6B4A" stroke-width="2.0" marker-end="url(#c41Green)"/>
+    <line x1="232" y1="212" x2="314" y2="212" stroke="#1B6B4A" stroke-width="2.0" marker-end="url(#c41Green)"/>
+    <line x1="314" y1="230" x2="246" y2="230" stroke="#8B2635" stroke-width="2.0" stroke-dasharray="3,2"/>
+    <text x="236" y="234" text-anchor="middle" font-size="9.0" font-weight="700" fill="#8B2635">×</text>
+    <text x="80" y="206" text-anchor="middle" font-size="5.5" font-weight="600" fill="#1B6B4A">S₂₁ ≈ 1</text>
+    <text x="280" y="242" text-anchor="middle" font-size="5.5" font-weight="600" fill="#8B2635">S₁₂ ≈ 0 (blocked)</text>
+    <text x="178" y="261" text-anchor="middle" font-size="5.6" fill="#475569">Requires external bias B₀, time modulation f_m, or high-power nonlinearity</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185" y="21" text-anchor="middle" font-size="10.6" font-weight="600" fill="#162647">The 3 Pathways to Break Reciprocity (L09)</text>
+    <text x="185" y="34" text-anchor="middle" font-size="6.9" fill="#647182">Violating one hypothesis of the Lorentz reaction integral ∮(E₁×H₂ − E₂×H₁)·dS = 0</text>
+    <rect x="18" y="50" width="334" height="60" rx="5" fill="#F4F8FC" stroke="#C9DCEF"/>
+    <text x="28" y="67" font-size="7.3" font-weight="600" fill="#2A5480">1. Magneto-Optic / Ferrite Bias (ε ≠ εᵀ or μ ≠ μᵀ)</text>
+    <text x="28" y="81" font-size="5.7" fill="#475569">Static DC magnetic field B₀ induces gyrotropic off-diagonal entries (Faraday / YIG).</text>
+    <text x="28" y="95" font-size="5.5" fill="#162647">Pros: Linear, CW, true isolation.  Cons: Bulky magnets, Snoek limit (L11), CMOS-incompatible.</text>
+
+    <rect x="18" y="120" width="334" height="60" rx="5" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="28" y="137" font-size="7.3" font-weight="600" fill="#1B6B4A">2. Spatiotemporal Modulation / STC (∂ε/∂t ≠ 0)</text>
+    <text x="28" y="151" font-size="5.7" fill="#475569">Cyclic PIN/varactor switching f_m imparts asymmetric frequency-momentum bias (C68).</text>
+    <text x="28" y="165" font-size="5.5" fill="#162647">Pros: Magnet-free, PCB/CMOS, linear!  Cons: Sideband harmonics, RF switching power.</text>
+
+    <rect x="18" y="190" width="334" height="60" rx="5" fill="#FBF1DE" stroke="#E0CFA8"/>
+    <text x="28" y="207" font-size="7.3" font-weight="600" fill="#6E5227">3. Nonlinearity (Kerr / Varactor / Diode Power Bias)</text>
+    <text x="28" y="221" font-size="5.7" fill="#475569">High-intensity forward wave shifts cavity resonance; weak backward wave does not.</text>
+    <text x="28" y="235" font-size="5.5" fill="#8B2635">Warning: Fails under simultaneous TX+RX due to dynamic reciprocity (Shi et al., 2015)!</text>
+
+    <rect x="18" y="259" width="334" height="17" rx="3" fill="#F8F6F1" stroke="#E6E3DC" stroke-width="0.6"/>
+    <text x="185" y="270" text-anchor="middle" font-size="5.5" font-weight="600" fill="#162647">Unitarity check: S†S ≤ I (passive)  ·  SUSCEPTIBILITY rule: χ_ee=χ_eeᵀ, χ_em=−χ_meᵀ</text>
+  </g>
+</svg>

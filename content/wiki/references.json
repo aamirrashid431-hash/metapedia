@@ -1188,5 +1188,40 @@
     "year": "2013",
     "doi": "10.1126/science.1235399",
     "url": "https://doi.org/10.1126/science.1235399"
+  },
+  "fante1988": {
+    "citation": "R. L. Fante, M. T. McCormack, \"Reflection properties of the Salisbury screen\", IEEE Trans. Antennas Propag., vol. 36, no. 10, pp. 1443-1454, 1988.",
+    "authors": "R. L. Fante, M. T. McCormack",
+    "year": "1988",
+    "doi": "10.1109/8.8632",
+    "url": "https://doi.org/10.1109/8.8632"
+  },
+  "baranov2017": {
+    "citation": "D. G. Baranov, A. Krasnok, T. Shegai, A. Alù, Y. Chong, \"Coherent perfect absorbers: linear control of light with light\", Nat. Rev. Mater., vol. 2, no. 12, pp. 17064, 2017.",
+    "authors": "D. G. Baranov, A. Krasnok, T. Shegai, A. Alù, Y. Chong",
+    "year": "2017",
+    "doi": "10.1038/natrevmats.2017.64",
+    "url": "https://doi.org/10.1038/natrevmats.2017.64"
+  },
+  "cui2016entropy": {
+    "citation": "T. J. Cui, S. Liu, L. L. Li, \"Information entropy of coding metasurface\", Light Sci. Appl., vol. 5, no. 11, pp. e16172, 2016.",
+    "authors": "T. J. Cui, S. Liu, L. L. Li",
+    "year": "2016",
+    "doi": "10.1038/lsa.2016.172",
+    "url": "https://doi.org/10.1038/lsa.2016.172"
+  },
+  "paquay2007": {
+    "citation": "M. Paquay, J.-C. Iriarte, I. Ederra, R. Gonzalo, P. de Maagt, \"Thin AMC Structure for Radar Cross-Section Reduction\", IEEE Trans. Antennas Propag., vol. 55, no. 12, pp. 3630-3638, 2007.",
+    "authors": "M. Paquay, J.-C. Iriarte, I. Ederra, R. Gonzalo, P. de Maagt",
+    "year": "2007",
+    "doi": "10.1109/tap.2007.910306",
+    "url": "https://doi.org/10.1109/tap.2007.910306"
+  },
+  "yang2025ojap": {
+    "citation": "W. Yang, J. Li, D. Chen, Y. Cao, Q. Xue, et al., \"Advanced Metasurface-Based Antennas: A Review\", IEEE Open J. Antennas Propag., vol. 6, no. 1, pp. 6-24, 2025.",
+    "authors": "W. Yang, J. Li, D. Chen, Y. Cao, Q. Xue, et al.",
+    "year": "2025",
+    "doi": "10.1109/ojap.2024.3465513",
+    "url": "https://doi.org/10.1109/ojap.2024.3465513"
   }
 }
