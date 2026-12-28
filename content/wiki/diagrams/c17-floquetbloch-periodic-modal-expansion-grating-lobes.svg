@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <defs>
+    <marker id="c17Navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#162647"/>
+    </marker>
+    <marker id="c17Red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8B2635"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: k-Space Ewald Visibility Circle -->
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178" y="21" text-anchor="middle" font-size="10.8" font-weight="600" fill="#162647">Reciprocal k-Space &amp; Visibility Circle</text>
+    <text x="178" y="34" text-anchor="middle" font-size="7.0" fill="#647182">pₓ = p_y = 15 mm, f = 15 GHz, θᵢ = 45°, φᵢ = 0° (2 propagating modes)</text>
+
+    <!-- Background box -->
+    <rect x="20" y="46" width="316" height="206" rx="5" fill="#F8F9FC" stroke="#DCE3EE"/>
+
+    <!-- Axes -->
+    <line x1="28" y1="150" x2="328" y2="150" stroke="#CBD5E1" stroke-width="0.9"/>
+    <line x1="190" y1="54" x2="190" y2="244" stroke="#CBD5E1" stroke-width="0.9"/>
+    <text x="326" y="159" text-anchor="end" font-size="6.0" fill="#475569">kₓ</text>
+    <text x="194" y="62" font-size="6.0" fill="#475569">k_y</text>
+
+    <!-- Visibility Circle (|kt| = k0) -->
+    <circle cx="190" cy="150" r="56" fill="#1B6B4A" fill-opacity="0.06" stroke="#162647" stroke-width="1.5" stroke-dasharray="4,2"/>
+    <rect x="125" y="81.5" width="84" height="9.2" rx="2" fill="#F8F9FC" opacity="0.92"/>
+    <text x="167" y="88.2" text-anchor="middle" font-size="5.4" font-weight="600" fill="#162647">Light cone |kₜ| = k₀</text>
+
+    <!-- Lattice spacing arrow (0,0) -> (-1,0) -->
+    <line x1="229.6" y1="165" x2="155.0" y2="165" stroke="#8B2635" stroke-width="1.1" marker-end="url(#c17Red)"/>
+    <text x="192.3" y="173.5" text-anchor="middle" font-size="5.2" font-weight="600" fill="#8B2635">−2π/pₓ (grating kick)</text>
+
+    <!-- Nodes -->
+    <circle cx="80.4" cy="224.6" r="2.9" fill="#94A3B8" stroke="#FFFFFF" stroke-width="0.9"/><text x="80.4" y="235.1" text-anchor="middle" font-size="5.2" font-weight="400" fill="#94A3B8">(-2,-1)</text><circle cx="80.4" cy="150.0" r="2.9" fill="#94A3B8" stroke="#FFFFFF" stroke-width="0.9"/><text x="80.4" y="144.5" text-anchor="middle" font-size="5.2" font-weight="400" fill="#94A3B8">(-2,0)</text><circle cx="80.4" cy="75.4" r="2.9" fill="#94A3B8" stroke="#FFFFFF" stroke-width="0.9"/><text x="80.4" y="69.9" text-anchor="middle" font-size="5.2" font-weight="400" fill="#94A3B8">(-2,1)</text><circle cx="155.0" cy="224.6" r="2.9" fill="#94A3B8" stroke="#FFFFFF" stroke-width="0.9"/><text x="155.0" y="235.1" text-anchor="middle" font-size="5.2" font-weight="400" fill="#94A3B8">(-1,-1)</text><circle cx="155.0" cy="150.0" r="4.6" fill="#8B2635" stroke="#FFFFFF" stroke-width="0.9"/><text x="155.0" y="141.5" text-anchor="middle" font-size="5.2" font-weight="600" fill="#8B2635">(-1,0)</text><circle cx="155.0" cy="75.4" r="2.9" fill="#94A3B8" stroke="#FFFFFF" stroke-width="0.9"/><text x="155.0" y="69.9" text-anchor="middle" font-size="5.2" font-weight="400" fill="#94A3B8">(-1,1)</text><circle cx="229.6" cy="224.6" r="2.9" fill="#94A3B8" stroke="#FFFFFF" stroke-width="0.9"/><text x="229.6" y="235.1" text-anchor="middle" font-size="5.2" font-weight="400" fill="#94A3B8">(0,-1)</text><circle cx="229.6" cy="150.0" r="4.6" fill="#1B6B4A" stroke="#FFFFFF" stroke-width="0.9"/><text x="229.6" y="141.5" text-anchor="middle" font-size="5.2" font-weight="600" fill="#1B6B4A">(0,0)</text><circle cx="229.6" cy="75.4" r="2.9" fill="#94A3B8" stroke="#FFFFFF" stroke-width="0.9"/><text x="229.6" y="69.9" text-anchor="middle" font-size="5.2" font-weight="400" fill="#94A3B8">(0,1)</text><circle cx="304.2" cy="224.6" r="2.9" fill="#94A3B8" stroke="#FFFFFF" stroke-width="0.9"/><circle cx="304.2" cy="150.0" r="2.9" fill="#94A3B8" stroke="#FFFFFF" stroke-width="0.9"/><text x="304.2" y="144.5" text-anchor="middle" font-size="5.2" font-weight="400" fill="#94A3B8">(1,0)</text><circle cx="304.2" cy="75.4" r="2.9" fill="#94A3B8" stroke="#FFFFFF" stroke-width="0.9"/>
+
+    <!-- Legend strip -->
+    <rect x="20" y="261" width="316" height="17" rx="3" fill="#F8F6F1" stroke="#E6E3DC" stroke-width="0.6"/>
+    <circle cx="31" cy="269.5" r="3.2" fill="#1B6B4A"/>
+    <text x="38" y="272" font-size="5.6" fill="#334155">(0,0) Specular (+45°)</text>
+    <circle cx="118" cy="269.5" r="3.2" fill="#8B2635"/>
+    <text x="125" y="272" font-size="5.6" fill="#8B2635">(−1,0) Grating (−38.7°)</text>
+    <circle cx="216" cy="269.5" r="2.8" fill="#94A3B8"/>
+    <text x="223" y="272" font-size="5.6" fill="#647182">Evanescent (|kₜ| &gt; k₀)</text>
+  </g>
+
+  <!-- Right Panel: Grating-Lobe Onset Frequency vs Angle -->
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185" y="21" text-anchor="middle" font-size="10.8" font-weight="600" fill="#162647">Grating-Lobe Onset f_grating(θ) (Limit L04)</text>
+    <text x="185" y="34" text-anchor="middle" font-size="7.1" fill="#647182">f_grating(θ) = c₀ / [p (1 + sin θ)]  —  first (−1,0) order in free space</text>
+
+    <!-- Danger region above p=15 mm -->
+    <path d="M 44.00 131.50 L 50.67 134.89 L 57.33 138.05 L 64.00 141.01 L 70.67 143.78 L 77.33 146.37 L 84.00 148.80 L 90.67 151.08 L 97.33 153.21 L 104.00 155.22 L 110.67 157.11 L 117.33 158.89 L 124.00 160.56 L 130.67 162.13 L 137.33 163.61 L 144.00 165.00 L 150.67 166.31 L 157.33 167.54 L 164.00 168.70 L 170.67 169.80 L 177.33 170.82 L 184.00 171.79 L 190.67 172.69 L 197.33 173.55 L 204.00 174.34 L 210.67 175.09 L 217.33 175.79 L 224.00 176.44 L 230.67 177.05 L 237.33 177.62 L 244.00 178.14 L 250.67 178.63 L 257.33 179.07 L 264.00 179.48 L 270.67 179.85 L 277.33 180.19 L 284.00 180.49 L 290.67 180.76 L 297.33 180.99 L 304.00 181.19 L 310.67 181.36 L 317.33 181.50 L 324.00 181.61 L 330.67 181.69 L 337.33 181.73 L 344.00 181.75 L 344.00 56.00 L 44.00 56.00 Z" fill="#8B2635" fill-opacity="0.06"/>
+    <line x1="44" y1="232.0" x2="344" y2="232.0" stroke="#E6E3DC" stroke-width="0.6"/><text x="39" y="234.5" text-anchor="end" font-size="6.3" fill="#475569">0</text><line x1="44" y1="181.7" x2="344" y2="181.7" stroke="#E6E3DC" stroke-width="0.6"/><text x="39" y="184.2" text-anchor="end" font-size="6.3" fill="#475569">10</text><line x1="44" y1="131.4" x2="344" y2="131.4" stroke="#E6E3DC" stroke-width="0.6"/><text x="39" y="133.9" text-anchor="end" font-size="6.3" fill="#475569">20</text><line x1="44" y1="81.1" x2="344" y2="81.1" stroke="#E6E3DC" stroke-width="0.6"/><text x="39" y="83.6" text-anchor="end" font-size="6.3" fill="#475569">30</text><line x1="44.0" y1="56" x2="44.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="44.0" y="242" text-anchor="middle" font-size="6.3" fill="#475569">0°</text><line x1="94.0" y1="56" x2="94.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="94.0" y="242" text-anchor="middle" font-size="6.3" fill="#475569">15°</text><line x1="144.0" y1="56" x2="144.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="144.0" y="242" text-anchor="middle" font-size="6.3" fill="#475569">30°</text><line x1="194.0" y1="56" x2="194.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="194.0" y="242" text-anchor="middle" font-size="6.3" fill="#475569">45°</text><line x1="244.0" y1="56" x2="244.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="244.0" y="242" text-anchor="middle" font-size="6.3" fill="#475569">60°</text><line x1="294.0" y1="56" x2="294.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="294.0" y="242" text-anchor="middle" font-size="6.3" fill="#475569">75°</text><line x1="344.0" y1="56" x2="344.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="344.0" y="242" text-anchor="middle" font-size="6.3" fill="#475569">90°</text>
+    <rect x="44" y="56" width="300" height="176" fill="none" stroke="#CBD5E1" stroke-width="0.9"/>
+
+    <!-- Curves -->
+    <path d="M 44.00 56.00 L 50.67 56.00 L 57.33 56.00 L 64.00 56.00 L 70.67 56.00 L 77.33 56.00 L 84.00 56.00 L 90.67 56.00 L 97.33 56.00 L 104.00 56.00 L 110.67 56.00 L 117.33 56.00 L 124.00 56.00 L 130.67 57.32 L 137.33 61.02 L 144.00 64.50 L 150.67 67.77 L 157.33 70.86 L 164.00 73.76 L 170.67 76.49 L 177.33 79.06 L 184.00 81.47 L 190.67 83.74 L 197.33 85.87 L 204.00 87.86 L 210.67 89.73 L 217.33 91.48 L 224.00 93.11 L 230.67 94.63 L 237.33 96.04 L 244.00 97.35 L 250.67 98.56 L 257.33 99.68 L 264.00 100.70 L 270.67 101.63 L 277.33 102.47 L 284.00 103.22 L 290.67 103.89 L 297.33 104.48 L 304.00 104.98 L 310.67 105.41 L 317.33 105.76 L 324.00 106.03 L 330.67 106.22 L 337.33 106.33 L 344.00 106.37" fill="none" stroke="#1B6B4A" stroke-width="1.8"/><path d="M 44.00 56.00 L 50.67 56.00 L 57.33 56.00 L 64.00 61.39 L 70.67 66.58 L 77.33 71.44 L 84.00 75.99 L 90.67 80.27 L 97.33 84.28 L 104.00 88.04 L 110.67 91.58 L 117.33 94.91 L 124.00 98.04 L 130.67 100.99 L 137.33 103.76 L 144.00 106.37 L 150.67 108.83 L 157.33 111.14 L 164.00 113.32 L 170.67 115.37 L 177.33 117.29 L 184.00 119.10 L 190.67 120.80 L 197.33 122.40 L 204.00 123.90 L 210.67 125.30 L 217.33 126.61 L 224.00 127.83 L 230.67 128.97 L 237.33 130.03 L 244.00 131.01 L 250.67 131.92 L 257.33 132.76 L 264.00 133.52 L 270.67 134.22 L 277.33 134.85 L 284.00 135.42 L 290.67 135.92 L 297.33 136.36 L 304.00 136.74 L 310.67 137.06 L 317.33 137.32 L 324.00 137.52 L 330.67 137.66 L 337.33 137.75 L 344.00 137.78" fill="none" stroke="#2A5480" stroke-width="1.8"/><path d="M 44.00 81.25 L 50.67 86.33 L 57.33 91.08 L 64.00 95.51 L 70.67 99.66 L 77.33 103.55 L 84.00 107.20 L 90.67 110.61 L 97.33 113.82 L 104.00 116.84 L 110.67 119.67 L 117.33 122.33 L 124.00 124.84 L 130.67 127.19 L 137.33 129.41 L 144.00 131.50 L 150.67 133.46 L 157.33 135.31 L 164.00 137.05 L 170.67 138.69 L 177.33 140.23 L 184.00 141.68 L 190.67 143.04 L 197.33 144.32 L 204.00 145.52 L 210.67 146.64 L 217.33 147.69 L 224.00 148.67 L 230.67 149.58 L 237.33 150.43 L 244.00 151.21 L 250.67 151.94 L 257.33 152.61 L 264.00 153.22 L 270.67 153.78 L 277.33 154.28 L 284.00 154.73 L 290.67 155.13 L 297.33 155.49 L 304.00 155.79 L 310.67 156.05 L 317.33 156.26 L 324.00 156.42 L 330.67 156.53 L 337.33 156.60 L 344.00 156.62" fill="none" stroke="#8C6D3F" stroke-width="1.7" stroke-dasharray="4,2"/><path d="M 44.00 131.50 L 50.67 134.89 L 57.33 138.05 L 64.00 141.01 L 70.67 143.78 L 77.33 146.37 L 84.00 148.80 L 90.67 151.08 L 97.33 153.21 L 104.00 155.22 L 110.67 157.11 L 117.33 158.89 L 124.00 160.56 L 130.67 162.13 L 137.33 163.61 L 144.00 165.00 L 150.67 166.31 L 157.33 167.54 L 164.00 168.70 L 170.67 169.80 L 177.33 170.82 L 184.00 171.79 L 190.67 172.69 L 197.33 173.55 L 204.00 174.34 L 210.67 175.09 L 217.33 175.79 L 224.00 176.44 L 230.67 177.05 L 237.33 177.62 L 244.00 178.14 L 250.67 178.63 L 257.33 179.07 L 264.00 179.48 L 270.67 179.85 L 277.33 180.19 L 284.00 180.49 L 290.67 180.76 L 297.33 180.99 L 304.00 181.19 L 310.67 181.36 L 317.33 181.50 L 324.00 181.61 L 330.67 181.69 L 337.33 181.73 L 344.00 181.75" fill="none" stroke="#8B2635" stroke-width="2.1"/>
+
+    <!-- Reference horizontal line at 20 GHz -->
+    <line x1="44" y1="131.4" x2="344" y2="131.4" stroke="#475569" stroke-width="0.7" stroke-dasharray="2,2"/>
+    <rect x="275" y="120.4" width="63" height="9.2" rx="2" fill="#FFFFFF" opacity="0.92"/>
+    <text x="336" y="126.9" text-anchor="end" font-size="5.3" font-weight="600" fill="#475569">20 GHz band edge</text>
+
+    <!-- Marker: 15 GHz @ 45 deg (danger for p=15) -->
+    <circle cx="194.0" cy="156.6" r="3.4" fill="#8B2635" stroke="#FFFFFF" stroke-width="0.9"/>
+    <rect x="199.0" y="150.6" width="83" height="9.5" rx="2" fill="#FFFFFF" opacity="0.94"/>
+    <text x="202.0" y="157.6" font-size="5.5" font-weight="600" fill="#8B2635">15 GHz @ 45° (p=15 mm!)</text>
+
+    <!-- Marker: 20 GHz @ 60 deg (safe limit p=8.03 mm) -->
+    <circle cx="244.0" cy="131.4" r="3.2" fill="#2A5480" stroke="#FFFFFF" stroke-width="0.9"/>
+    <rect x="208" y="114.5" width="66" height="9.5" rx="2" fill="#FFFFFF" opacity="0.95"/><text x="241" y="121.5" text-anchor="middle" font-size="5.3" font-weight="600" fill="#2A5480">p ≤ 8.03 mm @ 60°</text><line x1="241" y1="124.2" x2="244" y2="128.5" stroke="#2A5480" stroke-width="0.6"/>
+
+    <!-- Axis titles -->
+    <text x="194.0" y="254" text-anchor="middle" font-size="7.2" font-weight="600" fill="#162647">Incidence Angle θ (deg)</text>
+    <text x="14" y="144.0" text-anchor="middle" font-size="7.0" font-weight="600" fill="#162647" transform="rotate(-90 14 144.0)">Grating Onset Frequency (GHz)</text>
+
+    <!-- Legend -->
+    <rect x="20" y="261" width="330" height="17" rx="3" fill="#F8F6F1" stroke="#E6E3DC" stroke-width="0.6"/>
+    <line x1="28" y1="269.5" x2="43" y2="269.5" stroke="#1B6B4A" stroke-width="1.8"/>
+    <text x="47" y="272" font-size="5.7" fill="#1B6B4A">p = 6 mm</text>
+    <line x1="94" y1="269.5" x2="109" y2="269.5" stroke="#2A5480" stroke-width="1.8"/>
+    <text x="113" y="272" font-size="5.7" fill="#2A5480">p = 8 mm</text>
+    <line x1="160" y1="269.5" x2="175" y2="269.5" stroke="#8C6D3F" stroke-width="1.7" stroke-dasharray="3.5,1.5"/>
+    <text x="179" y="272" font-size="5.7" fill="#8C6D3F">p = 10 mm</text>
+    <line x1="232" y1="269.5" x2="247" y2="269.5" stroke="#8B2635" stroke-width="2.0"/>
+    <text x="251" y="272" font-size="5.7" fill="#8B2635">p = 15 mm (danger above)</text>
+  </g>
+</svg>

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <defs>
+    <marker id="c18Blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2A5480"/>
+    </marker>
+    <marker id="c18Red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8B2635"/>
+    </marker>
+    <marker id="c18Gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8C6D3F"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Physical Mechanism of Rayleigh Cutoff vs Wood Surface-Wave Resonance -->
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178" y="21" text-anchor="middle" font-size="10.8" font-weight="600" fill="#162647">Rayleigh Cutoff vs. Wood Guided-Mode Coupling</text>
+    <text x="178" y="34" text-anchor="middle" font-size="7.0" fill="#647182">Two distinct mechanisms behind sudden mid-band S-parameter glitches</text>
+
+    <!-- Upper box: Rayleigh anomaly (air grazing) -->
+    <rect x="14" y="48" width="328" height="98" rx="5" fill="#F4F8FC" stroke="#C9DCEF"/>
+    <text x="26" y="63" font-size="7.6" font-weight="600" fill="#2A5480">1. Rayleigh Anomaly — Kinematic Grazing (k_z,mn = 0)</text>
+    <!-- Surface -->
+    <rect x="34" y="114" width="200" height="5" fill="#162647"/>
+    <rect x="44" y="109" width="24" height="5" fill="#8C6D3F"/>
+    <rect x="86" y="109" width="24" height="5" fill="#8C6D3F"/>
+    <rect x="128" y="109" width="24" height="5" fill="#8C6D3F"/>
+    <rect x="170" y="109" width="24" height="5" fill="#8C6D3F"/>
+    <!-- Incident wave -->
+    <line x1="68" y1="74" x2="106" y2="106" stroke="#2A5480" stroke-width="1.6" marker-end="url(#c18Blue)"/>
+    <text x="64" y="82" text-anchor="end" font-size="5.6" fill="#2A5480">θᵢ</text>
+    <!-- Grazing (-1,0) order -->
+    <line x1="112" y1="103" x2="36" y2="103" stroke="#8B2635" stroke-width="1.8" stroke-dasharray="3.5,2" marker-end="url(#c18Red)"/>
+    <text x="34" y="96" font-size="5.6" font-weight="600" fill="#8B2635">(−1,0) @ 90° grazing</text>
+    <!-- Note -->
+    <text x="248" y="88" font-size="5.8" font-weight="600" fill="#162647">Branch-point</text>
+    <text x="248" y="97" font-size="5.8" font-weight="600" fill="#162647">cusp / kink</text>
+    <text x="248" y="108" font-size="5.3" fill="#647182">k_t,mn = k₀</text>
+    <text x="248" y="117" font-size="5.3" fill="#647182">f = f_WR,air(θ)</text>
+    <text x="178" y="137" text-anchor="middle" font-size="5.7" fill="#475569">Order transitions from evanescent (α &gt; 0) to radiating (k_z &gt; 0)</text>
+
+    <!-- Lower box: Wood / Hessel-Oliner surface-wave pole -->
+    <rect x="14" y="158" width="328" height="114" rx="5" fill="#FAF6F6" stroke="#E7C9CE"/>
+    <text x="26" y="173" font-size="7.6" font-weight="600" fill="#8B2635">2. Wood's Anomaly — Guided Surface-Wave Pole (TM₀ / SPP)</text>
+    <!-- Grounded dielectric slab -->
+    <rect x="34" y="216" width="200" height="24" fill="#DCE8F4" stroke="#9AB6D3" stroke-width="0.7"/>
+    <rect x="34" y="240" width="200" height="5" fill="#162647"/>
+    <rect x="44" y="211" width="24" height="5" fill="#8C6D3F"/>
+    <rect x="86" y="211" width="24" height="5" fill="#8C6D3F"/>
+    <rect x="128" y="211" width="24" height="5" fill="#8C6D3F"/>
+    <rect x="170" y="211" width="24" height="5" fill="#8C6D3F"/>
+    <!-- Incident wave -->
+    <line x1="72" y1="184" x2="108" y2="209" stroke="#2A5480" stroke-width="1.6" marker-end="url(#c18Blue)"/>
+    <!-- Guided wave zig-zag / sinusoidal inside slab -->
+    <path d="M 110 228 Q 124 218, 138 228 T 166 228 T 194 228 T 222 228" fill="none" stroke="#8B2635" stroke-width="1.8" marker-end="url(#c18Red)"/>
+    <text x="166" y="206" text-anchor="middle" font-size="5.6" font-weight="600" fill="#8B2635">TM₀ trapped mode (β_SW &gt; k₀)</text>
+    <!-- Evanescent tail -->
+    <path d="M 212 211 Q 214 198, 224 195" fill="none" stroke="#8C6D3F" stroke-width="1.0" stroke-dasharray="2,1.5"/>
+    <text x="248" y="198" font-size="5.8" font-weight="600" fill="#8B2635">Sharp Fano</text>
+    <text x="248" y="207" font-size="5.8" font-weight="600" fill="#8B2635">notch / spike</text>
+    <text x="248" y="218" font-size="5.3" fill="#647182">Phase-matched:</text>
+    <text x="248" y="227" font-size="5.3" fill="#647182">k_t,mn = ±β_SW</text>
+    <text x="248" y="236" font-size="5.3" fill="#8B2635">f &lt; f_WR,air!</text>
+    <text x="178" y="262" text-anchor="middle" font-size="5.7" fill="#475569">Hits 2%–15% BELOW air cutoff on FR-4 (n_eff &gt; 1); causes "fake" loss glitches</text>
+  </g>
+
+  <!-- Right Panel: Exact Air WR vs TM0 Guided-Mode Crossing on 1.6 mm FR-4 -->
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185" y="21" text-anchor="middle" font-size="10.8" font-weight="600" fill="#162647">Early-Onset TM₀ Glitch Window (FR-4, p = 15 mm)</text>
+    <text x="185" y="34" text-anchor="middle" font-size="7.0" fill="#647182">Exact (−1,0) TM₀ pole vs. free-space &amp; substrate Rayleigh lines (h = 1.6 mm)</text>
+
+    <!-- Shaded pre-cutoff glitch band -->
+    <path d="M 44.00 75.69 L 52.00 82.28 L 60.00 88.43 L 68.00 94.18 L 76.00 99.57 L 84.00 104.60 L 92.00 109.33 L 100.00 113.76 L 108.00 117.92 L 116.00 121.82 L 124.00 125.49 L 132.00 128.95 L 140.00 132.19 L 148.00 135.25 L 156.00 138.12 L 164.00 140.83 L 172.00 143.38 L 180.00 145.78 L 188.00 148.03 L 196.00 150.16 L 204.00 152.15 L 212.00 154.03 L 220.00 155.80 L 228.00 157.45 L 236.00 159.00 L 244.00 160.46 L 252.00 161.82 L 260.00 163.09 L 268.00 164.27 L 276.00 165.37 L 284.00 166.39 L 292.00 167.33 L 300.00 168.19 L 308.00 168.99 L 316.00 169.71 L 324.00 170.36 L 332.00 170.95 L 340.00 171.47 L 344.00 173.63 L 332.00 172.94 L 320.00 172.16 L 308.00 171.18 L 296.00 170.11 L 284.00 168.84 L 272.00 167.47 L 260.00 165.90 L 248.00 164.14 L 236.00 162.28 L 224.00 160.23 L 212.00 157.98 L 200.00 155.54 L 188.00 152.90 L 176.00 150.06 L 164.00 146.93 L 152.00 143.71 L 140.00 140.19 L 128.00 136.47 L 116.00 132.46 L 104.00 128.26 L 92.00 123.86 L 80.00 119.26 L 68.00 114.37 L 56.00 109.39 L 44.00 104.20 Z" fill="#8C6D3F" fill-opacity="0.14"/>
+
+    <line x1="44" y1="232.0" x2="344" y2="232.0" stroke="#E6E3DC" stroke-width="0.6"/><text x="39" y="234.5" text-anchor="end" font-size="6.3" fill="#475569">4</text><line x1="44" y1="192.9" x2="344" y2="192.9" stroke="#E6E3DC" stroke-width="0.6"/><text x="39" y="195.4" text-anchor="end" font-size="6.3" fill="#475569">8</text><line x1="44" y1="153.8" x2="344" y2="153.8" stroke="#E6E3DC" stroke-width="0.6"/><text x="39" y="156.3" text-anchor="end" font-size="6.3" fill="#475569">12</text><line x1="44" y1="114.7" x2="344" y2="114.7" stroke="#E6E3DC" stroke-width="0.6"/><text x="39" y="117.2" text-anchor="end" font-size="6.3" fill="#475569">16</text><line x1="44" y1="75.6" x2="344" y2="75.6" stroke="#E6E3DC" stroke-width="0.6"/><text x="39" y="78.1" text-anchor="end" font-size="6.3" fill="#475569">20</text><line x1="44.0" y1="56" x2="44.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="44.0" y="242" text-anchor="middle" font-size="6.3" fill="#475569">0°</text><line x1="104.0" y1="56" x2="104.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="104.0" y="242" text-anchor="middle" font-size="6.3" fill="#475569">15°</text><line x1="164.0" y1="56" x2="164.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="164.0" y="242" text-anchor="middle" font-size="6.3" fill="#475569">30°</text><line x1="224.0" y1="56" x2="224.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="224.0" y="242" text-anchor="middle" font-size="6.3" fill="#475569">45°</text><line x1="284.0" y1="56" x2="284.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="284.0" y="242" text-anchor="middle" font-size="6.3" fill="#475569">60°</text><line x1="344.0" y1="56" x2="344.0" y2="232" stroke="#ECEAE4" stroke-width="0.5"/><text x="344.0" y="242" text-anchor="middle" font-size="6.3" fill="#475569">75°</text>
+    <rect x="44" y="56" width="300" height="176" fill="none" stroke="#CBD5E1" stroke-width="0.9"/>
+
+    <!-- Curves -->
+    <path d="M 44.00 177.95 L 52.00 179.47 L 60.00 180.95 L 68.00 182.37 L 76.00 183.74 L 84.00 185.07 L 92.00 186.35 L 100.00 187.58 L 108.00 188.77 L 116.00 189.91 L 124.00 191.01 L 132.00 192.06 L 140.00 193.08 L 148.00 194.05 L 156.00 194.99 L 164.00 195.88 L 172.00 196.74 L 180.00 197.56 L 188.00 198.34 L 196.00 199.09 L 204.00 199.80 L 212.00 200.48 L 220.00 201.13 L 228.00 201.74 L 236.00 202.32 L 244.00 202.87 L 252.00 203.39 L 260.00 203.88 L 268.00 204.34 L 276.00 204.77 L 284.00 205.17 L 292.00 205.55 L 300.00 205.89 L 308.00 206.21 L 316.00 206.51 L 324.00 206.77 L 332.00 207.01 L 340.00 207.22" fill="none" stroke="#2A5480" stroke-width="1.4" stroke-dasharray="4,2"/>
+    <path d="M 44.00 75.69 L 52.00 82.28 L 60.00 88.43 L 68.00 94.18 L 76.00 99.57 L 84.00 104.60 L 92.00 109.33 L 100.00 113.76 L 108.00 117.92 L 116.00 121.82 L 124.00 125.49 L 132.00 128.95 L 140.00 132.19 L 148.00 135.25 L 156.00 138.12 L 164.00 140.83 L 172.00 143.38 L 180.00 145.78 L 188.00 148.03 L 196.00 150.16 L 204.00 152.15 L 212.00 154.03 L 220.00 155.80 L 228.00 157.45 L 236.00 159.00 L 244.00 160.46 L 252.00 161.82 L 260.00 163.09 L 268.00 164.27 L 276.00 165.37 L 284.00 166.39 L 292.00 167.33 L 300.00 168.19 L 308.00 168.99 L 316.00 169.71 L 324.00 170.36 L 332.00 170.95 L 340.00 171.47" fill="none" stroke="#162647" stroke-width="2.0"/>
+    <path d="M 44.00 104.20 L 56.00 109.39 L 68.00 114.37 L 80.00 119.26 L 92.00 123.86 L 104.00 128.26 L 116.00 132.46 L 128.00 136.47 L 140.00 140.19 L 152.00 143.71 L 164.00 146.93 L 176.00 150.06 L 188.00 152.90 L 200.00 155.54 L 212.00 157.98 L 224.00 160.23 L 236.00 162.28 L 248.00 164.14 L 260.00 165.90 L 272.00 167.47 L 284.00 168.84 L 296.00 170.11 L 308.00 171.18 L 320.00 172.16 L 332.00 172.94 L 344.00 173.63" fill="none" stroke="#8B2635" stroke-width="2.0" stroke-dasharray="5,2"/>
+
+    <!-- Callout at theta = 0 deg -->
+    <circle cx="44.0" cy="75.7" r="3.0" fill="#162647"/>
+    <circle cx="44.0" cy="104.2" r="3.2" fill="#8B2635"/>
+    <rect x="56.0" y="106.2" width="92" height="10" rx="2" fill="#FFFFFF" opacity="0.93"/>
+    <text x="59.0" y="113.4" font-size="5.4" font-weight="600" fill="#8B2635">TM₀ @ 17.07 GHz (−14.6%!)</text>
+
+    <rect x="56.0" y="65.7" width="84" height="9.5" rx="2" fill="#FFFFFF" opacity="0.93"/>
+    <text x="59.0" y="72.7" font-size="5.3" font-weight="600" fill="#162647">Air WR: 19.99 GHz</text>
+
+    <!-- Callout at theta = 45 deg -->
+    <circle cx="224.0" cy="160.2" r="2.9" fill="#8B2635"/>
+    <rect x="190" y="175" width="76" height="9.5" rx="2" fill="#FFFFFF" opacity="0.95"/><text x="228" y="182" text-anchor="middle" font-size="5.3" font-weight="600" fill="#8B2635">11.34 vs 11.71 GHz</text><line x1="224" y1="175" x2="224" y2="163" stroke="#8B2635" stroke-width="0.55" stroke-dasharray="1.5,1"/>
+
+    <!-- Axis label inside substrate zone -->
+    <text x="244.0" y="211.5" text-anchor="middle" font-size="5.5" font-weight="600" fill="#2A5480">Substrate line (n = √4.4 = 2.10)</text>
+
+    <!-- Axis titles -->
+    <text x="194.0" y="254" text-anchor="middle" font-size="7.2" font-weight="600" fill="#162647">Incidence Angle θ (deg)</text>
+    <text x="14" y="144.0" text-anchor="middle" font-size="7.0" font-weight="600" fill="#162647" transform="rotate(-90 14 144.0)">Anomaly Frequency (GHz)</text>
+
+    <!-- Legend -->
+    <rect x="18" y="261" width="334" height="17" rx="3" fill="#F8F6F1" stroke="#E6E3DC" stroke-width="0.6"/>
+    <line x1="25" y1="269.5" x2="39" y2="269.5" stroke="#162647" stroke-width="1.9"/>
+    <text x="43" y="272" font-size="5.5" fill="#162647">Air Rayleigh (k_z=0)</text>
+    <line x1="120" y1="269.5" x2="134" y2="269.5" stroke="#8B2635" stroke-width="1.9" stroke-dasharray="4,1.5"/>
+    <text x="138" y="272" font-size="5.5" fill="#8B2635">FR-4 TM₀ Wood pole</text>
+    <line x1="216" y1="269.5" x2="230" y2="269.5" stroke="#2A5480" stroke-width="1.4" stroke-dasharray="3,1.5"/>
+    <text x="234" y="272" font-size="5.5" fill="#2A5480">Substrate cutoff (min)</text>
+  </g>
+</svg>

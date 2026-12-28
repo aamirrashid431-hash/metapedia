@@ -1083,5 +1083,40 @@
     "year": "2015",
     "doi": "10.1002/adom.201400584",
     "url": "https://doi.org/10.1002/adom.201400584"
+  },
+  "wood1902": {
+    "citation": "R. W. Wood, \"On a Remarkable Case of Uneven Distribution of Light in a Diffraction Grating Spectrum\", Proc. Phys. Soc. London, vol. 18, no. 1, pp. 269-275, 1902.",
+    "authors": "R. W. Wood",
+    "year": "1902",
+    "doi": "10.1088/1478-7814/18/1/325",
+    "url": "https://doi.org/10.1088/1478-7814/18/1/325"
+  },
+  "rayleigh1907": {
+    "citation": "Lord Rayleigh (J. W. Strutt), \"On the dynamical theory of gratings\", Proc. R. Soc. London Ser. A, vol. 79, no. 532, pp. 399-416, 1907.",
+    "authors": "Lord Rayleigh (J. W. Strutt)",
+    "year": "1907",
+    "doi": "10.1098/rspa.1907.0051",
+    "url": "https://doi.org/10.1098/rspa.1907.0051"
+  },
+  "garciadeabajo2007": {
+    "citation": "F. J. García de Abajo, \"Colloquium: Light scattering by particle and hole arrays\", Rev. Mod. Phys., vol. 79, no. 4, pp. 1267-1290, 2007.",
+    "authors": "F. J. García de Abajo",
+    "year": "2007",
+    "doi": "10.1103/revmodphys.79.1267",
+    "url": "https://doi.org/10.1103/revmodphys.79.1267"
+  },
+  "costa2010": {
+    "citation": "F. Costa, A. Monorchio, G. Manara, \"Analysis and Design of Ultra Thin Electromagnetic Absorbers Comprising Resistively Loaded High Impedance Surfaces\", IEEE Trans. Antennas Propag., vol. 58, no. 5, pp. 1551-1558, 2010.",
+    "authors": "F. Costa, A. Monorchio, G. Manara",
+    "year": "2010",
+    "doi": "10.1109/tap.2010.2044329",
+    "url": "https://doi.org/10.1109/tap.2010.2044329"
+  },
+  "langley1982": {
+    "citation": "R. J. Langley, E. A. Parker, \"Equivalent circuit model for arrays of square loops\", Electron. Lett., vol. 18, no. 7, pp. 294-296, 1982.",
+    "authors": "R. J. Langley, E. A. Parker",
+    "year": "1982",
+    "doi": "10.1049/el:19820201",
+    "url": "https://doi.org/10.1049/el:19820201"
   }
 }
