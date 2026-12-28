@@ -971,5 +971,117 @@
     "year": "2005",
     "doi": "10.1103/PhysRevE.71.036617",
     "url": "https://doi.org/10.1103/PhysRevE.71.036617"
+  },
+  "yang2003": {
+    "citation": "Fan Yang, Y. Rahmat-Samii, \"Reflection phase characterizations of the EBG ground plane for low profile wire antenna applications\", IEEE Trans. Antennas Propagat., vol. 51, no. 10, pp. 2691-2703, 2003.",
+    "authors": "Fan Yang, Y. Rahmat-Samii",
+    "year": "2003",
+    "doi": "10.1109/TAP.2003.817559",
+    "url": "https://doi.org/10.1109/TAP.2003.817559"
+  },
+  "feresidis2005": {
+    "citation": "A. Feresidis, G. Goussetis, Shenhong Wang, J. Vardaxoglou, \"Artificial magnetic conductor surfaces and their application to low-profile high-gain planar antennas\", IEEE Trans. Antennas Propagat., vol. 53, no. 1, pp. 209-215, 2005.",
+    "authors": "A. Feresidis, G. Goussetis, Shenhong Wang, J. Vardaxoglou",
+    "year": "2005",
+    "doi": "10.1109/TAP.2004.840528",
+    "url": "https://doi.org/10.1109/TAP.2004.840528"
+  },
+  "simovski2005": {
+    "citation": "C. Simovski, P. de Maagt, I. Melchakova, \"High-impedance surfaces having stable resonance with respect to polarization and incidence angle\", IEEE Trans. Antennas Propagat., vol. 53, no. 3, pp. 908-914, 2005.",
+    "authors": "C. Simovski, P. de Maagt, I. Melchakova",
+    "year": "2005",
+    "doi": "10.1109/TAP.2004.842598",
+    "url": "https://doi.org/10.1109/TAP.2004.842598"
+  },
+  "kern2005": {
+    "citation": "D. Kern, D. Werner, A. Monorchio, L. Lanuzza, M. Wilhelm, \"The design synthesis of multiband artificial magnetic conductors using high impedance frequency selective surfaces\", IEEE Trans. Antennas Propagat., vol. 53, no. 1, pp. 8-17, 2005.",
+    "authors": "D. Kern, D. Werner, A. Monorchio, L. Lanuzza, M. Wilhelm",
+    "year": "2005",
+    "doi": "10.1109/TAP.2004.840540",
+    "url": "https://doi.org/10.1109/TAP.2004.840540"
+  },
+  "mie1908": {
+    "citation": "G. Mie, \"Beiträge zur Optik trüber Medien, speziell kolloidaler Metallösungen\", Annalen der Physik, vol. 330, no. 3, pp. 377-445, 1908.",
+    "authors": "G. Mie",
+    "year": "1908",
+    "doi": "10.1002/andp.19083300302",
+    "url": "https://doi.org/10.1002/andp.19083300302"
+  },
+  "pendry1999": {
+    "citation": "J. Pendry, A. Holden, D. Robbins, W. Stewart, \"Magnetism from conductors and enhanced nonlinear phenomena\", IEEE Trans. Microwave Theory Techn., vol. 47, no. 11, pp. 2075-2084, 1999.",
+    "authors": "J. Pendry, A. Holden, D. Robbins, W. Stewart",
+    "year": "1999",
+    "doi": "10.1109/22.798002",
+    "url": "https://doi.org/10.1109/22.798002"
+  },
+  "evlyukhin2012": {
+    "citation": "A. Evlyukhin, S. Novikov, U. Zywietz, R. Eriksen, C. Reinhardt, S. Bozhevolnyi, et al., \"Demonstration of Magnetic Dipole Resonances of Dielectric Nanospheres in the Visible Region\", Nano Lett., vol. 12, no. 7, pp. 3749-3755, 2012.",
+    "authors": "A. Evlyukhin, S. Novikov, U. Zywietz, R. Eriksen, C. Reinhardt, S. Bozhevolnyi, et al.",
+    "year": "2012",
+    "doi": "10.1021/nl301594s",
+    "url": "https://doi.org/10.1021/nl301594s"
+  },
+  "kuznetsov2012": {
+    "citation": "A. Kuznetsov, A. Miroshnichenko, Y. Fu, J. Zhang, B. Luk’yanchuk, \"Magnetic light\", Sci Rep, vol. 2, no. 1, 492, 2012.",
+    "authors": "A. Kuznetsov, A. Miroshnichenko, Y. Fu, J. Zhang, B. Luk’yanchuk",
+    "year": "2012",
+    "doi": "10.1038/srep00492",
+    "url": "https://doi.org/10.1038/srep00492"
+  },
+  "kuznetsov2016": {
+    "citation": "A. Kuznetsov, A. Miroshnichenko, M. Brongersma, Y. Kivshar, B. Luk’yanchuk, \"Optically resonant dielectric nanostructures\", Science, vol. 354, no. 6314, aag2472, 2016.",
+    "authors": "A. Kuznetsov, A. Miroshnichenko, M. Brongersma, Y. Kivshar, B. Luk’yanchuk",
+    "year": "2016",
+    "doi": "10.1126/science.aag2472",
+    "url": "https://doi.org/10.1126/science.aag2472"
+  },
+  "alaee2018": {
+    "citation": "R. Alaee, C. Rockstuhl, I. Fernandez-Corbaton, \"An electromagnetic multipole expansion beyond the long-wavelength approximation\", Optics Communications, vol. 407, pp. 17-21, 2018.",
+    "authors": "R. Alaee, C. Rockstuhl, I. Fernandez-Corbaton",
+    "year": "2018",
+    "doi": "10.1016/j.optcom.2017.08.064",
+    "url": "https://doi.org/10.1016/j.optcom.2017.08.064"
+  },
+  "geffrin2012": {
+    "citation": "J. Geffrin, B. García-Cámara, R. Gómez-Medina, P. Albella, L. Froufe-Pérez, C. Eyraud, et al., \"Magnetic and electric coherence in forward- and back-scattered electromagnetic waves by a single dielectric subwavelength sphere\", Nat Commun, vol. 3, no. 1, 1171, 2012.",
+    "authors": "J. Geffrin, B. García-Cámara, R. Gómez-Medina, P. Albella, L. Froufe-Pérez, C. Eyraud, et al.",
+    "year": "2012",
+    "doi": "10.1038/ncomms2167",
+    "url": "https://doi.org/10.1038/ncomms2167"
+  },
+  "person2013": {
+    "citation": "S. Person, M. Jain, Z. Lapin, J. Sáenz, G. Wicks, L. Novotny, \"Demonstration of Zero Optical Backscattering from Single Nanoparticles\", Nano Lett., vol. 13, no. 4, pp. 1806-1809, 2013.",
+    "authors": "S. Person, M. Jain, Z. Lapin, J. Sáenz, G. Wicks, L. Novotny",
+    "year": "2013",
+    "doi": "10.1021/nl4005018",
+    "url": "https://doi.org/10.1021/nl4005018"
+  },
+  "fu2013": {
+    "citation": "Y. Fu, A. Kuznetsov, A. Miroshnichenko, Y. Yu, B. Luk’yanchuk, \"Directional visible light scattering by silicon nanoparticles\", Nat Commun, vol. 4, no. 1, 1527, 2013.",
+    "authors": "Y. Fu, A. Kuznetsov, A. Miroshnichenko, Y. Yu, B. Luk’yanchuk",
+    "year": "2013",
+    "doi": "10.1038/ncomms2538",
+    "url": "https://doi.org/10.1038/ncomms2538"
+  },
+  "staude2013": {
+    "citation": "I. Staude, A. Miroshnichenko, M. Decker, N. Fofang, S. Liu, E. Gonzales, et al., \"Tailoring Directional Scattering through Magnetic and Electric Resonances in Subwavelength Silicon Nanodisks\", ACS Nano, vol. 7, no. 9, pp. 7824-7832, 2013.",
+    "authors": "I. Staude, A. Miroshnichenko, M. Decker, N. Fofang, S. Liu, E. Gonzales, et al.",
+    "year": "2013",
+    "doi": "10.1021/nn402736f",
+    "url": "https://doi.org/10.1021/nn402736f"
+  },
+  "pfeiffer2014": {
+    "citation": "C. Pfeiffer, A. Grbic, \"Bianisotropic Metasurfaces for Optimal Polarization Control: Analysis and Synthesis\", Phys. Rev. Applied, vol. 2, no. 4, 044011, 2014.",
+    "authors": "C. Pfeiffer, A. Grbic",
+    "year": "2014",
+    "doi": "10.1103/PhysRevApplied.2.044011",
+    "url": "https://doi.org/10.1103/PhysRevApplied.2.044011"
+  },
+  "decker2015": {
+    "citation": "M. Decker, I. Staude, M. Falkner, J. Dominguez, D. Neshev, I. Brener, et al., \"High‐Efficiency Dielectric Huygens’ Surfaces\", Advanced Optical Materials, vol. 3, no. 6, pp. 813-820, 2015.",
+    "authors": "M. Decker, I. Staude, M. Falkner, J. Dominguez, D. Neshev, I. Brener, et al.",
+    "year": "2015",
+    "doi": "10.1002/adom.201400584",
+    "url": "https://doi.org/10.1002/adom.201400584"
   }
 }
