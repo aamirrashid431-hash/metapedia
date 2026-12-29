@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Adjoint Sensitivity: 2 Runs for 10⁴+ Pixels!</text>
+    <text x="178.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Exploits Lorentz reciprocity (C41) to compute exact ∂F/∂ε(r) everywhere at once</text>
+    <rect x="16" y="48" width="324" height="68" rx="5" fill="#F4F8FC" stroke="#C9DCEF"/>
+    <text x="178" y="65" text-anchor="middle" font-size="6.6" font-weight="600" fill="#2A5480">Run 1: Forward Simulation (Normal Source)</text>
+    <text x="178" y="83" text-anchor="middle" font-size="5.4" fill="#475569">Excite actual incident port → record E_fwd(r) inside design region Ω</text>
+    <text x="178" y="100" text-anchor="middle" font-size="5.0" fill="#2A5480">Outputs objective FoM F(ε) (e.g., diffraction eff. into m = +1)</text>
+
+    <rect x="16" y="126" width="324" height="68" rx="5" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="178" y="143" text-anchor="middle" font-size="6.6" font-weight="600" fill="#1B6B4A">Run 2: Adjoint Simulation (Virtual Target Source)</text>
+    <text x="178" y="161" text-anchor="middle" font-size="5.4" fill="#475569">Launch ∂F/∂E* backward from target port → record E_adj(r) inside Ω</text>
+    <text x="178" y="178" text-anchor="middle" font-size="5.0" fill="#1B6B4A">Same mesh &amp; matrix factorizations! Zero extra cost for more pixels!</text>
+
+    <rect x="16" y="204" width="324" height="68" rx="5" fill="#FBF1DE" stroke="#E0CFA8"/>
+    <text x="178" y="222" text-anchor="middle" font-size="6.3" font-weight="600" fill="#6E5227">Exact Pixelwise Gradient (Constant Cost O(1)!)</text>
+    <text x="178" y="241" text-anchor="middle" font-size="6.3" font-weight="600" fill="#162647">∂F / ∂ε(r) = 2 Re[ E_fwd(r) · E_adj(r) ]  (∀ r ∈ Ω)</text>
+    <text x="178" y="258" text-anchor="middle" font-size="5.0" fill="#8B2635">Pair with erosion/dilation filter (C82) to guarantee printable features!</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Gradient Cost: Finite-Diff vs. Adjoint Method</text>
+    <text x="185.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Simulations per optimization iteration vs. number of design pixels N_p</text><rect x="46" y="56" width="296" height="176" fill="none" stroke="#CBD5E1" stroke-width="0.9"/><line x1="46" y1="232.0" x2="342" y2="232.0" stroke="#E6E3DC" stroke-width="0.6"/><text x="41" y="234.0" text-anchor="end" font-size="5.4" fill="#475569">10^0</text><line x1="46" y1="188.0" x2="342" y2="188.0" stroke="#E6E3DC" stroke-width="0.6"/><text x="41" y="190.0" text-anchor="end" font-size="5.4" fill="#475569">10^1</text><line x1="46" y1="144.0" x2="342" y2="144.0" stroke="#E6E3DC" stroke-width="0.6"/><text x="41" y="146.0" text-anchor="end" font-size="5.4" fill="#475569">10^2</text><line x1="46" y1="100.0" x2="342" y2="100.0" stroke="#E6E3DC" stroke-width="0.6"/><text x="41" y="102.0" text-anchor="end" font-size="5.4" fill="#475569">10^3</text><line x1="46" y1="56.0" x2="342" y2="56.0" stroke="#E6E3DC" stroke-width="0.6"/><text x="41" y="58.0" text-anchor="end" font-size="5.4" fill="#475569">10^4</text><text x="46.0" y="242" text-anchor="middle" font-size="5.4" fill="#475569">10^1</text><text x="144.7" y="242" text-anchor="middle" font-size="5.4" fill="#475569">10^2</text><text x="243.3" y="242" text-anchor="middle" font-size="5.4" fill="#475569">10^3</text><text x="342.0" y="242" text-anchor="middle" font-size="5.4" fill="#475569">10^4</text><path d="M 46.00 188.00 L 342.00 56.00" fill="none" stroke="#8B2635" stroke-width="2.2" stroke-dasharray="4,2"/><path d="M 46.00 218.75 L 342.00 218.75" fill="none" stroke="#1B6B4A" stroke-width="2.3"/><text x="155" y="114" text-anchor="middle" font-size="5.2" font-weight="600" fill="#8B2635">Finite Diff.: N_p + 1 runs/step!</text><text x="200" y="212" text-anchor="middle" font-size="5.2" font-weight="600" fill="#1B6B4A">Adjoint: ALWAYS 2 runs/step! (5,000× faster @ 10⁴ px)</text><text x="194" y="254" text-anchor="middle" font-size="6.8" font-weight="600" fill="#162647">Number of Freeform Design Pixels N_p (log scale)</text><text x="14" y="144" text-anchor="middle" font-size="6.7" font-weight="600" fill="#162647" transform="rotate(-90 14 144)">Runs / Iteration (log)</text><rect x="20" y="261" width="330" height="17" rx="3" fill="#F8F6F1" stroke="#E6E3DC" stroke-width="0.6"/><text x="185" y="272" text-anchor="middle" font-size="5.1" fill="#475569">Converges locally in ~20–50 steps — ideal for one-off hero metagratings (Li et al., 2022)!</text>
+  </g>
+</svg>

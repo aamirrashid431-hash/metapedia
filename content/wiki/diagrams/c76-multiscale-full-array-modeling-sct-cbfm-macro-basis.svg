@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Bridging Infinite LPA &amp; Full-Array Solvers</text>
+    <text x="178.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">When 50×50 non-uniform panels exceed RAM, compress each cell into 1 macro-basis!</text>
+    <rect x="16" y="48" width="324" height="68" rx="5" fill="#FAF6F6" stroke="#E7C9CE"/>
+    <text x="30" y="67" font-size="6.5" font-weight="600" fill="#8B2635">1. Brute-Force 3D FEM / FDTD (Full Panel)</text>
+    <text x="30" y="83" font-size="5.3" fill="#475569">Exact mutual coupling &amp; edge effects, but 50×50 cells = 10⁷–10⁹ unknowns!</text>
+    <text x="30" y="99" font-size="5.2" fill="#8B2635">RAM &amp; runtime explode (days on HPC clusters) — unusable in design loops.</text>
+
+    <rect x="16" y="126" width="324" height="68" rx="5" fill="#FBF1DE" stroke="#E0CFA8"/>
+    <text x="30" y="145" font-size="6.5" font-weight="600" fill="#6E5227">2. Local Periodicity Approximation (LPA / Unit Cell)</text>
+    <text x="30" y="161" font-size="5.3" fill="#475569">Seconds per cell, but assumes identical infinite neighbors!</text>
+    <text x="30" y="177" font-size="5.2" fill="#6E5227">Fails at steep gradients (&gt;45°), edges &amp; sparse RIS panels (L07, C83).</text>
+
+    <rect x="16" y="204" width="324" height="68" rx="5" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="30" y="223" font-size="6.5" font-weight="600" fill="#1B6B4A">3. CBFM / Macro-Basis / SCT Domain Decomposition</text>
+    <text x="30" y="239" font-size="5.3" fill="#475569">Replace ~500 raw RWG meshes per cell with 2–6 precomputed macro-modes!</text>
+    <text x="30" y="255" font-size="5.2" fill="#1B6B4A">Cuts matrix dimension 100× → solves 50×50 full array on 1 workstation!</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Unknowns Compression: 50×50 Array Example</text>
+    <text x="185.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">2,500 cells × 500 unknowns = 1.25M raw DOFs vs. 10k CBFM macro-DOFs</text><rect x="34" y="68" width="302" height="24" rx="3" fill="#F3F1EC"/><rect x="34" y="68" width="300" height="24" rx="3" fill="#8B2635"/><text x="34" y="60" font-size="5.6" font-weight="600" fill="#8B2635">Raw MoM (500 RWG / cell):  N = 1,250,000  (complex64: 12.5 TB RAM!)</text><rect x="34" y="128" width="302" height="24" rx="3" fill="#F3F1EC"/><rect x="34" y="128" width="8" height="24" rx="2" fill="#1B6B4A"/><text x="34" y="120" font-size="5.6" font-weight="600" fill="#1B6B4A">CBFM / MBF (4 modes / cell):  N_red = 10,000  (125× smaller!)</text><rect x="34" y="182" width="302" height="24" rx="3" fill="#F3F1EC"/><rect x="34" y="182" width="3" height="24" rx="1" fill="#2A5480"/><text x="34" y="174" font-size="5.6" font-weight="600" fill="#2A5480">Dense matrix RAM cut:  (125)² = 15,625× less  (~0.8 GB complex64!)</text><rect x="20" y="220" width="330" height="54" rx="4" fill="#F8F9FC" stroke="#DCE3EE"/><text x="185" y="237" text-anchor="middle" font-size="5.9" font-weight="600" fill="#162647">Reduced System:  Z_red = J_MBFᵀ Z J_MBF</text><text x="185" y="251" text-anchor="middle" font-size="5.1" fill="#475569">Captures real inter-cell coupling &amp; finite edge truncation (C83) accurately!</text><text x="185" y="264" text-anchor="middle" font-size="4.8" fill="#647182">SCT (Surface Equivalence) &amp; MLFMM further speed up huge optical metalenses.</text>
+  </g>
+</svg>
