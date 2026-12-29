@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs>
+    <marker id="arrB" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,1 L7,4 L0,7 z" fill="#162647"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,1 L7,4 L0,7 z" fill="#8B2635"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,1 L7,4 L0,7 z" fill="#1B6B4A"/>
+    </marker>
+  </defs>
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <!-- LEFT PANEL -->
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Three Elementary Dipole Families &amp; Anapole</text>
+    <text x="178" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Poloidal currents create a polar toroidal dipole T indistinguishable in the far field from p</text>
+    <!-- ED mini card -->
+    <rect x="14" y="46" width="102" height="108" rx="5" fill="#FDF6F6" stroke="#E8C6C9"/>
+    <text x="65" y="61" text-anchor="middle" font-size="6.2" font-weight="600" fill="#8B2635">Electric Dipole (p)</text>
+    <circle cx="65" cy="96" r="22" fill="#F8E7E9" stroke="#C98A90" stroke-dasharray="3,2"/>
+    <line x1="65" y1="115" x2="65" y2="75" stroke="#8B2635" stroke-width="2.0" marker-end="url(#arrR)"/>
+    <text x="65" y="131" text-anchor="middle" font-size="5.0" fill="#475569">Linear current J</text>
+    <text x="65" y="143" text-anchor="middle" font-size="4.8" font-weight="600" fill="#8B2635">P-odd, T-even (C·m)</text>
+    <!-- MD mini card -->
+    <rect x="127" y="46" width="102" height="108" rx="5" fill="#F4F7FC" stroke="#C8D6EA"/>
+    <text x="178" y="61" text-anchor="middle" font-size="6.2" font-weight="600" fill="#1D4E89">Magnetic Dipole (m)</text>
+    <ellipse cx="178" cy="98" rx="26" ry="12" fill="none" stroke="#1D4E89" stroke-width="1.6"/>
+    <path d="M196,90 L202,96 L193,97" fill="#1D4E89"/>
+    <line x1="178" y1="98" x2="178" y2="72" stroke="#162647" stroke-width="1.9" marker-end="url(#arrB)"/>
+    <text x="178" y="131" text-anchor="middle" font-size="5.0" fill="#475569">Azimuthal loop J_φ</text>
+    <text x="178" y="143" text-anchor="middle" font-size="4.8" font-weight="600" fill="#1D4E89">P-even, T-odd (A·m²)</text>
+    <!-- TD mini card -->
+    <rect x="240" y="46" width="102" height="108" rx="5" fill="#F2F9F5" stroke="#BBDAC9"/>
+    <text x="291" y="61" text-anchor="middle" font-size="6.2" font-weight="600" fill="#1B6B4A">Toroidal Dipole (T)</text>
+    <ellipse cx="291" cy="98" rx="28" ry="16" fill="#E3F2EA" stroke="#7FB89B" stroke-width="1.1"/>
+    <ellipse cx="291" cy="98" rx="11" ry="6" fill="#F2F9F5" stroke="#7FB89B" stroke-width="1.0"/>
+    <!-- poloidal arrows left and right -->
+    <path d="M279,98 C275,85 262,85 265,98 C268,111 275,110 279,98" fill="none" stroke="#1B6B4A" stroke-width="1.3" marker-end="url(#arrG)"/>
+    <path d="M303,98 C307,85 320,85 317,98 C314,111 307,110 303,98" fill="none" stroke="#1B6B4A" stroke-width="1.3" marker-end="url(#arrG)"/>
+    <line x1="291" y1="111" x2="291" y2="75" stroke="#162647" stroke-width="1.9" marker-end="url(#arrB)"/>
+    <text x="291" y="131" text-anchor="middle" font-size="5.0" fill="#475569">Poloidal loop + m_φ ring</text>
+    <text x="291" y="143" text-anchor="middle" font-size="4.8" font-weight="600" fill="#1B6B4A">P-odd, T-even (C·m²)</text>
+    <!-- Anapole Interference box -->
+    <rect x="14" y="166" width="328" height="106" rx="5" fill="#FBF8F1" stroke="#E0CFA8"/>
+    <text x="178" y="182" text-anchor="middle" font-size="6.8" font-weight="600" fill="#6E5227">Destructive Far-Field Interference → Non-Radiating Anapole</text>
+    <!-- Left vector p, minus, right vector jk0T, equals 0 -->
+    <g transform="translate(36,196)">
+      <rect x="0" y="0" width="76" height="44" rx="4" fill="#FFFFFF" stroke="#E8C6C9"/>
+      <line x1="22" y1="30" x2="54" y2="14" stroke="#8B2635" stroke-width="2.0" marker-end="url(#arrR)"/>
+      <text x="38" y="40" text-anchor="middle" font-size="5.2" font-weight="600" fill="#8B2635">p (ED)</text>
+      <text x="89" y="26" text-anchor="middle" font-size="11" font-weight="600" fill="#162647">+</text>
+      <rect x="102" y="0" width="84" height="44" rx="4" fill="#FFFFFF" stroke="#BBDAC9"/>
+      <line x1="160" y1="14" x2="128" y2="30" stroke="#1B6B4A" stroke-width="2.0" marker-end="url(#arrG)"/>
+      <text x="144" y="40" text-anchor="middle" font-size="5.2" font-weight="600" fill="#1B6B4A">−j k₀ T (TD)</text>
+      <text x="199" y="26" text-anchor="middle" font-size="11" font-weight="600" fill="#162647">=</text>
+      <rect x="212" y="0" width="72" height="44" rx="4" fill="#162647"/>
+      <text x="248" y="19" text-anchor="middle" font-size="7.5" font-weight="700" fill="#FCFBF9">p_tot = 0</text>
+      <text x="248" y="33" text-anchor="middle" font-size="4.8" fill="#DCE8F4">Zero ED radiation!</text>
+    </g>
+    <text x="178" y="254" text-anchor="middle" font-size="5.0" fill="#475569">Under e^(+jωt): p = +j k₀ T  (≡ p + i k₀ T = 0 in e^(−iωt) optics papers)</text>
+    <text x="178" y="265" text-anchor="middle" font-size="4.9" fill="#6E5227">Near fields stay strongly trapped inside the dielectric (Q_tot capped by L13 &amp; non-ED modes).</text>
+  </g>
+  <!-- RIGHT PANEL -->
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Exact Mie n = 3.5 Anapole Zero (a₁ = 0)</text>
+    <text x="185" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Lossless Si sphere (D = 200 nm, εᵣ = 12.25): ED drops to 0 while |p| and |k₀T| stay large!</text>
+    <!-- Top λ0 axis labels -->
+    <text x="42" y="53" text-anchor="middle" font-size="4.6" fill="#647182">661</text>
+    <text x="112.2" y="53" text-anchor="middle" font-size="4.6" fill="#647182">571</text>
+    <text x="182.3" y="53" text-anchor="middle" font-size="4.6" fill="#647182">503</text>
+    <text x="252.5" y="53" text-anchor="middle" font-size="4.6" fill="#647182">449</text>
+    <text x="322.6" y="53" text-anchor="middle" font-size="4.6" fill="#647182">405 nm</text>
+    <!-- Grid lines -->
+    <line x1="42" y1="62" x2="346" y2="62" stroke="#ECEAE4" stroke-width="0.7"/>
+    <line x1="42" y1="93.6" x2="346" y2="93.6" stroke="#ECEAE4" stroke-width="0.7"/>
+    <line x1="42" y1="125.2" x2="346" y2="125.2" stroke="#ECEAE4" stroke-width="0.7"/>
+    <line x1="42" y1="156.8" x2="346" y2="156.8" stroke="#ECEAE4" stroke-width="0.7"/>
+    <line x1="42" y1="188.4" x2="346" y2="188.4" stroke="#ECEAE4" stroke-width="0.7"/>
+    <!-- Axes -->
+    <line x1="42" y1="220" x2="346" y2="220" stroke="#94A3B8" stroke-width="1.0"/>
+    <line x1="42" y1="62" x2="42" y2="220" stroke="#94A3B8" stroke-width="1.0"/>
+    <!-- Y tick labels -->
+    <text x="37" y="222" text-anchor="end" font-size="5.0" fill="#475569">0</text>
+    <text x="37" y="190.4" text-anchor="end" font-size="5.0" fill="#475569">1</text>
+    <text x="37" y="158.8" text-anchor="end" font-size="5.0" fill="#475569">2</text>
+    <text x="37" y="127.2" text-anchor="end" font-size="5.0" fill="#475569">3</text>
+    <text x="37" y="95.6" text-anchor="end" font-size="5.0" fill="#475569">4</text>
+    <text x="37" y="64" text-anchor="end" font-size="5.0" fill="#475569">5</text>
+    <text x="15" y="142" text-anchor="middle" font-size="5.6" fill="#475569" transform="rotate(-90 15 142)">Scattering Efficiency Q_sca</text>
+    <!-- X tick labels -->
+    <text x="65.4" y="231" text-anchor="middle" font-size="5.0" fill="#475569">1.00</text>
+    <text x="135.5" y="231" text-anchor="middle" font-size="5.0" fill="#475569">1.15</text>
+    <text x="205.7" y="231" text-anchor="middle" font-size="5.0" fill="#475569">1.30</text>
+    <text x="275.8" y="231" text-anchor="middle" font-size="5.0" fill="#475569">1.45</text>
+    <text x="346.0" y="231" text-anchor="middle" font-size="5.0" fill="#475569">1.60</text>
+    <text x="194" y="242" text-anchor="middle" font-size="5.5" fill="#475569">Dimensionless Size Parameter x = k₀R = πD/λ₀</text>
+    <!-- Vertical anapole guide -->
+    <line x1="229.5" y1="62" x2="229.5" y2="220" stroke="#1B6B4A" stroke-width="0.9" stroke-dasharray="3,2"/>
+    <!-- Curves -->
+    <polyline fill="none" stroke="#8B2635" stroke-width="1.6" stroke-dasharray="4,2" points="42.0,134.5 45.7,131.4 49.5,128.3 53.2,125.2 57.0,122.1 60.7,119.0 64.4,116.0 68.2,112.9 71.9,110.0 75.7,107.1 79.4,104.3 83.2,101.6 86.9,99.1 90.6,96.8 94.4,94.8 98.1,93.1 101.9,91.7 105.6,90.8 109.3,90.3 113.1,90.5 116.8,91.3 120.6,92.9 124.3,95.3 128.1,98.7 131.8,103.0 135.5,108.4 139.3,114.8 143.0,122.2 146.8,130.5 150.5,139.5 154.2,149.1 158.0,159.0 161.7,168.9 165.5,178.5 169.2,187.4 173.0,195.5 176.7,202.5 180.4,208.4 184.2,213.0 187.9,216.4 191.7,218.6 195.4,219.8 199.1,220.0 202.9,219.4 206.6,218.1 210.4,216.2 214.1,214.0 217.9,211.3 221.6,208.5 225.3,205.5 229.1,202.3 232.8,199.1 236.6,195.9 240.3,192.7 244.0,189.6 247.8,186.5 251.5,183.5 255.3,180.6 259.0,177.7 262.8,175.0 266.5,172.4 270.2,169.9 274.0,167.5 277.7,165.2 281.5,163.0 285.2,160.9 288.9,158.9 292.7,156.9 296.4,155.1 300.2,153.4 303.9,151.7 307.6,150.2 311.4,148.7 315.1,147.3 318.9,145.9 322.6,144.7 326.4,143.5 330.1,142.3 333.8,141.3 337.6,140.2 341.3,139.3 345.1,138.4"/>
+    <polyline fill="none" stroke="#1B6B4A" stroke-width="1.6" stroke-dasharray="2,2" points="42.0,219.9 45.7,219.9 49.5,219.9 53.2,219.9 57.0,219.9 60.7,220.0 64.4,220.0 68.2,220.0 71.9,220.0 75.7,220.0 79.4,220.0 83.2,220.0 86.9,220.0 90.6,220.0 94.4,220.0 98.1,219.9 101.9,219.9 105.6,219.8 109.3,219.7 113.1,219.6 116.8,219.4 120.6,219.2 124.3,218.9 128.1,218.6 131.8,218.2 135.5,217.7 139.3,217.1 143.0,216.4 146.8,215.5 150.5,214.6 154.2,213.6 158.0,212.6 161.7,211.4 165.5,210.3 169.2,209.1 173.0,207.9 176.7,206.8 180.4,205.8 184.2,204.8 187.9,203.8 191.7,203.0 195.4,202.3 199.1,201.6 202.9,201.0 206.6,200.5 210.4,200.1 214.1,199.7 217.9,199.3 221.6,199.0 225.3,198.8 229.1,198.6 232.8,198.3 236.6,198.1 240.3,198.0 244.0,197.8 247.8,197.7 251.5,197.5 255.3,197.4 259.0,197.3 262.8,197.2 266.5,197.1 270.2,197.0 274.0,196.8 277.7,196.7 281.5,196.6 285.2,196.5 288.9,196.4 292.7,196.3 296.4,196.3 300.2,196.2 303.9,196.1 307.6,196.0 311.4,195.9 315.1,195.8 318.9,195.7 322.6,195.6 326.4,195.5 330.1,195.4 333.8,195.3 337.6,195.2 341.3,195.2 345.1,195.1"/>
+    <polyline fill="none" stroke="#162647" stroke-width="2.1" points="42.0,139.7 45.7,136.6 49.5,133.4 53.2,130.1 57.0,126.8 60.7,123.4 64.4,119.9 68.2,116.4 71.9,112.8 75.7,109.3 79.4,105.6 83.2,102.1 86.9,98.5 90.6,94.9 94.4,91.5 98.1,88.2 101.9,85.0 105.6,82.1 109.3,79.4 113.1,77.1 116.8,75.3 120.6,74.1 124.3,73.5 128.1,73.6 131.8,74.7 135.5,76.8 139.3,80.0 143.0,84.4 146.8,90.1 150.5,96.9 154.2,104.8 158.0,113.6 161.7,123.2 165.5,133.3 169.2,143.5 173.0,153.7 176.7,163.5 180.4,172.7 184.2,181.1 187.9,188.7 191.7,195.3 195.4,201.0 199.1,205.8 202.9,209.7 206.6,212.9 210.4,215.3 214.1,217.2 217.9,218.5 221.6,219.3 225.3,219.8 229.1,220.0 232.8,219.9 236.6,219.6 240.3,219.1 244.0,218.6 247.8,217.9 251.5,217.1 255.3,216.3 259.0,215.4 262.8,214.5 266.5,213.6 270.2,212.7 274.0,211.8 277.7,210.9 281.5,210.1 285.2,209.2 288.9,208.4 292.7,207.6 296.4,206.9 300.2,206.1 303.9,205.4 307.6,204.7 311.4,204.1 315.1,203.5 318.9,202.9 322.6,202.3 326.4,201.8 330.1,201.3 333.8,200.8 337.6,200.3 341.3,199.9 345.1,199.5"/>
+    <!-- Key markers -->
+    <circle cx="125.2" cy="73.4" r="2.8" fill="#162647"/>
+    <text x="132.2" y="75.4" font-size="4.8" font-weight="600" fill="#162647">ED peak (x=1.128, Q=4.64)</text>
+    <circle cx="229.5" cy="220" r="3.4" fill="#FFFFFF" stroke="#1B6B4A" stroke-width="1.6"/>
+    <text x="233.5" y="114" font-size="5.0" font-weight="600" fill="#1B6B4A">Anapole a₁ = 0</text>
+    <text x="233.5" y="123" font-size="4.6" fill="#1B6B4A">x = 1.351 (465 nm)</text>
+    <text x="233.5" y="132" font-size="4.6" fill="#475569">Cartesian: x = 1.360</text>
+    <text x="233.5" y="140" font-size="4.6" fill="#475569">(Q_p ≈ Q_T = 0.69)</text>
+    <!-- Legend -->
+    <rect x="24" y="250" width="324" height="26" rx="4" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <line x1="34" y1="263" x2="52" y2="263" stroke="#162647" stroke-width="2.0"/>
+    <text x="56" y="265" font-size="4.9" fill="#162647">Exact Mie ED (a₁)</text>
+    <line x1="128" y1="263" x2="146" y2="263" stroke="#8B2635" stroke-width="1.6" stroke-dasharray="4,2"/>
+    <text x="150" y="265" font-size="4.9" fill="#8B2635">Cartesian p (ED)</text>
+    <line x1="224" y1="263" x2="242" y2="263" stroke="#1B6B4A" stroke-width="1.6" stroke-dasharray="2,2"/>
+    <text x="246" y="265" font-size="4.9" fill="#1B6B4A">Toroidal |k₀T| (TD)</text>
+  </g>
+</svg>

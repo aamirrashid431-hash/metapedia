@@ -1314,5 +1314,61 @@
     "year": "2012",
     "doi": "10.1038/nmat3292",
     "url": "https://doi.org/10.1038/nmat3292"
+  },
+  "kaelberer2010": {
+    "citation": "T. Kaelberer, V. A. Fedotov, N. Papasimakis, D. P. Tsai, N. I. Zheludev, \"Toroidal Dipolar Response in a Metamaterial\", Science, vol. 330, no. 6010, pp. 1510-1512, 2010.",
+    "authors": "T. Kaelberer, V. A. Fedotov, N. Papasimakis, D. P. Tsai, N. I. Zheludev",
+    "year": "2010",
+    "doi": "10.1126/science.1197172",
+    "url": "https://doi.org/10.1126/science.1197172"
+  },
+  "savinov2014": {
+    "citation": "V. Savinov, V. A. Fedotov, N. I. Zheludev, \"Toroidal dipolar excitation and macroscopic electromagnetic properties of metamaterials\", Phys. Rev. B, vol. 89, pp. 205112, 2014.",
+    "authors": "V. Savinov, V. A. Fedotov, N. I. Zheludev",
+    "year": "2014",
+    "doi": "10.1103/PhysRevB.89.205112",
+    "url": "https://doi.org/10.1103/PhysRevB.89.205112"
+  },
+  "papasimakis2016": {
+    "citation": "N. Papasimakis, V. A. Fedotov, V. Savinov, T. A. Raybould, N. I. Zheludev, \"Electromagnetic toroidal excitations in matter and free space\", Nature Mater., vol. 15, no. 3, pp. 263-271, 2016.",
+    "authors": "N. Papasimakis, V. A. Fedotov, V. Savinov, T. A. Raybould, N. I. Zheludev",
+    "year": "2016",
+    "doi": "10.1038/nmat4563",
+    "url": "https://doi.org/10.1038/nmat4563"
+  },
+  "brown1966": {
+    "citation": "B. R. Brown, A. W. Lohmann, \"Complex Spatial Filtering with Binary Masks\", Appl. Opt., vol. 5, no. 6, pp. 967-969, 1966.",
+    "authors": "B. R. Brown, A. W. Lohmann",
+    "year": "1966",
+    "doi": "10.1364/AO.5.000967",
+    "url": "https://doi.org/10.1364/AO.5.000967"
+  },
+  "lee1979": {
+    "citation": "W.-H. Lee, \"Binary computer-generated holograms\", Appl. Opt., vol. 18, no. 21, pp. 3661-3669, 1979.",
+    "authors": "W.-H. Lee",
+    "year": "1979",
+    "doi": "10.1364/AO.18.003661",
+    "url": "https://doi.org/10.1364/AO.18.003661"
+  },
+  "huang2018holo": {
+    "citation": "L. Huang, S. Zhang, T. Zentgraf, \"Metasurface holography: from fundamentals to applications\", Nanophotonics, vol. 7, no. 6, pp. 1169-1190, 2018.",
+    "authors": "L. Huang, S. Zhang, T. Zentgraf",
+    "year": "2018",
+    "doi": "10.1515/nanoph-2017-0118",
+    "url": "https://doi.org/10.1515/nanoph-2017-0118"
+  },
+  "overvig2019": {
+    "citation": "A. C. Overvig, S. Shrestha, S. C. Malek, M. Lu, A. Stein, C. Zheng, N. Yu, \"Dielectric metasurfaces for complete and independent control of the optical amplitude and phase\", Light Sci. Appl., vol. 8, no. 1, pp. 92, 2019.",
+    "authors": "A. C. Overvig, S. Shrestha, S. C. Malek, M. Lu, A. Stein, C. Zheng, N. Yu",
+    "year": "2019",
+    "doi": "10.1038/s41377-019-0201-7",
+    "url": "https://doi.org/10.1038/s41377-019-0201-7"
+  },
+  "kwon2018sw": {
+    "citation": "D.-H. Kwon, S. A. Tretyakov, \"Arbitrary beam control using passive lossless metasurfaces enabled by orthogonally polarized custom surface waves\", Phys. Rev. B, vol. 97, pp. 035439, 2018.",
+    "authors": "D.-H. Kwon, S. A. Tretyakov",
+    "year": "2018",
+    "doi": "10.1103/PhysRevB.97.035439",
+    "url": "https://doi.org/10.1103/PhysRevB.97.035439"
   }
 }
