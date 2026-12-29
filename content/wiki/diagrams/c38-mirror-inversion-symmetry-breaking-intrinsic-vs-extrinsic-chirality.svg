@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Intrinsic vs. Extrinsic 3D Chirality</text>
+    <text x="178.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Chirality demands NO mirror plane, NO inversion center &amp; NO improper rotation</text>
+    <rect x="16" y="48" width="324" height="106" rx="5" fill="#F4F8FC" stroke="#C9DCEF"/>
+    <text x="178" y="65" text-anchor="middle" font-size="7.0" font-weight="600" fill="#2A5480">Intrinsic Chirality (Normal Incidence θ = 0°)</text>
+    <text x="178" y="83" text-anchor="middle" font-size="5.6" fill="#162647">Structure itself lacks ALL mirror planes (e.g., 3D helix, twisted bilayer).</text>
+    <rect x="36" y="96" width="128" height="44" rx="3" fill="#FFFFFF" stroke="#2A5480" stroke-width="0.9"/>
+    <text x="100" y="114" text-anchor="middle" font-size="5.5" font-weight="600" fill="#2A5480">Twisted Bilayer (α ≠ 0,90°)</text>
+    <text x="100" y="128" text-anchor="middle" font-size="4.9" fill="#647182">Breaks z-mirror symmetry!</text>
+    <rect x="192" y="96" width="128" height="44" rx="3" fill="#FAF6F6" stroke="#8B2635" stroke-width="0.9"/>
+    <text x="256" y="114" text-anchor="middle" font-size="5.5" font-weight="600" fill="#8B2635">Single Planar Sheet (z=0)</text>
+    <text x="256" y="128" text-anchor="middle" font-size="4.9" fill="#8B2635">Always has z-mirror (NO true CD!)</text>
+
+    <rect x="16" y="166" width="324" height="106" rx="5" fill="#FBF1DE" stroke="#E0CFA8"/>
+    <text x="178" y="183" text-anchor="middle" font-size="7.0" font-weight="600" fill="#6E5227">Extrinsic Chirality (Plum et al., PRL 2009)</text>
+    <text x="178" y="201" text-anchor="middle" font-size="5.6" fill="#162647">Achiral planar SRR becomes chiral ONLY under oblique k̂ ≠ n̂!</text>
+    <text x="178" y="220" text-anchor="middle" font-size="5.5" font-weight="600" fill="#1B6B4A">Combined triad (k̂, structure mirror, surface n̂) lacks mirror plane</text>
+    <text x="178" y="236" text-anchor="middle" font-size="5.3" fill="#475569">Flipping +θ → −θ flips the sign of circular dichroism (CD(+θ) = −CD(−θ))!</text>
+    <text x="178" y="254" text-anchor="middle" font-size="5.0" fill="#647182">Works with single-layer lithographic sheets at oblique incidence.</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Symmetry Checklist for Circular Dichroism</text>
+    <text x="185.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Quick audit for C3/C4/mirror symmetry before running full-wave sweeps</text><rect x="18" y="50" width="334" height="20" rx="3" fill="#162647"/><text x="100" y="63" text-anchor="middle" font-size="5.6" font-weight="600" fill="#FFFFFF">Geometry Class</text><text x="200" y="63" text-anchor="middle" font-size="5.6" font-weight="600" fill="#FFFFFF">Normal CD (0°)</text><text x="292" y="63" text-anchor="middle" font-size="5.6" font-weight="600" fill="#FFFFFF">Oblique CD (θ ≠ 0°)</text><rect x="18" y="74" width="334" height="40" fill="#FAF6F6" stroke="#E7C9CE" stroke-width="0.6"/><text x="100" y="96" text-anchor="middle" font-size="5.4" font-weight="600" fill="#8B2635">Planar symmetric (□, ○)</text><text x="200" y="96" text-anchor="middle" font-size="5.3" fill="#8B2635">0 (forbidden)</text><text x="292" y="96" text-anchor="middle" font-size="5.3" fill="#8B2635">0</text><rect x="18" y="114" width="334" height="40" fill="#FBF1DE" stroke="#E0CFA8" stroke-width="0.6"/><text x="100" y="136" text-anchor="middle" font-size="5.4" font-weight="600" fill="#6E5227">Planar SRR (1 mirror plane)</text><text x="200" y="136" text-anchor="middle" font-size="5.3" fill="#8B2635">0 (forbidden)</text><text x="292" y="136" text-anchor="middle" font-size="5.3" font-weight="600" fill="#1B6B4A">Strong! (extrinsic)</text><rect x="18" y="154" width="334" height="40" fill="#F4F8FC" stroke="#C9DCEF" stroke-width="0.6"/><text x="100" y="176" text-anchor="middle" font-size="5.4" font-weight="600" fill="#2A5480">2D-chiral single layer</text><text x="200" y="176" text-anchor="middle" font-size="5.3" fill="#8C6D3F">CD_refl = 0 (AT only*)</text><text x="292" y="176" text-anchor="middle" font-size="5.3" font-weight="600" fill="#1B6B4A">Yes</text><rect x="18" y="194" width="334" height="40" fill="#F4FAF6" stroke="#C3DDD0" stroke-width="0.6"/><text x="100" y="216" text-anchor="middle" font-size="5.4" font-weight="600" fill="#1B6B4A">3D-chiral / twisted bilayer</text><text x="200" y="216" text-anchor="middle" font-size="5.3" font-weight="600" fill="#1B6B4A">Strong! (intrinsic)</text><text x="292" y="216" text-anchor="middle" font-size="5.3" font-weight="600" fill="#1B6B4A">Strong</text><text x="185" y="253" text-anchor="middle" font-size="5.1" fill="#475569">CD = (T_RCP − T_LCP) / (T_RCP + T_LCP)  or  A_RCP − A_LCP (chiral absorber)</text><text x="185" y="267" text-anchor="middle" font-size="4.8" fill="#647182">*Adding substrate/PEC breaks z-mirror symmetry and enables lossy 2D-chiral CD.</text>
+  </g>
+</svg>

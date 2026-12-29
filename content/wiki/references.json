@@ -1272,5 +1272,26 @@
     "year": "2017",
     "doi": "10.1038/nphoton.2017.142",
     "url": "https://doi.org/10.1038/nphoton.2017.142"
+  },
+  "allen1992": {
+    "citation": "L. Allen, M. W. Beijersbergen, R. J. C. Spreeuw, J. P. Woerdman, \"Orbital angular momentum of light and the transformation of Laguerre-Gaussian laser modes\", Phys. Rev. A, vol. 45, no. 11, pp. 8185-8189, 1992.",
+    "authors": "L. Allen, M. W. Beijersbergen, R. J. C. Spreeuw, J. P. Woerdman",
+    "year": "1992",
+    "doi": "10.1103/physreva.45.8185",
+    "url": "https://doi.org/10.1103/physreva.45.8185"
+  },
+  "khorasaninejad2017": {
+    "citation": "M. Khorasaninejad, F. Capasso, \"Metalenses: Versatile multifunctional photonic components\", Science, vol. 358, no. 6367, pp. eaam8100, 2017.",
+    "authors": "M. Khorasaninejad, F. Capasso",
+    "year": "2017",
+    "doi": "10.1126/science.aam8100",
+    "url": "https://doi.org/10.1126/science.aam8100"
+  },
+  "plum2009": {
+    "citation": "E. Plum, X. Liu, V. A. Fedotov, Y. Chen, D. P. Tsai, N. I. Zheludev, \"Metamaterials: Optical Activity without Chirality\", Phys. Rev. Lett., vol. 102, no. 11, pp. 113902, 2009.",
+    "authors": "E. Plum, X. Liu, V. A. Fedotov, Y. Chen, D. P. Tsai, N. I. Zheludev",
+    "year": "2009",
+    "doi": "10.1103/physrevlett.102.113902",
+    "url": "https://doi.org/10.1103/physrevlett.102.113902"
   }
 }

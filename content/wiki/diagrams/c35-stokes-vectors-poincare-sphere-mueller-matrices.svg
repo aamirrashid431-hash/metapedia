@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Poincaré Sphere Polarization Map</text>
+    <text x="178.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Every pure polarization sits on the unit sphere (S₁² + S₂² + S₃² = S₀²)</text>
+    <rect x="16" y="48" width="324" height="162" rx="5" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <circle cx="178" cy="128" r="56" fill="#FFFFFF" stroke="#162647" stroke-width="1.4"/>
+    <ellipse cx="178" cy="128" rx="56" ry="17" fill="none" stroke="#2A5480" stroke-width="1.1" stroke-dasharray="3,2"/>
+    <ellipse cx="178" cy="128" rx="19" ry="56" fill="none" stroke="#CBD5E1" stroke-width="0.9"/>
+    <!-- Cardinal points -->
+    <circle cx="178" cy="72" r="3.4" fill="#1B6B4A"/><text x="178" y="63" text-anchor="middle" font-size="5.6" font-weight="600" fill="#1B6B4A">RCP (+S₃)</text>
+    <circle cx="178" cy="184" r="3.4" fill="#8B2635"/><text x="178" y="198" text-anchor="middle" font-size="5.6" font-weight="600" fill="#8B2635">LCP (−S₃)</text>
+    <circle cx="122" cy="128" r="3.0" fill="#2A5480"/><text x="98" y="130" text-anchor="middle" font-size="5.3" font-weight="600" fill="#2A5480">V (−S₁)</text>
+    <circle cx="234" cy="128" r="3.0" fill="#2A5480"/><text x="258" y="130" text-anchor="middle" font-size="5.3" font-weight="600" fill="#2A5480">H (+S₁)</text>
+    <circle cx="195" cy="142" r="2.8" fill="#8C6D3F"/><text x="220" y="152" font-size="4.9" fill="#8C6D3F">+45° (+S₂)</text>
+    <line x1="178" y1="128" x2="218" y2="95" stroke="#162647" stroke-width="1.5"/>
+    <circle cx="218" cy="95" r="2.8" fill="#162647"/><text x="242" y="92" font-size="4.8" fill="#162647">Elliptical</text>
+    <rect x="16" y="218" width="324" height="54" rx="5" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="178" y="235" text-anchor="middle" font-size="6.1" font-weight="600" fill="#1B6B4A">Degree of Polarization (DoP) Handles Real Noise!</text>
+    <text x="178" y="250" text-anchor="middle" font-size="5.8" fill="#162647">DoP = √(S₁² + S₂² + S₃²) / S₀ ∈ [0, 1]   (Jones only covers DoP = 1!)</text>
+    <text x="178" y="263" text-anchor="middle" font-size="5.0" fill="#475569">Points INSIDE sphere represent partially polarized or depolarized waves.</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Stokes Vector &amp; 4×4 Mueller Calculus</text>
+    <text x="185.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Intensity-only measurable states: S_out = M · S_in</text><rect x="18" y="50" width="334" height="72" rx="4" fill="#F4F8FC" stroke="#C9DCEF"/><text x="185" y="67" text-anchor="middle" font-size="6.5" font-weight="600" fill="#2A5480">Four Measurable Stokes Parameters</text><text x="34" y="83" font-size="5.4" fill="#162647">S₀ = I_H + I_V   (total power)          S₁ = I_H − I_V   (H/V balance)</text><text x="34" y="98" font-size="5.4" fill="#162647">S₂ = I_+45 − I_−45   (diagonal)      S₃ = I_RCP − I_LCP   (circularity)</text><text x="185" y="113" text-anchor="middle" font-size="4.9" fill="#647182">Directly measured with 4 analyzer/polarizer power readings — zero phase needed!</text><rect x="18" y="132" width="334" height="20" rx="3" fill="#162647"/><text x="74" y="145" text-anchor="middle" font-size="5.6" font-weight="600" fill="#FFFFFF">State</text><text x="190" y="145" text-anchor="middle" font-size="5.6" font-weight="600" fill="#FFFFFF">Normalized Stokes [S₀,S₁,S₂,S₃]</text><text x="308" y="145" text-anchor="middle" font-size="5.6" font-weight="600" fill="#FFFFFF">Sphere</text><rect x="18" y="155" width="334" height="28" fill="#F8F9FC" stroke="#DCE3EE" stroke-width="0.6"/><text x="74" y="172" text-anchor="middle" font-size="5.5" font-weight="600" fill="#2A5480">Horizontal</text><text x="190" y="172" text-anchor="middle" font-size="5.5" fill="#162647">[1, +1, 0, 0]</text><text x="308" y="172" text-anchor="middle" font-size="5.2" fill="#475569">Equator</text><rect x="18" y="183" width="334" height="28" fill="#F4FAF6" stroke="#C3DDD0" stroke-width="0.6"/><text x="74" y="200" text-anchor="middle" font-size="5.5" font-weight="600" fill="#1B6B4A">RCP</text><text x="190" y="200" text-anchor="middle" font-size="5.5" fill="#162647">[1, 0, 0, +1]</text><text x="308" y="200" text-anchor="middle" font-size="5.2" fill="#475569">North Pole</text><rect x="18" y="211" width="334" height="28" fill="#FAF6F6" stroke="#E7C9CE" stroke-width="0.6"/><text x="74" y="228" text-anchor="middle" font-size="5.5" font-weight="600" fill="#8B2635">Unpolarized</text><text x="190" y="228" text-anchor="middle" font-size="5.5" fill="#162647">[1, 0, 0, 0]</text><text x="308" y="228" text-anchor="middle" font-size="5.2" fill="#8B2635">Center (DoP=0)</text><text x="185" y="259" text-anchor="middle" font-size="5.2" fill="#162647">Link to Jones matrix J (C34):  M = A (J ⊗ J*) A⁻¹   (4×4 real matrix)</text><text x="185" y="272" text-anchor="middle" font-size="4.9" fill="#647182">QWP rotates equator (+45°) cleanly to North/South pole (S₂ → S₃).</text>
+  </g>
+</svg>

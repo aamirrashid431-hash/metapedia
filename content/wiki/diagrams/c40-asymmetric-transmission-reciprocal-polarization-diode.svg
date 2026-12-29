@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Reciprocal Asymmetric Transmission (AT)</text>
+    <text x="178.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Fedotov et al. (PRL 2006): Δ = |t_xy|² − |t_yx|² ≠ 0 with S = Sᵀ!</text>
+    <rect x="16" y="48" width="324" height="106" rx="5" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="178" y="65" text-anchor="middle" font-size="6.8" font-weight="600" fill="#1B6B4A">Forward (+z): x-polarized wave enters</text>
+    <line x1="36" y1="98" x2="148" y2="98" stroke="#2A5480" stroke-width="2.0"/><polygon points="148,98 140,94 140,102" fill="#2A5480"/>
+    <text x="90" y="90" text-anchor="middle" font-size="5.4" font-weight="600" fill="#2A5480">E_x in (100%)</text>
+    <rect x="150" y="76" width="56" height="52" rx="4" fill="#162647"/>
+    <text x="178" y="100" text-anchor="middle" font-size="5.3" font-weight="600" fill="#FFFFFF">AT Sheet</text>
+    <text x="178" y="111" text-anchor="middle" font-size="4.6" fill="#DCE8F4">t_yx = 0.9</text>
+    <line x1="208" y1="98" x2="318" y2="98" stroke="#1B6B4A" stroke-width="2.2"/><polygon points="318,98 310,94 310,102" fill="#1B6B4A"/>
+    <text x="266" y="90" text-anchor="middle" font-size="5.4" font-weight="600" fill="#1B6B4A">E_y out (81%!)</text>
+    <text x="178" y="143" text-anchor="middle" font-size="5.0" fill="#475569">Forward converts x → y cleanly! (T_total,x = 81%)</text>
+
+    <rect x="16" y="166" width="324" height="106" rx="5" fill="#FAF6F6" stroke="#E7C9CE"/>
+    <text x="178" y="183" text-anchor="middle" font-size="6.8" font-weight="600" fill="#8B2635">Backward (−z): SAME x-polarized wave enters</text>
+    <line x1="318" y1="216" x2="208" y2="216" stroke="#2A5480" stroke-width="2.0"/><polygon points="208,216 216,212 216,220" fill="#2A5480"/>
+    <text x="266" y="208" text-anchor="middle" font-size="5.4" font-weight="600" fill="#2A5480">E_x in (100%)</text>
+    <rect x="150" y="194" width="56" height="52" rx="4" fill="#162647"/>
+    <text x="178" y="218" text-anchor="middle" font-size="5.3" font-weight="600" fill="#FFFFFF">AT Sheet</text>
+    <text x="178" y="229" text-anchor="middle" font-size="4.6" fill="#F9E7E9">t_xy = 0.1</text>
+    <line x1="148" y1="216" x2="54" y2="216" stroke="#8B2635" stroke-width="1.2" stroke-dasharray="3,2"/>
+    <text x="90" y="208" text-anchor="middle" font-size="5.4" font-weight="600" fill="#8B2635">E_y out (1%!)</text>
+    <text x="178" y="261" text-anchor="middle" font-size="5.0" font-weight="600" fill="#8B2635">Backward y → x IS 81%! NOT a true isolator (L09)!</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">4×4 Reciprocal Scattering Proof (L09)</text>
+    <text x="185.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Backward matrix obeys T_b = [t_xx, −t_yx; −t_xy, t_yy]</text><rect x="18" y="50" width="334" height="86" rx="5" fill="#F8F9FC" stroke="#DCE3EE"/><text x="185" y="68" text-anchor="middle" font-size="6.4" font-weight="600" fill="#162647">Why Δ_lin ≠ 0 Satisfies Lorentz Reciprocity</text><text x="185" y="88" text-anchor="middle" font-size="6.2" font-weight="600" fill="#2A5480">T_fwd = [t_xx, t_xy; t_yx, t_yy]   ⇒   T_bwd = [t_xx, −t_yx; −t_xy, t_yy]</text><text x="185" y="107" text-anchor="middle" font-size="5.5" fill="#162647">Δ_lin = |t_xy|² − |t_yx|² = −(T_fwd,x − T_bwd,x)</text><text x="185" y="123" text-anchor="middle" font-size="5.0" fill="#475569">Because off-diagonals SWAP, x-in differs fwd vs. bwd while S = Sᵀ holds!</text><rect x="18" y="148" width="334" height="124" rx="5" fill="#FBF1DE" stroke="#E0CFA8"/><text x="185" y="167" text-anchor="middle" font-size="6.4" font-weight="600" fill="#6E5227">Paper-Review Red Flag: "Passive Optical Diode / Isolator"</text><text x="32" y="186" font-size="5.4" fill="#8B2635">✗ Claim: "Passive chiral sheet blocks backward wave → isolator!"</text><text x="32" y="203" font-size="5.4" fill="#1B6B4A">✓ Reality: Only blocks fixed E_x; backward E_y passes at 81%!</text><text x="32" y="220" font-size="5.4" fill="#162647">• Check total matrix trace: |T_fwd,x|² + |T_fwd,y|² ≡ |T_bwd,x|² + |T_bwd,y|²</text><text x="32" y="237" font-size="5.4" fill="#162647">• True isolator requires magnetic bias, nonlinearity, or STC (C41, C68)!</text><text x="32" y="254" font-size="5.1" fill="#647182">Max |Δ_lin| = 1.0 (requires t_xx = t_yy = 0, |t_yx| = 1, |t_xy| = 0).</text>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Allocating Scarce Rozanov Area Budget</text>
+    <text x="178.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Same 2.4 mm FR-4: impossible continuous 2–18 GHz vs. legal 5-band notches!</text>
+    <rect x="16" y="48" width="324" height="106" rx="5" fill="#FAF6F6" stroke="#E7C9CE"/>
+    <text x="178" y="65" text-anchor="middle" font-size="6.8" font-weight="600" fill="#8B2635">Impossible: Continuous 2–18 GHz (−10 dB) on 2.4 mm FR-4</text>
+    <rect x="34" y="78" width="288" height="32" rx="3" fill="#8B2635" opacity="0.22" stroke="#8B2635" stroke-width="1.0"/>
+    <text x="178" y="97" text-anchor="middle" font-size="6.0" font-weight="600" fill="#8B2635">Δλ = 149.9 − 16.7 = 133.2 mm → d_min = 7.77 mm &gt; 2.4 mm!</text>
+    <text x="178" y="128" text-anchor="middle" font-size="5.3" fill="#475569">Violates Rozanov L01 by 3.2×! Physically impossible for any passive</text>
+    <text x="178" y="141" text-anchor="middle" font-size="5.3" fill="#475569">non-magnetic pattern on 2.4 mm FR-4 (regardless of AI/topology opt.!).</text>
+
+    <rect x="16" y="166" width="324" height="106" rx="5" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="178" y="183" text-anchor="middle" font-size="6.8" font-weight="600" fill="#1B6B4A">Legal: 5 Discrete 2%-FBW Bands (3, 6, 9, 13, 17 GHz)</text>
+    <rect x="34" y="196" width="288" height="32" rx="3" fill="#FFFFFF" stroke="#C3DDD0" stroke-width="1.0"/>
+    <rect x="50" y="196" width="9" height="32" fill="#1B6B4A"/><rect x="104" y="196" width="9" height="32" fill="#1B6B4A"/>
+    <rect x="158" y="196" width="9" height="32" fill="#1B6B4A"/><rect x="220" y="196" width="9" height="32" fill="#1B6B4A"/>
+    <rect x="282" y="196" width="9" height="32" fill="#1B6B4A"/>
+    <text x="178" y="246" text-anchor="middle" font-size="5.8" font-weight="600" fill="#1B6B4A">Σ Δλ = 4.48 mm → d_min = 0.26 mm ≪ 2.4 mm (LEGAL!)</text>
+    <text x="178" y="261" text-anchor="middle" font-size="5.1" fill="#475569">Reflective "white space" between bands costs zero Rozanov area (Rashid 2026)!</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Rozanov Minimum Thickness Budget Audit</text>
+    <text x="185.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">d_min = |S₁₁,dB| · Δλ_active / 171.45  (non-magnetic, μ_s = 1)</text><rect x="36" y="70" width="298" height="22" rx="3" fill="#F3F1EC"/><rect x="36" y="70" width="290" height="22" rx="3" fill="#8B2635"/><text x="36" y="63" font-size="5.6" font-weight="600" fill="#8B2635">Continuous 2–18 GHz (−10 dB):  d_min = 7.77 mm  (FAIL vs. 2.4 mm!)</text><rect x="36" y="124" width="298" height="22" rx="3" fill="#F3F1EC"/><rect x="36" y="124" width="131" height="22" rx="3" fill="#2A5480"/><text x="36" y="117" font-size="5.6" font-weight="600" fill="#2A5480">Continuous X-band 8–12 GHz:  d_min = 0.73 mm  (fits 1.6 mm FR-4!)</text><rect x="36" y="178" width="298" height="22" rx="3" fill="#F3F1EC"/><rect x="36" y="178" width="10" height="22" rx="2" fill="#1B6B4A"/><text x="36" y="171" font-size="5.6" font-weight="600" fill="#1B6B4A">5 discrete 2%-FBW bands (3–17 GHz):  d_min = 0.26 mm  (fits easily!)</text><line x1="125.4" y1="54" x2="125.4" y2="212" stroke="#162647" stroke-width="1.4" stroke-dasharray="3,2"/><text x="125.4" y="224" text-anchor="middle" font-size="5.2" font-weight="600" fill="#162647">2.4 mm FR-4 limit</text><rect x="20" y="236" width="330" height="38" rx="4" fill="#FBF1DE" stroke="#E0CFA8"/><text x="185" y="252" text-anchor="middle" font-size="5.5" font-weight="600" fill="#6E5227">Reviewer Check: Never confuse "2–18 GHz multi-band" with UWB!</text><text x="185" y="265" text-anchor="middle" font-size="5.0" fill="#475569">Only integrate Δλ where |S₁₁| &lt; −10 dB — empty gaps are free under L01.</text>
+  </g>
+</svg>

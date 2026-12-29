@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Dense Gradient vs. Sparse Metagrating</text>
+    <text x="178.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Ra'di et al. (PRL 2017): 1–2 optimized scatterers per period Λ beat 8-cell LPA!</text>
+    <rect x="16" y="48" width="324" height="98" rx="5" fill="#FAF6F6" stroke="#E7C9CE"/>
+    <text x="178" y="64" text-anchor="middle" font-size="6.6" font-weight="600" fill="#8B2635">Conventional Phase-Gradient Supercell (LPA, 8 cells/Λ)</text>
+    <rect x="34" y="76" width="28" height="24" fill="#DCE8F4" stroke="#2A5480"/><rect x="70" y="76" width="28" height="24" fill="#B5CEE7" stroke="#2A5480"/>
+    <rect x="106" y="76" width="28" height="24" fill="#8FB4DA" stroke="#2A5480"/><rect x="142" y="76" width="28" height="24" fill="#6999CD" stroke="#2A5480"/>
+    <rect x="178" y="76" width="28" height="24" fill="#4A7EB5" stroke="#2A5480"/><rect x="214" y="76" width="28" height="24" fill="#326397" stroke="#2A5480"/>
+    <rect x="250" y="76" width="28" height="24" fill="#214672" stroke="#2A5480"/><rect x="286" y="76" width="28" height="24" fill="#162647" stroke="#2A5480"/>
+    <text x="178" y="117" text-anchor="middle" font-size="5.2" fill="#475569">Tiny gaps, heavy fabrication limits, &amp; impedance mismatch caps 70° eff. at ~60–75%!</text>
+    <text x="178" y="131" text-anchor="middle" font-size="4.9" fill="#8B2635">Assumes local periodicity (fails at steep angles, L07 / C25!)</text>
+
+    <rect x="16" y="158" width="324" height="114" rx="5" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="178" y="175" text-anchor="middle" font-size="6.6" font-weight="600" fill="#1B6B4A">Metagrating (Sparse Period Λ = λ₀ / sin θ_r)</text>
+    <rect x="34" y="188" width="288" height="14" rx="2" fill="#162647"/>
+    <rect x="100" y="191" width="18" height="22" fill="#8C6D3F" stroke="#162647" stroke-width="0.8"/>
+    <rect x="234" y="195" width="24" height="18" fill="#1B6B4A" stroke="#162647" stroke-width="0.8"/>
+    <text x="178" y="232" text-anchor="middle" font-size="5.3" font-weight="600" fill="#162647">Only 3 propagating orders: m = −1, 0, +1 (all |m| ≥ 2 evanescent!)</text>
+    <text x="178" y="247" text-anchor="middle" font-size="5.2" fill="#1B6B4A">Exact analytical cancellation zeroes m = 0 and m = −1 → ~99% into m = +1!</text>
+    <text x="178" y="261" text-anchor="middle" font-size="4.9" fill="#647182">Relaxed PCB features (mm-scale) — zero extreme sub-λ gaps!</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">10 GHz 0° → 70° Floquet Order Map</text>
+    <text x="185.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Macro-period Λ = 31.90 mm eliminates all |m| ≥ 2 orders</text><rect x="18" y="50" width="334" height="156" rx="5" fill="#F8F9FC" stroke="#DCE3EE"/><line x1="185" y1="188" x2="185" y2="66" stroke="#CBD5E1" stroke-width="1.0" stroke-dasharray="3,2"/><line x1="36" y1="188" x2="334" y2="188" stroke="#162647" stroke-width="2.4"/><line x1="185" y1="188" x2="310" y2="142" stroke="#1B6B4A" stroke-width="3.0"/><text x="278" y="136" text-anchor="middle" font-size="5.8" font-weight="600" fill="#1B6B4A">m = +1 (+70°, ~99%)</text><line x1="185" y1="188" x2="185" y2="86" stroke="#8B2635" stroke-width="1.4" stroke-dasharray="3,3"/><text x="185" y="79" text-anchor="middle" font-size="5.2" font-weight="600" fill="#8B2635">m = 0 cancelled (0%)</text><line x1="185" y1="188" x2="60" y2="142" stroke="#8B2635" stroke-width="1.4" stroke-dasharray="3,3"/><text x="90" y="136" text-anchor="middle" font-size="5.2" font-weight="600" fill="#8B2635">m = −1 cancelled (0%)</text><text x="185" y="199" text-anchor="middle" font-size="5.0" fill="#475569">Λ = λ₀ / sin 70° = 31.90 mm (sin θ_±2 = ±1.88 → evanescent!)</text><rect x="18" y="216" width="334" height="56" rx="5" fill="#FBF1DE" stroke="#E0CFA8"/><text x="185" y="233" text-anchor="middle" font-size="6.2" font-weight="600" fill="#6E5227">Why Metagratings Beat Naive Phase-Gradient Sheets</text><text x="185" y="248" text-anchor="middle" font-size="5.3" fill="#475569">Each order m requires 1 complex DOF → only 2 scatterers/period needed to zero</text><text x="185" y="261" text-anchor="middle" font-size="5.3" fill="#475569">unwanted orders, naturally accounting for full mutual coupling (no LPA error)!</text>
+  </g>
+</svg>
