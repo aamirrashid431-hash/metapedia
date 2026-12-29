@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Babinet Duality &amp; Self-Complementary Sheet</text>
+    <text x="178.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Swap metal ↔ air and rotate polarization 90°: Z_patch · Z_slot = η₀²/4</text>
+    <rect x="16" y="48" width="324" height="114" rx="5" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <g transform="translate(36,64)">
+      <rect x="0" y="0" width="66" height="66" fill="#FFFFFF" stroke="#2A5480"/>
+      <rect x="15" y="15" width="36" height="36" fill="#8C6D3F"/>
+      <text x="33" y="80" text-anchor="middle" font-size="5.3" font-weight="600" fill="#2A5480">Patch (Z_p)</text>
+    </g>
+    <text x="128" y="101" text-anchor="middle" font-size="14" fill="#162647">⇄</text>
+    <g transform="translate(154,64)">
+      <rect x="0" y="0" width="66" height="66" fill="#162647" stroke="#162647"/>
+      <rect x="15" y="15" width="36" height="36" fill="#FFFFFF"/>
+      <text x="33" y="80" text-anchor="middle" font-size="5.3" font-weight="600" fill="#1B6B4A">Slot (Z_s)</text>
+    </g>
+    <text x="242" y="101" text-anchor="middle" font-size="11" fill="#8C6D3F">⇒</text>
+    <g transform="translate(262,64)">
+      <rect x="0" y="0" width="33" height="33" fill="#162647"/><rect x="33" y="0" width="33" height="33" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.6"/>
+      <rect x="0" y="33" width="33" height="33" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.6"/><rect x="33" y="33" width="33" height="33" fill="#162647"/>
+      <text x="33" y="80" text-anchor="middle" font-size="5.1" font-weight="600" fill="#8B2635">Self-comp.</text>
+    </g>
+    <rect x="16" y="172" width="324" height="100" rx="5" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="178" y="191" text-anchor="middle" font-size="7.1" font-weight="600" fill="#1B6B4A">Exact Free-Space Impedance Relation</text>
+    <text x="178" y="210" text-anchor="middle" font-size="7.4" font-weight="600" fill="#162647">Z_patch(ω) · Z_slot(ω) = η₀² / 4 ≈ (188.37 Ω)²</text>
+    <text x="178" y="229" text-anchor="middle" font-size="5.4" fill="#475569">Self-complementary (50% metal = own inverse):  Z = η₀/2 = 188.4 Ω/sq</text>
+    <text x="178" y="244" text-anchor="middle" font-size="5.3" fill="#8B2635">With substrate ε_r: replace η₀²/4 → η₀² / [2(1 + ε_r)] (approx.)</text>
+    <text x="178" y="259" text-anchor="middle" font-size="5.0" fill="#647182">Valid for infinitely thin PEC sheets; thick metal or loss breaks exact duality.</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Babinet Inversion Calculator (Free Space)</text>
+    <text x="185.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Exact impedance mapping Z_slot = (188.37 Ω)² / Z_patch</text><rect x="18" y="50" width="334" height="22" rx="3" fill="#162647"/><text x="72" y="64" text-anchor="middle" font-size="5.8" font-weight="600" fill="#FFFFFF">Patch Impedance Z_p</text><text x="185" y="64" text-anchor="middle" font-size="5.8" font-weight="600" fill="#FFFFFF">Slot Dual Z_s</text><text x="294" y="64" text-anchor="middle" font-size="5.8" font-weight="600" fill="#FFFFFF">Filter Role Swap</text><rect x="18" y="76" width="334" height="42" rx="3" fill="#F4F8FC" stroke="#C9DCEF" stroke-width="0.6"/><text x="72" y="99" text-anchor="middle" font-size="5.7" font-weight="600" fill="#2A5480">+j100 Ω (ind.)</text><text x="185" y="99" text-anchor="middle" font-size="5.7" font-weight="600" fill="#1B6B4A">−j354.8 Ω (cap.)</text><text x="294" y="99" text-anchor="middle" font-size="5.3" fill="#475569">Inductive ↔ Capacitive</text><rect x="18" y="122" width="334" height="42" rx="3" fill="#F4FAF6" stroke="#C3DDD0" stroke-width="0.6"/><text x="72" y="145" text-anchor="middle" font-size="5.7" font-weight="600" fill="#2A5480">50 + j100 Ω</text><text x="185" y="145" text-anchor="middle" font-size="5.7" font-weight="600" fill="#1B6B4A">141.9 − j283.9 Ω</text><text x="294" y="145" text-anchor="middle" font-size="5.3" fill="#475569">Lossy dual sheet</text><rect x="18" y="168" width="334" height="42" rx="3" fill="#FBF1DE" stroke="#E0CFA8" stroke-width="0.6"/><text x="72" y="191" text-anchor="middle" font-size="5.7" font-weight="600" fill="#6E5227">188.4 Ω (self-comp.)</text><text x="185" y="191" text-anchor="middle" font-size="5.7" font-weight="600" fill="#8B2635">188.4 Ω (exact!)</text><text x="294" y="191" text-anchor="middle" font-size="5.3" fill="#6E5227">A = 50% cap (L06!)</text><rect x="18" y="214" width="334" height="42" rx="3" fill="#FAF6F6" stroke="#E7C9CE" stroke-width="0.6"/><text x="72" y="237" text-anchor="middle" font-size="5.7" font-weight="600" fill="#8B2635">0 Ω (short / notch)</text><text x="185" y="237" text-anchor="middle" font-size="5.7" font-weight="600" fill="#1B6B4A">∞ Ω (open / pass)</text><text x="294" y="237" text-anchor="middle" font-size="5.3" fill="#475569">Bandstop ↔ Bandpass</text><text x="185" y="272" text-anchor="middle" font-size="5.1" fill="#647182">Also applies to 90°-rotated linear polarization: T_patch(E_x) + T_slot(E_y) = 1</text>
+  </g>
+</svg>

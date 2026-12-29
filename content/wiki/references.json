@@ -1251,5 +1251,26 @@
     "year": "1989",
     "doi": "10.1109/19.32194",
     "url": "https://doi.org/10.1109/19.32194"
+  },
+  "miroshnichenko2010": {
+    "citation": "A. E. Miroshnichenko, S. Flach, Y. S. Kivshar, \"Fano resonances in nanoscale structures\", Rev. Mod. Phys., vol. 82, no. 3, pp. 2257-2298, 2010.",
+    "authors": "A. E. Miroshnichenko, S. Flach, Y. S. Kivshar",
+    "year": "2010",
+    "doi": "10.1103/revmodphys.82.2257",
+    "url": "https://doi.org/10.1103/revmodphys.82.2257"
+  },
+  "foster1924": {
+    "citation": "R. M. Foster, \"A Reactance Theorem\", Bell System Technical Journal, vol. 3, no. 2, pp. 259-267, 1924.",
+    "authors": "R. M. Foster",
+    "year": "1924",
+    "doi": "10.1002/j.1538-7305.1924.tb01358.x",
+    "url": "https://doi.org/10.1002/j.1538-7305.1924.tb01358.x"
+  },
+  "limonov2017": {
+    "citation": "M. F. Limonov, M. V. Rybin, A. N. Poddubny, Y. S. Kivshar, \"Fano resonances in photonics\", Nature Photon, vol. 11, no. 9, pp. 543-554, 2017.",
+    "authors": "M. F. Limonov, M. V. Rybin, A. N. Poddubny, Y. S. Kivshar",
+    "year": "2017",
+    "doi": "10.1038/nphoton.2017.142",
+    "url": "https://doi.org/10.1038/nphoton.2017.142"
   }
 }
