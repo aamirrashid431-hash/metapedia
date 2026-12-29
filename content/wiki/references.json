@@ -1293,5 +1293,26 @@
     "year": "2009",
     "doi": "10.1103/physrevlett.102.113902",
     "url": "https://doi.org/10.1103/physrevlett.102.113902"
+  },
+  "pendry2004": {
+    "citation": "J. B. Pendry, L. Martín-Moreno, F. J. Garcia-Vidal, \"Mimicking Surface Plasmons with Structured Surfaces\", Science, vol. 305, no. 5685, pp. 847-848, 2004.",
+    "authors": "J. B. Pendry, L. Martín-Moreno, F. J. Garcia-Vidal",
+    "year": "2004",
+    "doi": "10.1126/science.1098999",
+    "url": "https://doi.org/10.1126/science.1098999"
+  },
+  "fong2010": {
+    "citation": "B. H. Fong, J. S. Colburn, J. J. Ottusch, J. L. Visher, D. F. Sievenpiper, \"Scalar and Tensor Holographic Artificial Impedance Surfaces\", IEEE Trans. Antennas Propagat., vol. 58, no. 10, pp. 3212-3221, 2010.",
+    "authors": "B. H. Fong, J. S. Colburn, J. J. Ottusch, J. L. Visher, D. F. Sievenpiper",
+    "year": "2010",
+    "doi": "10.1109/tap.2010.2055812",
+    "url": "https://doi.org/10.1109/tap.2010.2055812"
+  },
+  "sun2012": {
+    "citation": "S. Sun, Q. He, S. Xiao, Q. Xu, X. Li, L. Zhou, \"Gradient-index meta-surfaces as a bridge linking propagating waves and surface waves\", Nature Mater, vol. 11, no. 5, pp. 426-431, 2012.",
+    "authors": "S. Sun, Q. He, S. Xiao, Q. Xu, X. Li, L. Zhou",
+    "year": "2012",
+    "doi": "10.1038/nmat3292",
+    "url": "https://doi.org/10.1038/nmat3292"
   }
 }

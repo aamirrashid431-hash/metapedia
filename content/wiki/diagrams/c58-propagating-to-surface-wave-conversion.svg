@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Pushing Waves Beyond the Light Line</text>
+    <text x="178.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Sun et al. (Nat. Mater. 2012): dΦ/dx > k₀ traps incident free-space waves!</text>
+    <rect x="16" y="48" width="324" height="142" rx="5" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <line x1="150" y1="62" x2="150" y2="148" stroke="#CBD5E1" stroke-width="1.0" stroke-dasharray="3,2"/>
+    <line x1="36" y1="148" x2="320" y2="148" stroke="#162647" stroke-width="3.0"/>
+    <!-- Incident beam -->
+    <line x1="94" y1="72" x2="150" y2="146" stroke="#2A5480" stroke-width="2.2"/>
+    <text x="92" y="102" text-anchor="middle" font-size="5.3" font-weight="600" fill="#2A5480">Propagating</text>
+    <text x="92" y="112" text-anchor="middle" font-size="5.0" fill="#2A5480">k_x = k₀ sin θ_i</text>
+    <!-- Trapped surface wave -->
+    <path d="M 152 142 Q 170 128 188 142 T 224 142 T 260 142 T 296 142" fill="none" stroke="#1B6B4A" stroke-width="2.2"/>
+    <text x="236" y="122" text-anchor="middle" font-size="5.4" font-weight="600" fill="#1B6B4A">Bound Surface Wave!</text>
+    <text x="236" y="132" text-anchor="middle" font-size="4.9" fill="#475569">k_x &gt; k₀, α_z = √(k_x² − k₀²)</text>
+    <text x="178" y="168" text-anchor="middle" font-size="5.3" font-weight="600" fill="#8B2635">Phase-gradient sheet: ξ = dΦ/dx = 1.25 k₀ (45°/cell @ 3 mm, 10 GHz)</text>
+    <rect x="16" y="200" width="324" height="72" rx="5" fill="#FBF1DE" stroke="#E0CFA8"/>
+    <text x="178" y="218" text-anchor="middle" font-size="6.3" font-weight="600" fill="#6E5227">Key Coupling Requirement (Momentum Conservation)</text>
+    <text x="178" y="235" text-anchor="middle" font-size="6.1" font-weight="600" fill="#162647">k_sw = k₀ sin θ_i + dΦ/dx &gt; k₀   AND   ξ = β_sw (guide match!)</text>
+    <text x="178" y="252" text-anchor="middle" font-size="5.1" fill="#475569">Without a matching guiding mode (SSPP / grounded slab), wave re-radiates back!</text>
+    <text x="178" y="264" text-anchor="middle" font-size="4.9" fill="#647182">Decay length z_d = 1/α_z = 6.36 mm at 10 GHz for k_x = 1.25 k₀.</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Momentum k_x Transfer Across Light Line</text>
+    <text x="185.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Real-space propagation (|k_x| &lt; k₀) vs. evanescent bound SW (|k_x| &gt; k₀)</text><rect x="20" y="76" width="165" height="94" fill="#F4F8FC" stroke="#C9DCEF"/><text x="102" y="96" text-anchor="middle" font-size="6.1" font-weight="600" fill="#2A5480">Propagating Zone</text><text x="102" y="112" text-anchor="middle" font-size="5.3" fill="#475569">|k_x| &lt; k₀ (free space)</text><text x="102" y="128" text-anchor="middle" font-size="5.1" fill="#162647">k_z = √(k₀² − k_x²) real</text><circle cx="102" cy="150" r="4" fill="#2A5480"/><rect x="185" y="76" width="165" height="94" fill="#E6F4EC" stroke="#C3DDD0"/><text x="268" y="96" text-anchor="middle" font-size="6.1" font-weight="600" fill="#1B6B4A">Bound Surface Wave</text><text x="268" y="112" text-anchor="middle" font-size="5.3" fill="#475569">|k_x| &gt; k₀ (beyond light line!)</text><text x="268" y="128" text-anchor="middle" font-size="5.1" fill="#162647">α_z = √(k_x² − k₀²) real</text><circle cx="268" cy="150" r="4" fill="#1B6B4A"/><line x1="185" y1="62" x2="185" y2="184" stroke="#8B2635" stroke-width="1.8" stroke-dasharray="3,2"/><text x="185" y="56" text-anchor="middle" font-size="5.2" font-weight="600" fill="#8B2635">Light line k_x = k₀</text><line x1="108" y1="150" x2="262" y2="150" stroke="#8C6D3F" stroke-width="2.2"/><polygon points="262,150 253,146 253,154" fill="#8C6D3F"/><text x="185" y="143" text-anchor="middle" font-size="5.3" font-weight="600" fill="#8C6D3F">+ dΦ/dx = 1.25 k₀</text><rect x="20" y="198" width="330" height="72" rx="4" fill="#F8F9FC" stroke="#DCE3EE"/><text x="185" y="216" text-anchor="middle" font-size="6.1" font-weight="600" fill="#162647">Three Conversion Design Checkpoints</text><text x="32" y="233" font-size="5.3" fill="#475569">1. Sub-λ cells: p ≤ λ₀ / 6–10 to resolve steep phase gradient dΦ/dx &gt; k₀.</text><text x="32" y="247" font-size="5.3" fill="#475569">2. Avoid finite-size cutoff: match receiver SSPP waveguide immediately.</text><text x="32" y="261" font-size="5.3" fill="#475569">3. Efficiency: ~70–94% experimentally when backed by matched surface mode.</text>
+  </g>
+</svg>

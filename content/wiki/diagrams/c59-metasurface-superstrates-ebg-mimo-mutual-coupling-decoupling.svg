@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Compact MIMO Coupling Mechanisms</text>
+    <text x="178.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">At spacing &lt; 0.2 λ₀, near-field + surface waves wreck S₂₁ and ECC!</text>
+    <rect x="16" y="48" width="324" height="106" rx="5" fill="#FAF6F6" stroke="#E7C9CE"/>
+    <text x="178" y="65" text-anchor="middle" font-size="6.6" font-weight="600" fill="#8B2635">1. Un-decoupled 5G/mmWave MIMO (d &lt; 0.2 λ₀)</text>
+    <rect x="58" y="114" width="240" height="12" fill="#162647"/>
+    <rect x="86" y="102" width="54" height="8" fill="#8C6D3F"/><rect x="216" y="102" width="54" height="8" fill="#8C6D3F"/>
+    <path d="M 140 102 Q 178 76 216 102" fill="none" stroke="#8B2635" stroke-width="1.8" stroke-dasharray="3,2"/>
+    <text x="178" y="84" text-anchor="middle" font-size="5.1" font-weight="600" fill="#8B2635">Strong S₂₁ ≈ −10 dB</text>
+    <text x="178" y="142" text-anchor="middle" font-size="5.0" fill="#475569">Surface-wave + reactive near-field coupling degrades ECC &amp; total efficiency</text>
+
+    <rect x="16" y="166" width="324" height="106" rx="5" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="178" y="183" text-anchor="middle" font-size="6.6" font-weight="600" fill="#1B6B4A">2. With EBG Barrier / Metasurface Superstrate</text>
+    <rect x="58" y="238" width="240" height="12" fill="#162647"/>
+    <rect x="86" y="226" width="54" height="8" fill="#8C6D3F"/><rect x="216" y="226" width="54" height="8" fill="#8C6D3F"/>
+    <!-- EBG posts between -->
+    <rect x="158" y="218" width="12" height="20" fill="#2A5480"/><rect x="186" y="218" width="12" height="20" fill="#2A5480"/>
+    <!-- Superstrate above -->
+    <rect x="76" y="196" width="204" height="6" rx="1" fill="#1B6B4A" opacity="0.85"/>
+    <text x="178" y="213" text-anchor="middle" font-size="4.9" font-weight="600" fill="#1B6B4A">15–30 dB isolation boost!</text>
+    <text x="178" y="262" text-anchor="middle" font-size="5.0" fill="#475569">EBG stops substrate surface waves; superstrate adds cancelling anti-phase wave</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185.0" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">MIMO Decoupling Strategy Comparison</text>
+    <text x="185.0" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Target: S₂₁ &lt; −25 dB, ECC &lt; 0.05, minimal gain / bandwidth penalty</text><rect x="18" y="50" width="334" height="20" rx="3" fill="#162647"/><text x="80" y="63" text-anchor="middle" font-size="5.6" font-weight="600" fill="#FFFFFF">Technique</text><text x="166" y="63" text-anchor="middle" font-size="5.6" font-weight="600" fill="#FFFFFF">ΔS₂₁ Boost</text><text x="236" y="63" text-anchor="middle" font-size="5.6" font-weight="600" fill="#FFFFFF">Profile</text><text x="306" y="63" text-anchor="middle" font-size="5.6" font-weight="600" fill="#FFFFFF">Best Band</text><rect x="18" y="74" width="334" height="40" fill="#F4F8FC" stroke="#C9DCEF" stroke-width="0.6"/><text x="80" y="96" text-anchor="middle" font-size="5.4" font-weight="600" fill="#2A5480">Mushroom EBG Wall</text><text x="166" y="96" text-anchor="middle" font-size="5.4" fill="#1B6B4A">12–25 dB</text><text x="236" y="96" text-anchor="middle" font-size="5.2" fill="#475569">Coplanar</text><text x="306" y="96" text-anchor="middle" font-size="5.1" fill="#475569">Sub-6 / X</text><rect x="18" y="114" width="334" height="40" fill="#F4FAF6" stroke="#C3DDD0" stroke-width="0.6"/><text x="80" y="136" text-anchor="middle" font-size="5.4" font-weight="600" fill="#1B6B4A">Decoupling Superstrate</text><text x="166" y="136" text-anchor="middle" font-size="5.4" fill="#1B6B4A">15–30 dB</text><text x="236" y="136" text-anchor="middle" font-size="5.2" fill="#475569">+0.1 λ₀</text><text x="306" y="136" text-anchor="middle" font-size="5.1" fill="#475569">5G / mmWave</text><rect x="18" y="154" width="334" height="40" fill="#FBF1DE" stroke="#E0CFA8" stroke-width="0.6"/><text x="80" y="176" text-anchor="middle" font-size="5.4" font-weight="600" fill="#6E5227">CMA Slot / Neutral.</text><text x="166" y="176" text-anchor="middle" font-size="5.4" fill="#1B6B4A">15–22 dB</text><text x="236" y="176" text-anchor="middle" font-size="5.2" fill="#475569">0 (flush!)</text><text x="306" y="176" text-anchor="middle" font-size="5.1" fill="#475569">Handsets</text><rect x="18" y="194" width="334" height="40" fill="#FAF6F6" stroke="#E7C9CE" stroke-width="0.6"/><text x="80" y="216" text-anchor="middle" font-size="5.4" font-weight="600" fill="#8B2635">Lossy Absorber Wall</text><text x="166" y="216" text-anchor="middle" font-size="5.4" fill="#8C6D3F">10–20 dB</text><text x="236" y="216" text-anchor="middle" font-size="5.2" fill="#475569">Thick</text><text x="306" y="216" text-anchor="middle" font-size="5.1" fill="#8B2635">Kills η_rad!</text><text x="185" y="253" text-anchor="middle" font-size="5.1" font-weight="600" fill="#162647">Golden Metric Audit: ALWAYS report η_rad + ECC alongside S₂₁!</text><text x="185" y="266" text-anchor="middle" font-size="4.8" fill="#647182">Fake isolation via resistor loss drops radiated efficiency (Alibakhshikenari 2020).</text>
+  </g>
+</svg>
