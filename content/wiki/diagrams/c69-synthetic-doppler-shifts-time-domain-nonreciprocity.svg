@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs>
+    <marker id="a69b" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L7,4 L0,7 z" fill="#162647"/></marker>
+    <marker id="a69g" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L7,4 L0,7 z" fill="#1B6B4A"/></marker>
+    <marker id="a69r" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L7,4 L0,7 z" fill="#8B2635"/></marker>
+  </defs>
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Asymmetric (ω, k_x) Space-Time Transition</text>
+    <text x="178" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Traveling modulation Γ(x − v_m t) breaks forward/reverse symmetry on PCB!</text>
+    <!-- Light cone diagram -->
+    <g transform="translate(38,50)">
+      <polygon points="140,148 16,12 264,12" fill="#F2F9F5" opacity="0.7"/>
+      <!-- Evanescent hatched zones -->
+      <line x1="16" y1="12" x2="140" y2="148" stroke="#647182" stroke-width="1.1" stroke-dasharray="3,2"/>
+      <line x1="264" y1="12" x2="140" y2="148" stroke="#647182" stroke-width="1.1" stroke-dasharray="3,2"/>
+      <line x1="10" y1="148" x2="270" y2="148" stroke="#94A3B8" stroke-width="1.0"/>
+      <line x1="140" y1="8" x2="140" y2="152" stroke="#94A3B8" stroke-width="1.0"/>
+      <text x="144" y="14" font-size="5.3" font-weight="600" fill="#162647">ω</text>
+      <text x="274" y="150" font-size="5.3" font-weight="600" fill="#162647">k_x</text>
+      <text x="24" y="128" font-size="4.6" fill="#8B2635">Evanescent</text>
+      <text x="24" y="137" font-size="4.6" fill="#8B2635">(|k_x| &gt; k₀)</text>
+      <!-- Forward arrow: (0, w0) -> (+0.6 k0, w0 + wm) -->
+      <circle cx="140" cy="90" r="3.2" fill="#162647"/>
+      <text x="135" y="101" text-anchor="end" font-size="4.8" font-weight="600" fill="#162647">(f₀, 0°)</text>
+      <line x1="142" y1="88" x2="194" y2="62" stroke="#1B6B4A" stroke-width="2.0" marker-end="url(#a69g)"/>
+      <circle cx="198" cy="60" r="3.2" fill="#1B6B4A"/>
+      <text x="203" y="57" font-size="4.8" font-weight="600" fill="#1B6B4A">(f₀+f_m, +36.9°)</text>
+      <text x="174" y="83" font-size="4.6" font-weight="600" fill="#1B6B4A">+Δω, +β_m</text>
+      <!-- Reverse from +36.9 deg: k_x = -0.6 k0, at f0+fm -->
+      <circle cx="82" cy="60" r="3.2" fill="#8B2635"/>
+      <text x="82" y="52" text-anchor="middle" font-size="4.6" font-weight="600" fill="#8B2635">Rev. in (−0.6k₀)</text>
+      <!-- Reverse m=+1 -> (0, f0+2fm) -->
+      <line x1="85" y1="58" x2="136" y2="33" stroke="#8B2635" stroke-width="1.6" stroke-dasharray="3,2" marker-end="url(#a69r)"/>
+      <circle cx="140" cy="31" r="2.8" fill="#8B2635"/>
+      <text x="145" y="29" font-size="4.6" font-weight="600" fill="#8B2635">f₀ + 2f_m (off-band!)</text>
+      <!-- Reverse m=-1 -> (-1.2 k0, f0) outside light cone! -->
+      <line x1="79" y1="62" x2="26" y2="88" stroke="#8B2635" stroke-width="1.5" stroke-dasharray="2,2" marker-end="url(#a69r)"/>
+      <text x="20" y="99" font-size="4.5" font-weight="600" fill="#8B2635">m=−1: −1.2k₀ (cut off!)</text>
+    </g>
+    <rect x="16" y="212" width="324" height="60" rx="5" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="178" y="228" text-anchor="middle" font-size="6.1" font-weight="600" fill="#1B6B4A">Double Nonreciprocal Isolation Barrier (Zhang et al. 2019)</text>
+    <text x="178" y="244" text-anchor="middle" font-size="5.1" fill="#162647">1. m = +1 reverse lands at f₀ + 2f_m (rejected by f₀ RX filter)</text>
+    <text x="178" y="257" text-anchor="middle" font-size="5.1" fill="#162647">2. m = −1 reverse has |a_−1|² = 0% (2-bit ramp) AND |sin θ₃| = 1.20 &gt; 1!</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Programmable Synthetic Doppler Shift</text>
+    <text x="185" y="34" text-anchor="middle" font-size="6.7" fill="#647182">2-bit cyclic phase ramp (81.1% in m=+1) spoofs target velocity v_app = f_m λ₀ / 2</text>
+    <!-- Radar & Target Schematic -->
+    <rect x="18" y="48" width="334" height="106" rx="5" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <rect x="30" y="82" width="52" height="36" rx="4" fill="#162647"/>
+    <text x="56" y="98" text-anchor="middle" font-size="5.4" font-weight="600" fill="#FCFBF9">Radar</text>
+    <text x="56" y="109" text-anchor="middle" font-size="4.7" fill="#DCE8F4">10 GHz</text>
+    <rect x="276" y="72" width="60" height="56" rx="4" fill="#DCEEE4" stroke="#1B6B4A" stroke-width="1.3"/>
+    <text x="306" y="94" text-anchor="middle" font-size="5.3" font-weight="600" fill="#1B6B4A">2-Bit STC</text>
+    <text x="306" y="105" text-anchor="middle" font-size="4.8" fill="#162647">f_m = +10 kHz</text>
+    <text x="306" y="116" text-anchor="middle" font-size="4.6" fill="#647182">(Stationary!)</text>
+    <line x1="86" y1="90" x2="270" y2="90" stroke="#162647" stroke-width="1.6" marker-end="url(#a69b)"/>
+    <text x="178" y="84" text-anchor="middle" font-size="5.0" fill="#162647">TX wave: f₀ = 10.000000 GHz</text>
+    <line x1="270" y1="112" x2="86" y2="112" stroke="#1B6B4A" stroke-width="1.8" marker-end="url(#a69g)"/>
+    <text x="178" y="126" text-anchor="middle" font-size="5.1" font-weight="600" fill="#1B6B4A">Echo: f₀ + f_m = 10.000010 GHz (81.1%)</text>
+    <text x="178" y="143" text-anchor="middle" font-size="5.0" font-weight="600" fill="#8B2635">Radar interprets stationary panel as approaching at v_app = +149.9 m/s (540 km/h)!</text>
+    <!-- Spectrum bar chart -->
+    <line x1="34" y1="226" x2="336" y2="226" stroke="#94A3B8" stroke-width="1.0"/>
+    <!-- m=-3: 9.0%, m=0: 0%, m=+1: 81.1% -->
+    <rect x="66" y="218" width="28" height="8" rx="1" fill="#8B2635"/>
+    <text x="80" y="213" text-anchor="middle" font-size="4.8" font-weight="600" fill="#8B2635">9.0%</text>
+    <text x="80" y="236" text-anchor="middle" font-size="4.9" fill="#475569">−3f_m</text>
+    <text x="150" y="220" text-anchor="middle" font-size="4.8" fill="#647182">0%</text>
+    <text x="150" y="236" text-anchor="middle" font-size="4.9" fill="#475569">−f_m</text>
+    <text x="194" y="220" text-anchor="middle" font-size="4.8" fill="#647182">0%</text>
+    <text x="194" y="236" text-anchor="middle" font-size="4.9" font-weight="600" fill="#162647">f₀ (Carrier)</text>
+    <rect x="234" y="168" width="32" height="58" rx="2" fill="#1B6B4A"/>
+    <text x="250" y="163" text-anchor="middle" font-size="5.2" font-weight="600" fill="#1B6B4A">81.1% (+f_m)</text>
+    <text x="250" y="236" text-anchor="middle" font-size="4.9" font-weight="600" fill="#1B6B4A">+f_m</text>
+    <rect x="304" y="223" width="24" height="3" rx="1" fill="#647182"/>
+    <text x="316" y="218" text-anchor="middle" font-size="4.6" fill="#647182">3.2%</text>
+    <text x="316" y="236" text-anchor="middle" font-size="4.9" fill="#475569">+5f_m</text>
+    <rect x="20" y="247" width="330" height="29" rx="4" fill="#FBF1DE" stroke="#E0CFA8"/>
+    <text x="185" y="260" text-anchor="middle" font-size="5.0" font-weight="600" fill="#6E5227">Reverse ramp (+f_m → −f_m) flips sign: Doppler cloaking cancels true target motion!</text>
+    <text x="185" y="271" text-anchor="middle" font-size="4.6" fill="#475569">Upgrading to 3-bit cyclic ramp lifts single-sideband purity from 81.1% to 95.0% (L10).</text>
+  </g>
+</svg>

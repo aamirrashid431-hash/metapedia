@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Cascaded SIM Wave-Domain Processor</text>
+    <text x="178" y="34" text-anchor="middle" font-size="6.7" fill="#647182">L programmable transmissive layers perform MIMO SVD / D²NN at speed c₀!</text>
+    <!-- 4 stacked layers with diffraction rays -->
+    <g transform="translate(22,52)">
+      <!-- Input antennas -->
+      <rect x="0" y="18" width="22" height="96" rx="3" fill="#162647"/>
+      <text x="11" y="69" text-anchor="middle" font-size="4.8" font-weight="600" fill="#FCFBF9" transform="rotate(-90 11 69)">TX Feeds (s)</text>
+      <!-- Diffraction lines -->
+      <g stroke="#94A3B8" stroke-width="0.7" opacity="0.75">
+        <line x1="22" y1="34" x2="62" y2="24"/><line x1="22" y1="34" x2="62" y2="66"/><line x1="22" y1="34" x2="62" y2="106"/>
+        <line x1="22" y1="98" x2="62" y2="24"/><line x1="22" y1="98" x2="62" y2="66"/><line x1="22" y1="98" x2="62" y2="106"/>
+        <line x1="74" y1="24" x2="128" y2="24"/><line x1="74" y1="24" x2="128" y2="66"/><line x1="74" y1="24" x2="128" y2="106"/>
+        <line x1="74" y1="66" x2="128" y2="24"/><line x1="74" y1="66" x2="128" y2="106"/>
+        <line x1="74" y1="106" x2="128" y2="24"/><line x1="74" y1="106" x2="128" y2="66"/><line x1="74" y1="106" x2="128" y2="106"/>
+        <line x1="140" y1="24" x2="194" y2="24"/><line x1="140" y1="24" x2="194" y2="106"/>
+        <line x1="140" y1="66" x2="194" y2="24"/><line x1="140" y1="66" x2="194" y2="66"/><line x1="140" y1="66" x2="194" y2="106"/>
+        <line x1="140" y1="106" x2="194" y2="24"/><line x1="140" y1="106" x2="194" y2="106"/>
+        <line x1="206" y1="24" x2="260" y2="24"/><line x1="206" y1="66" x2="260" y2="66"/><line x1="206" y1="106" x2="260" y2="106"/>
+        <line x1="206" y1="24" x2="260" y2="106"/><line x1="206" y1="106" x2="260" y2="24"/>
+      </g>
+      <!-- 4 programmable layers -->
+      <rect x="62" y="10" width="12" height="112" rx="2" fill="#DCEEE4" stroke="#1B6B4A" stroke-width="1.2"/>
+      <rect x="128" y="10" width="12" height="112" rx="2" fill="#DCEEE4" stroke="#1B6B4A" stroke-width="1.2"/>
+      <rect x="194" y="10" width="12" height="112" rx="2" fill="#DCEEE4" stroke="#1B6B4A" stroke-width="1.2"/>
+      <rect x="260" y="10" width="12" height="112" rx="2" fill="#DCEEE4" stroke="#1B6B4A" stroke-width="1.2"/>
+      <text x="68" y="6" text-anchor="middle" font-size="5.2" font-weight="600" fill="#1B6B4A">Φ₁</text>
+      <text x="134" y="6" text-anchor="middle" font-size="5.2" font-weight="600" fill="#1B6B4A">Φ₂</text>
+      <text x="200" y="6" text-anchor="middle" font-size="5.2" font-weight="600" fill="#1B6B4A">Φ₃</text>
+      <text x="266" y="6" text-anchor="middle" font-size="5.2" font-weight="600" fill="#1B6B4A">Φ₄</text>
+      <text x="101" y="132" text-anchor="middle" font-size="4.8" fill="#475569">W₁ (d_s)</text>
+      <text x="167" y="132" text-anchor="middle" font-size="4.8" fill="#475569">W₂ (d_s)</text>
+      <text x="233" y="132" text-anchor="middle" font-size="4.8" fill="#475569">W₃ (d_s)</text>
+      <text x="294" y="68" text-anchor="middle" font-size="5.0" font-weight="600" fill="#162647">Radiated</text>
+      <text x="294" y="79" text-anchor="middle" font-size="4.8" fill="#1B6B4A">Precoded</text>
+      <text x="294" y="89" text-anchor="middle" font-size="4.8" fill="#1B6B4A">Beams</text>
+    </g>
+    <rect x="16" y="198" width="324" height="74" rx="5" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="178" y="214" text-anchor="middle" font-size="6.1" font-weight="600" fill="#1B6B4A">Cascaded Diffractive Transfer Matrix (An et al. 2023)</text>
+    <text x="178" y="232" text-anchor="middle" font-size="6.1" font-weight="600" fill="#162647">G_SIM = Φ_L W_(L−1) Φ_(L−1) ··· W₁ Φ₁</text>
+    <text x="178" y="248" text-anchor="middle" font-size="5.0" fill="#475569">Rayleigh–Sommerfeld W_l: dense all-to-all linear mixing at τ = (L−1)d_s / c₀!</text>
+    <text x="178" y="261" text-anchor="middle" font-size="4.8" fill="#8B2635">Limits: strictly linear (no in-wave ReLU) &amp; cumulative loss η_tot = η_layer^L!</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Depth Trade-Off: Expressivity vs. Loss</text>
+    <text x="185" y="34" text-anchor="middle" font-size="6.7" fill="#647182">28 GHz SIM (d_s = 1.5λ₀ = 16.1 mm): deeper stacks lose power exponentially!</text>
+    <line x1="48" y1="68" x2="342" y2="68" stroke="#ECEAE4" stroke-width="0.7"/>
+    <line x1="48" y1="142" x2="342" y2="142" stroke="#ECEAE4" stroke-width="0.7"/>
+    <line x1="48" y1="216" x2="342" y2="216" stroke="#94A3B8" stroke-width="1.0"/>
+    <line x1="48" y1="68" x2="48" y2="216" stroke="#94A3B8" stroke-width="1.0"/>
+    <text x="42" y="218" text-anchor="end" font-size="4.9" fill="#475569">0%</text>
+    <text x="42" y="144" text-anchor="end" font-size="4.9" fill="#475569">50%</text>
+    <text x="42" y="70" text-anchor="end" font-size="4.9" fill="#475569">100%</text>
+    <text x="15" y="142" text-anchor="middle" font-size="5.3" fill="#475569" transform="rotate(-90 15 142)">Power Efficiency / Matrix Expressivity</text>
+    <text x="48.0" y="227" text-anchor="middle" font-size="5.0" fill="#475569">L=1</text>
+    <text x="106.0" y="227" text-anchor="middle" font-size="5.0" fill="#475569">L=2</text>
+    <text x="164.0" y="227" text-anchor="middle" font-size="5.0" fill="#475569">L=3</text>
+    <text x="222.0" y="227" text-anchor="middle" font-size="5.1" font-weight="600" fill="#1B6B4A">L=4</text>
+    <text x="280.0" y="227" text-anchor="middle" font-size="5.0" fill="#475569">L=5</text>
+    <text x="338.0" y="227" text-anchor="middle" font-size="5.0" fill="#475569">L=6</text>
+    <text x="195" y="238" text-anchor="middle" font-size="5.4" fill="#475569">Number of Stacked Metasurface Layers L</text>
+    <line x1="222.0" y1="68" x2="222.0" y2="216" stroke="#1B6B4A" stroke-width="0.9" stroke-dasharray="3,2"/>
+    <polyline fill="none" stroke="#8B2635" stroke-width="2.1" points="48.0,111.2 106.0,141.8 164.0,163.5 222.0,178.8 280.0,189.7 338.0,197.4"/>
+    <polyline fill="none" stroke="#6E5227" stroke-width="1.6" stroke-dasharray="4,2" points="48.0,92.9 106.0,113.6 164.0,130.8 222.0,145.2 280.0,157.1 338.0,167.0"/>
+    <polyline fill="none" stroke="#1B6B4A" stroke-width="2.0" points="48.0,133.2 106.0,96.7 164.0,80.6 222.0,73.6 280.0,70.5 338.0,69.1"/>
+    <circle cx="222.0" cy="178.9" r="3.0" fill="#8B2635"/>
+    <text x="227.0" y="181.9" font-size="4.8" font-weight="600" fill="#8B2635">25.1% (−6.0 dB at 1.5 dB/layer)</text>
+    <text x="175.6" y="82" font-size="4.8" font-weight="600" fill="#1B6B4A">Matrix expressivity (SVD fit)</text>
+    <text x="251.0" y="138" font-size="4.7" fill="#6E5227">0.8 dB/layer (47.9% at L=4)</text>
+    <rect x="20" y="246" width="330" height="30" rx="4" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <text x="185" y="259" text-anchor="middle" font-size="5.0" font-weight="600" fill="#162647">Sweet spot L = 3–5 layers: latency = 0.161 ns (48.2 mm stack at 28 GHz)!</text>
+    <text x="185" y="270" text-anchor="middle" font-size="4.6" fill="#475569">Beyond L = 6, RF insertion loss (&gt;9 dB) &amp; inter-layer reflections outweigh MIMO gains.</text>
+  </g>
+</svg>

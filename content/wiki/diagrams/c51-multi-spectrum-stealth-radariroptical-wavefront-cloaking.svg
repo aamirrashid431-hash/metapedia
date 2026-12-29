@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs>
+    <marker id="a51b" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L7,4 L0,7 z" fill="#162647"/></marker>
+    <marker id="a51r" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L7,4 L0,7 z" fill="#8B2635"/></marker>
+  </defs>
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Hierarchical Radar–IR–Optical Stealth Stack</text>
+    <text x="178" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Resolves the Kirchhoff contradiction: high RF absorption + low LWIR emissivity!</text>
+    <!-- Incident arrows -->
+    <line x1="88" y1="48" x2="88" y2="86" stroke="#162647" stroke-width="1.6" marker-end="url(#a51b)"/>
+    <text x="88" y="45" text-anchor="middle" font-size="4.8" font-weight="600" fill="#162647">Radar (2–18 GHz)</text>
+    <line x1="256" y1="84" x2="256" y2="48" stroke="#8B2635" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#a51r)"/>
+    <text x="256" y="45" text-anchor="middle" font-size="4.8" font-weight="600" fill="#8B2635">Suppressed LWIR (8–14 μm)</text>
+    <!-- Layer 1: IRSL -->
+    <rect x="24" y="90" width="308" height="24" rx="2" fill="#E8EEF5" stroke="#162647" stroke-width="0.9"/>
+    <rect x="30" y="94" width="64" height="16" fill="#B8C7DC" stroke="#162647" stroke-width="0.7"/>
+    <rect x="104" y="94" width="64" height="16" fill="#B8C7DC" stroke="#162647" stroke-width="0.7"/>
+    <rect x="178" y="94" width="64" height="16" fill="#B8C7DC" stroke="#162647" stroke-width="0.7"/>
+    <rect x="252" y="94" width="74" height="16" fill="#B8C7DC" stroke="#162647" stroke-width="0.7"/>
+    <text x="178" y="105" text-anchor="middle" font-size="5.2" font-weight="600" fill="#162647">1. IR-Selective Low-ε Metal/ITO Patches (f_m ≈ 82%, ε_IR ≈ 0.20)</text>
+    <!-- Layer 2: Dielectric Spacer -->
+    <rect x="24" y="114" width="308" height="24" fill="#FBF8F1" stroke="#D5C49E"/>
+    <text x="178" y="129" text-anchor="middle" font-size="5.1" fill="#6E5227">2. Low-Loss Optical/RF Spacer (PMMA / Quartz / Air, d &gt; d_Rozanov)</text>
+    <!-- Layer 3: Microwave Absorber -->
+    <rect x="24" y="138" width="308" height="24" fill="#F2F9F5" stroke="#1B6B4A"/>
+    <text x="178" y="153" text-anchor="middle" font-size="5.2" font-weight="600" fill="#1B6B4A">3. Broadband Microwave Absorber (ITO / Circuit-Analog / Coding RCS)</text>
+    <!-- Layer 4: PEC Ground -->
+    <rect x="24" y="162" width="308" height="12" fill="#162647"/>
+    <text x="178" y="170" text-anchor="middle" font-size="4.7" fill="#FCFBF9">4. Conductive / Transparent ITO Ground Plane</text>
+    <!-- Bottom Cloak Box -->
+    <rect x="16" y="186" width="324" height="86" rx="5" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <text x="178" y="202" text-anchor="middle" font-size="6.2" font-weight="600" fill="#162647">Conformal Skin / Carpet Cloaking (Ni et al. 2015)</text>
+    <!-- Bump diagram -->
+    <line x1="40" y1="242" x2="316" y2="242" stroke="#94A3B8" stroke-width="1.0" stroke-dasharray="3,2"/>
+    <path d="M96,242 L178,214 L260,242" fill="#DCE8F4" stroke="#162647" stroke-width="1.6"/>
+    <text x="178" y="236" text-anchor="middle" font-size="4.8" font-weight="600" fill="#162647">Hidden Bump h(x)</text>
+    <text x="178" y="255" text-anchor="middle" font-size="5.3" font-weight="600" fill="#1B6B4A">Φ_cloak(x) = π − 2 k₀ h(x) cos θ_i  (mod 2π)</text>
+    <text x="178" y="267" text-anchor="middle" font-size="4.7" fill="#475569">Restores flat-mirror wavefront phase; narrowband &amp; angle-specific!</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">IR Emissivity &amp; Apparent Temperature</text>
+    <text x="185" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Top patch fill ratio f_m: ε_eff = f_m ε_m + (1−f_m) ε_s  (T_real = 400 K)</text>
+    <line x1="44" y1="66" x2="346" y2="66" stroke="#ECEAE4" stroke-width="0.7"/>
+    <line x1="44" y1="116" x2="346" y2="116" stroke="#ECEAE4" stroke-width="0.7"/>
+    <line x1="44" y1="166" x2="346" y2="166" stroke="#ECEAE4" stroke-width="0.7"/>
+    <line x1="44" y1="216" x2="346" y2="216" stroke="#94A3B8" stroke-width="1.0"/>
+    <line x1="44" y1="66" x2="44" y2="216" stroke="#94A3B8" stroke-width="1.0"/>
+    <text x="39" y="218" text-anchor="end" font-size="4.9" fill="#162647">0.0</text>
+    <text x="39" y="143" text-anchor="end" font-size="4.9" fill="#162647">0.5</text>
+    <text x="39" y="68" text-anchor="end" font-size="4.9" fill="#162647">1.0</text>
+    <text x="15" y="141" text-anchor="middle" font-size="5.3" fill="#162647" transform="rotate(-90 15 141)">Effective Emissivity ε_eff</text>
+    <text x="44.0" y="227" text-anchor="middle" font-size="4.9" fill="#475569">0%</text>
+    <text x="119.5" y="227" text-anchor="middle" font-size="4.9" fill="#475569">25%</text>
+    <text x="195.0" y="227" text-anchor="middle" font-size="4.9" fill="#475569">50%</text>
+    <text x="291.6" y="227" text-anchor="middle" font-size="5.0" font-weight="600" fill="#1B6B4A">82%</text>
+    <text x="346.0" y="227" text-anchor="middle" font-size="4.9" fill="#475569">100%</text>
+    <text x="195" y="238" text-anchor="middle" font-size="5.4" fill="#475569">Top Metallic Patch Fill Factor f_m</text>
+    <line x1="291.6" y1="66" x2="291.6" y2="216" stroke="#1B6B4A" stroke-width="0.9" stroke-dasharray="3,2"/>
+    <polyline fill="none" stroke="#162647" stroke-width="2.0" points="44.0,81.0 50.0,83.6 56.1,86.1 62.1,88.7 68.2,91.2 74.2,93.7 80.2,96.3 86.3,98.8 92.3,101.4 98.4,103.9 104.4,106.5 110.4,109.0 116.5,111.6 122.5,114.1 128.6,116.7 134.6,119.2 140.6,121.8 146.7,124.4 152.7,126.9 158.8,129.4 164.8,132.0 170.8,134.5 176.9,137.1 182.9,139.7 189.0,142.2 195.0,144.8 201.0,147.3 207.1,149.8 213.1,152.4 219.2,154.9 225.2,157.5 231.2,160.1 237.3,162.6 243.3,165.2 249.4,167.7 255.4,170.2 261.4,172.8 267.5,175.3 273.5,177.9 279.6,180.4 285.6,183.0 291.6,185.5 297.7,188.1 303.7,190.7 309.8,193.2 315.8,195.8 321.8,198.3 327.9,200.8 333.9,203.4 340.0,205.9 346.0,208.5"/>
+    <polyline fill="none" stroke="#8B2635" stroke-width="1.9" stroke-dasharray="4,2" points="44.0,86.7 50.0,88.0 56.1,89.3 62.1,90.6 68.2,91.9 74.2,93.2 80.2,94.6 86.3,96.0 92.3,97.4 98.4,98.8 104.4,100.3 110.4,101.8 116.5,103.3 122.5,104.8 128.6,106.4 134.6,108.0 140.6,109.6 146.7,111.2 152.7,112.9 158.8,114.7 164.8,116.4 170.8,118.2 176.9,120.1 182.9,122.0 189.0,124.0 195.0,126.0 201.0,128.0 207.1,130.1 213.1,132.3 219.2,134.5 225.2,136.8 231.2,139.2 237.3,141.7 243.3,144.3 249.4,146.9 255.4,149.7 261.4,152.6 267.5,155.6 273.5,158.7 279.6,162.1 285.6,165.6 291.6,169.3 297.7,173.3 303.7,177.5 309.8,182.1 315.8,187.0 321.8,192.5 327.9,198.6 333.9,205.5 340.0,213.6 346.0,223.4"/>
+    <circle cx="291.6" cy="185.6" r="3.0" fill="#162647"/>
+    <circle cx="291.6" cy="169.3" r="3.0" fill="#8B2635"/>
+    <text x="285.6" y="189.6" text-anchor="end" font-size="4.8" font-weight="600" fill="#162647">ε_eff = 0.203</text>
+    <text x="285.6" y="164.3" text-anchor="end" font-size="4.8" font-weight="600" fill="#8B2635">T_app = 268.5 K (−121 K!)</text>
+    <text x="60" y="96" font-size="4.7" fill="#8B2635">Bare absorber: 389.6 K</text>
+    <rect x="20" y="246" width="330" height="30" rx="4" fill="#FBF1DE" stroke="#E0CFA8"/>
+    <text x="185" y="259" text-anchor="middle" font-size="5.0" font-weight="600" fill="#6E5227">Sweet spot f_m ≈ 0.80–0.85: cuts IR exitance 77.4% while passing X-band radar!</text>
+    <text x="185" y="270" text-anchor="middle" font-size="4.6" fill="#475569">Above f_m &gt; 0.90, tiny inter-patch gaps raise C_s and block microwave transmission.</text>
+  </g>
+</svg>

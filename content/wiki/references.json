@@ -1370,5 +1370,40 @@
     "year": "2018",
     "doi": "10.1103/PhysRevB.97.035439",
     "url": "https://doi.org/10.1103/PhysRevB.97.035439"
+  },
+  "li2008carpet": {
+    "citation": "J. Li, J. B. Pendry, \"Hiding under the Carpet: A New Strategy for Cloaking\", Phys. Rev. Lett., vol. 101, pp. 203901, 2008.",
+    "authors": "J. Li, J. B. Pendry",
+    "year": "2008",
+    "doi": "10.1103/PhysRevLett.101.203901",
+    "url": "https://doi.org/10.1103/PhysRevLett.101.203901"
+  },
+  "ni2015cloak": {
+    "citation": "X. Ni, Z. J. Wong, M. Mrejen, Y. Wang, X. Zhang, \"An ultrathin invisibility skin cloak for visible light\", Science, vol. 349, no. 6254, pp. 1310-1314, 2015.",
+    "authors": "X. Ni, Z. J. Wong, M. Mrejen, Y. Wang, X. Zhang",
+    "year": "2015",
+    "doi": "10.1126/science.aac9411",
+    "url": "https://doi.org/10.1126/science.aac9411"
+  },
+  "zhang2019nonrecip": {
+    "citation": "L. Zhang, X. Q. Chen, R. W. Shao, J. Y. Dai, et al., \"Breaking Reciprocity with Space-Time-Coding Digital Metasurfaces\", Adv. Mater., vol. 31, no. 41, pp. 1904069, 2019.",
+    "authors": "L. Zhang, X. Q. Chen, R. W. Shao, J. Y. Dai, et al.",
+    "year": "2019",
+    "doi": "10.1002/adma.201904069",
+    "url": "https://doi.org/10.1002/adma.201904069"
+  },
+  "lin2018d2nn": {
+    "citation": "X. Lin, Y. Rivenson, N. T. Yardimci, M. Veli, et al., \"All-optical machine learning using diffractive deep neural networks\", Science, vol. 361, no. 6406, pp. 1004-1008, 2018.",
+    "authors": "X. Lin, Y. Rivenson, N. T. Yardimci, M. Veli, et al.",
+    "year": "2018",
+    "doi": "10.1126/science.aat8084",
+    "url": "https://doi.org/10.1126/science.aat8084"
+  },
+  "tseng2021neural": {
+    "citation": "E. Tseng, S. Colburn, J. Whitehead, L. Huang, et al., \"Neural nano-optics for high-quality thin lens imaging\", Nat. Commun., vol. 12, pp. 6493, 2021.",
+    "authors": "E. Tseng, S. Colburn, J. Whitehead, L. Huang, et al.",
+    "year": "2021",
+    "doi": "10.1038/s41467-021-26443-0",
+    "url": "https://doi.org/10.1038/s41467-021-26443-0"
   }
 }

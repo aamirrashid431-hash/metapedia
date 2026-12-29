@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs>
+    <marker id="a39b" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L7,4 L0,7 z" fill="#162647"/></marker>
+    <marker id="a39r" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L7,4 L0,7 z" fill="#8B2635"/></marker>
+    <marker id="a39g" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L7,4 L0,7 z" fill="#1B6B4A"/></marker>
+  </defs>
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Chiral vs. Faraday Round-Trip Physics</text>
+    <text x="178" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Pasteur chirality (κ, reciprocal) cancels on mirror return; Faraday (B₀) doubles!</text>
+    <!-- Top box: Reciprocal chiral optical activity -->
+    <rect x="14" y="46" width="328" height="106" rx="5" fill="#F4FAF6" stroke="#C3DDD0"/>
+    <text x="178" y="61" text-anchor="middle" font-size="6.3" font-weight="600" fill="#1B6B4A">1. Reciprocal Chiral Metasurface (n± = n ± κ, L09)</text>
+    <rect x="136" y="72" width="44" height="56" rx="4" fill="#DCEEE4" stroke="#1B6B4A" stroke-width="1.2"/>
+    <text x="158" y="97" text-anchor="middle" font-size="5.6" font-weight="600" fill="#1B6B4A">Chiral</text>
+    <text x="158" y="108" text-anchor="middle" font-size="5.0" fill="#162647">κ = κ′−jκ″</text>
+    <rect x="272" y="72" width="8" height="56" fill="#162647"/>
+    <text x="276" y="138" text-anchor="middle" font-size="4.6" fill="#475569">Mirror</text>
+    <!-- Forward arrow -->
+    <line x1="32" y1="86" x2="132" y2="86" stroke="#162647" stroke-width="1.4" marker-end="url(#a39b)"/>
+    <text x="82" y="81" text-anchor="middle" font-size="4.9" fill="#162647">LP (0°)</text>
+    <line x1="184" y1="86" x2="266" y2="86" stroke="#1B6B4A" stroke-width="1.4" marker-end="url(#a39g)"/>
+    <text x="225" y="81" text-anchor="middle" font-size="4.9" font-weight="600" fill="#1B6B4A">Rotated +θ</text>
+    <!-- Return arrow -->
+    <line x1="266" y1="112" x2="184" y2="112" stroke="#1B6B4A" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#a39g)"/>
+    <line x1="132" y1="112" x2="32" y2="112" stroke="#162647" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#a39b)"/>
+    <text x="82" y="124" text-anchor="middle" font-size="4.9" font-weight="600" fill="#162647">Net = 0° (unwinds!)</text>
+    <text x="178" y="146" text-anchor="middle" font-size="4.7" fill="#475569">Reciprocal CD = A_RCP − A_LCP &gt; 0 from differential loss (Im κ ≠ 0)</text>
+    <!-- Bottom box: Nonreciprocal Faraday gyrotropy -->
+    <rect x="14" y="164" width="328" height="108" rx="5" fill="#FDF6F6" stroke="#E8C6C9"/>
+    <text x="178" y="179" text-anchor="middle" font-size="6.3" font-weight="600" fill="#8B2635">2. Nonreciprocal Faraday Gyrotropy (B₀ bias, C42)</text>
+    <rect x="136" y="190" width="44" height="56" rx="4" fill="#F8E7E9" stroke="#8B2635" stroke-width="1.2"/>
+    <text x="158" y="214" text-anchor="middle" font-size="5.6" font-weight="600" fill="#8B2635">Ferrite</text>
+    <text x="158" y="225" text-anchor="middle" font-size="5.0" fill="#162647">B₀ ∥ k</text>
+    <rect x="272" y="190" width="8" height="56" fill="#162647"/>
+    <line x1="32" y1="204" x2="132" y2="204" stroke="#162647" stroke-width="1.4" marker-end="url(#a39b)"/>
+    <text x="82" y="199" text-anchor="middle" font-size="4.9" fill="#162647">LP (0°)</text>
+    <line x1="184" y1="204" x2="266" y2="204" stroke="#8B2635" stroke-width="1.4" marker-end="url(#a39r)"/>
+    <text x="225" y="199" text-anchor="middle" font-size="4.9" font-weight="600" fill="#8B2635">+45°</text>
+    <line x1="266" y1="230" x2="184" y2="230" stroke="#8B2635" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#a39r)"/>
+    <line x1="132" y1="230" x2="32" y2="230" stroke="#8B2635" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#a39r)"/>
+    <text x="82" y="243" text-anchor="middle" font-size="5.0" font-weight="600" fill="#8B2635">Net = +90° (doubles!)</text>
+    <text x="178" y="264" text-anchor="middle" font-size="4.7" fill="#475569">Breaks time-reversal symmetry → enables true optical/RF isolators!</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Cotton Effect: ORD vs. CD Dispersion</text>
+    <text x="185" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Kramers–Kronig pair: peak CD at resonance ω₀ coincides with ORD zero-crossing!</text>
+    <line x1="44" y1="141" x2="346" y2="141" stroke="#647182" stroke-width="0.9"/>
+    <line x1="44" y1="68" x2="44" y2="218" stroke="#94A3B8" stroke-width="1.0"/>
+    <line x1="195.0" y1="68" x2="195.0" y2="218" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="3,2"/>
+    <text x="39" y="81" text-anchor="end" font-size="4.8" fill="#475569">+1</text>
+    <text x="39" y="143" text-anchor="end" font-size="4.8" fill="#475569">0</text>
+    <text x="39" y="205" text-anchor="end" font-size="4.8" fill="#475569">−1</text>
+    <text x="15" y="142" text-anchor="middle" font-size="5.4" fill="#475569" transform="rotate(-90 15 142)">Normalized Response</text>
+    <text x="69.2" y="229" text-anchor="middle" font-size="4.9" fill="#475569">0.75</text>
+    <text x="195.0" y="229" text-anchor="middle" font-size="5.1" font-weight="600" fill="#162647">ω₀</text>
+    <text x="320.8" y="229" text-anchor="middle" font-size="4.9" fill="#475569">1.25</text>
+    <text x="195" y="240" text-anchor="middle" font-size="5.4" fill="#475569">Normalized Frequency ω / ω₀</text>
+    <polyline fill="none" stroke="#162647" stroke-width="2.0" points="44.0,125.1 46.5,124.8 49.0,124.4 51.6,124.1 54.1,123.7 56.6,123.4 59.1,123.0 61.6,122.6 64.1,122.2 66.7,121.8 69.2,121.3 71.7,120.9 74.2,120.4 76.7,119.9 79.2,119.4 81.7,118.9 84.3,118.4 86.8,117.8 89.3,117.2 91.8,116.6 94.3,116.0 96.8,115.3 99.4,114.6 101.9,113.9 104.4,113.2 106.9,112.4 109.4,111.6 112.0,110.7 114.5,109.8 117.0,108.9 119.5,107.9 122.0,106.9 124.5,105.8 127.1,104.7 129.6,103.5 132.1,102.3 134.6,101.0 137.1,99.7 139.6,98.3 142.1,96.8 144.7,95.3 147.2,93.8 149.7,92.2 152.2,90.6 154.7,88.9 157.2,87.4 159.8,85.8 162.3,84.5 164.8,83.3 167.3,82.4 169.8,82.0 172.4,82.2 174.9,83.1 177.4,85.2 179.9,88.5 182.4,93.4 184.9,100.0 187.4,108.3 190.0,118.2 192.5,129.3 195.0,141.0 197.5,152.7 200.0,163.6 202.5,173.3 205.1,181.4 207.6,187.9 210.1,192.7 212.6,196.2 215.1,198.4 217.6,199.6 220.2,200.0 222.7,199.9 225.2,199.4 227.7,198.5 230.2,197.4 232.8,196.2 235.3,194.9 237.8,193.6 240.3,192.2 242.8,190.9 245.3,189.5 247.9,188.2 250.4,187.0 252.9,185.7 255.4,184.6 257.9,183.4 260.4,182.3 262.9,181.3 265.5,180.3 268.0,179.3 270.5,178.4 273.0,177.5 275.5,176.6 278.1,175.8 280.6,175.0 283.1,174.3 285.6,173.6 288.1,172.9 290.6,172.2 293.1,171.6 295.7,171.0 298.2,170.4 300.7,169.8 303.2,169.3 305.7,168.8 308.3,168.3 310.8,167.8 313.3,167.3 315.8,166.9 318.3,166.4 320.8,166.0 323.3,165.6 325.9,165.2 328.4,164.8 330.9,164.5 333.4,164.1 335.9,163.8 338.5,163.4 341.0,163.1 343.5,162.8 346.0,162.5"/>
+    <polyline fill="none" stroke="#8B2635" stroke-width="2.0" stroke-dasharray="4,2" points="44.0,139.9 46.5,139.8 49.0,139.8 51.6,139.7 54.1,139.7 56.6,139.6 59.1,139.6 61.6,139.5 64.1,139.4 66.7,139.4 69.2,139.3 71.7,139.2 74.2,139.1 76.7,139.0 79.2,138.9 81.7,138.8 84.3,138.7 86.8,138.6 89.3,138.4 91.8,138.3 94.3,138.2 96.8,138.0 99.4,137.8 101.9,137.6 104.4,137.4 106.9,137.2 109.4,137.0 112.0,136.7 114.5,136.4 117.0,136.1 119.5,135.8 122.0,135.4 124.5,135.1 127.1,134.6 129.6,134.1 132.1,133.6 134.6,133.0 137.1,132.4 139.6,131.6 142.1,130.8 144.7,129.9 147.2,128.9 149.7,127.8 152.2,126.5 154.7,125.0 157.2,123.4 159.8,121.6 162.3,119.5 164.8,117.1 167.3,114.5 169.8,111.5 172.4,108.3 174.9,104.7 177.4,100.9 179.9,96.9 182.4,92.9 184.9,89.0 187.4,85.6 190.0,82.9 192.5,81.1 195.0,80.5 197.5,81.1 200.0,82.8 202.5,85.4 205.1,88.7 207.6,92.4 210.1,96.2 212.6,100.0 215.1,103.6 217.6,106.9 220.2,110.0 222.7,112.8 225.2,115.4 227.7,117.6 230.2,119.7 232.8,121.5 235.3,123.1 237.8,124.5 240.3,125.8 242.8,126.9 245.3,128.0 247.9,128.9 250.4,129.7 252.9,130.5 255.4,131.2 257.9,131.8 260.4,132.4 262.9,132.9 265.5,133.3 268.0,133.8 270.5,134.2 273.0,134.5 275.5,134.9 278.1,135.2 280.6,135.5 283.1,135.7 285.6,136.0 288.1,136.2 290.6,136.4 293.1,136.6 295.7,136.8 298.2,137.0 300.7,137.2 303.2,137.3 305.7,137.4 308.3,137.6 310.8,137.7 313.3,137.8 315.8,137.9 318.3,138.1 320.8,138.2 323.3,138.2 325.9,138.3 328.4,138.4 330.9,138.5 333.4,138.6 335.9,138.7 338.5,138.7 341.0,138.8 343.5,138.9 346.0,138.9"/>
+    <circle cx="195.0" cy="141" r="2.8" fill="#162647"/>
+    <text x="200.0" y="80" font-size="4.9" font-weight="600" fill="#8B2635">CD peak (Im κ max)</text>
+    <text x="114.5" y="102" text-anchor="end" font-size="4.9" font-weight="600" fill="#162647">ORD (+Re κ)</text>
+    <text x="275.5" y="190" font-size="4.9" font-weight="600" fill="#162647">ORD (−Re κ)</text>
+    <rect x="20" y="247" width="330" height="29" rx="4" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <line x1="30" y1="258" x2="48" y2="258" stroke="#162647" stroke-width="2.0"/>
+    <text x="52" y="260" font-size="4.8" fill="#162647">ORD θ = k₀ d Re(κ) (phase rotation)</text>
+    <line x1="186" y1="258" x2="204" y2="258" stroke="#8B2635" stroke-width="1.9" stroke-dasharray="4,2"/>
+    <text x="208" y="260" font-size="4.8" fill="#8B2635">CD = A_RCP − A_LCP (Im κ)</text>
+    <text x="185" y="272" text-anchor="middle" font-size="4.6" fill="#475569">10 GHz example (d=2 mm, κ=0.35−j0.18): θ_ORD = 8.41°, CD_A = +24.6% (T_LCP=94.3%, T_RCP=69.7%)</text>
+  </g>
+</svg>

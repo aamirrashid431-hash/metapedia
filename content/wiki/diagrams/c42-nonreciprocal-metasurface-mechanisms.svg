@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">The 3 Sole Ways to Break Reciprocity</text>
+    <text x="178" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Caloz et al. (PRAppl 2018): violate symmetry, linearity, or time-invariance!</text>
+    <!-- Card 1 -->
+    <rect x="14" y="46" width="328" height="68" rx="5" fill="#F4F7FC" stroke="#C8D6EA"/>
+    <text x="24" y="61" font-size="6.4" font-weight="600" fill="#1D4E89">1. Odd-Time-Reversal Bias (Magnetic / Ferrite / Graphene)</text>
+    <text x="24" y="75" font-size="5.3" fill="#162647">Polder μ tensor: μ_xy = −μ_yx = jκ_f ≠ μ_xy^T  (B₀ breaks T-symmetry)</text>
+    <text x="24" y="88" font-size="4.9" fill="#475569">Pros: LTI, passive (DC magnet), high power, zero harmonics.</text>
+    <text x="24" y="100" font-size="4.9" fill="#8B2635">Cons: Bulky magnets; weak magneto-optics at THz/visible; Snoek loss.</text>
+    <!-- Card 2 -->
+    <rect x="14" y="124" width="328" height="68" rx="5" fill="#F2F9F5" stroke="#BBDAC9"/>
+    <text x="24" y="139" font-size="6.4" font-weight="600" fill="#1B6B4A">2. Spatiotemporal Modulation (Time-Variant STC / Varactors)</text>
+    <text x="24" y="153" font-size="5.3" fill="#162647">Γ(x,t) = Γ(x − v_m t)  →  asymmetric (Δω, Δk_x) transitions!</text>
+    <text x="24" y="166" font-size="4.9" fill="#475569">Pros: Magnet-free PCB/CMOS, software-programmable isolation &amp; steering.</text>
+    <text x="24" y="178" font-size="4.9" fill="#8B2635">Cons: Needs external clock/pump power; unwanted harmonic sidebands.</text>
+    <!-- Card 3 -->
+    <rect x="14" y="202" width="328" height="70" rx="5" fill="#FBF8F1" stroke="#E0CFA8"/>
+    <text x="24" y="217" font-size="6.4" font-weight="600" fill="#6E5227">3. Nonlinearity + Spatial Asymmetry (Kerr / Varactor / Diode)</text>
+    <text x="24" y="231" font-size="5.3" fill="#162647">χ(E) = χ^(1) + χ^(3)|E|² with asymmetric Q-factors (Fano/resonator)</text>
+    <text x="24" y="244" font-size="4.9" fill="#475569">Pros: Magnet-free, self-biased (no external clock or DC supply).</text>
+    <text x="24" y="257" font-size="4.9" fill="#8B2635">Cons: Dynamic reciprocity (Shi 2015) breaks under simultaneous TX+RX!</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Audit Matrix &amp; Fake Nonreciprocity Traps</text>
+    <text x="185" y="34" text-anchor="middle" font-size="6.7" fill="#647182">True isolator requires S_21 ≠ S_12 for the SAME mode pair (Jalas et al. 2013)</text>
+    <!-- Comparison Table Graphic -->
+    <rect x="16" y="48" width="338" height="122" rx="5" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <rect x="16" y="48" width="338" height="22" rx="5" fill="#162647"/>
+    <text x="72" y="62" text-anchor="middle" font-size="5.3" font-weight="600" fill="#FCFBF9">Mechanism</text>
+    <text x="155" y="62" text-anchor="middle" font-size="5.3" font-weight="600" fill="#FCFBF9">Simul. TX+RX?</text>
+    <text x="234" y="62" text-anchor="middle" font-size="5.3" font-weight="600" fill="#FCFBF9">Harmonics?</text>
+    <text x="312" y="62" text-anchor="middle" font-size="5.3" font-weight="600" fill="#FCFBF9">L09 Violated?</text>
+    <!-- Rows -->
+    <text x="24" y="86" font-size="5.1" font-weight="600" fill="#1D4E89">YIG Ferrite (B₀)</text>
+    <text x="155" y="86" text-anchor="middle" font-size="5.0" font-weight="600" fill="#1B6B4A">YES (LTI)</text>
+    <text x="234" y="86" text-anchor="middle" font-size="5.0" fill="#1B6B4A">None</text>
+    <text x="312" y="86" text-anchor="middle" font-size="5.0" font-weight="600" fill="#1B6B4A">TRUE</text>
+    <line x1="22" y1="94" x2="348" y2="94" stroke="#E2E8F0"/>
+    <text x="24" y="109" font-size="5.1" font-weight="600" fill="#1B6B4A">STC Time-Mod.</text>
+    <text x="155" y="109" text-anchor="middle" font-size="5.0" font-weight="600" fill="#1B6B4A">YES (LTV)</text>
+    <text x="234" y="109" text-anchor="middle" font-size="5.0" fill="#6E5227">f₀ + m f_m</text>
+    <text x="312" y="109" text-anchor="middle" font-size="5.0" font-weight="600" fill="#1B6B4A">TRUE</text>
+    <line x1="22" y1="117" x2="348" y2="117" stroke="#E2E8F0"/>
+    <text x="24" y="132" font-size="5.1" font-weight="600" fill="#6E5227">Kerr Nonlinear</text>
+    <text x="155" y="132" text-anchor="middle" font-size="5.0" font-weight="600" fill="#8B2635">NO (Dyn.Rec.)</text>
+    <text x="234" y="132" text-anchor="middle" font-size="5.0" fill="#6E5227">3f₀ / IMD</text>
+    <text x="312" y="132" text-anchor="middle" font-size="5.0" font-weight="600" fill="#6E5227">CONDITIONAL</text>
+    <line x1="22" y1="140" x2="348" y2="140" stroke="#E2E8F0"/>
+    <text x="24" y="156" font-size="5.1" font-weight="600" fill="#8B2635">Chiral AT / Ω-Bian.</text>
+    <text x="155" y="156" text-anchor="middle" font-size="5.0" fill="#8B2635">N/A (S = Sᵀ)</text>
+    <text x="234" y="156" text-anchor="middle" font-size="5.0" fill="#475569">None</text>
+    <text x="312" y="156" text-anchor="middle" font-size="5.0" font-weight="600" fill="#8B2635">FALSE (Trap!)</text>
+    <!-- Red flag alert box -->
+    <rect x="16" y="182" width="338" height="90" rx="5" fill="#FDF6F6" stroke="#E8C6C9"/>
+    <text x="185" y="199" text-anchor="middle" font-size="6.4" font-weight="600" fill="#8B2635">Classic Paper-Review Red Flags ("Fake Isolators")</text>
+    <text x="26" y="216" font-size="5.1" fill="#162647">• Asymmetric Transmission (C40): T_xy^+ ≠ T_xy^−, yet T_xy^+ = T_yx^− (S = Sᵀ holds!).</text>
+    <text x="26" y="231" font-size="5.1" fill="#162647">• Ω-Bianisotropy (C06): R^+ ≠ R^− (one-sided absorber), yet T^+ = T^− strictly!</text>
+    <text x="26" y="246" font-size="5.1" fill="#162647">• Nonlinear Isolators: Forward high-power pulse opens the gate for reverse noise too!</text>
+    <text x="26" y="261" font-size="4.9" font-weight="600" fill="#8B2635">Always test full 2N×2N scattering matrix S ≠ Sᵀ under simultaneous excitation!</text>
+  </g>
+</svg>

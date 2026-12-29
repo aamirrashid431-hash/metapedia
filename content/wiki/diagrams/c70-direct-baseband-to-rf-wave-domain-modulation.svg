@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs>
+    <marker id="a70b" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L7,4 L0,7 z" fill="#162647"/></marker>
+    <marker id="a70g" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L7,4 L0,7 z" fill="#1B6B4A"/></marker>
+  </defs>
+  <rect width="780" height="330" fill="#FCFBF9" rx="8"/>
+  <g transform="translate(20,22)">
+    <rect x="0" y="0" width="356" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="178" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">RF-Chain-Free Direct-Modulation TX</text>
+    <text x="178" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Replaces DACs, I/Q mixers &amp; phase shifters with 1 FPGA + 1-bit TDCM!</text>
+    <!-- Legacy chain -->
+    <rect x="14" y="46" width="328" height="44" rx="5" fill="#FDF6F6" stroke="#E8C6C9"/>
+    <text x="24" y="60" font-size="5.6" font-weight="600" fill="#8B2635">Conventional Superheterodyne TX (Complex &amp; Power-Hungry)</text>
+    <text x="178" y="77" text-anchor="middle" font-size="5.1" fill="#475569">Bits → DAC (I/Q) → I/Q Mixer + LO → Filter → PA → Phase Shifters → Array</text>
+    <!-- Direct Metasurface TX -->
+    <rect x="14" y="100" width="328" height="94" rx="5" fill="#F2F9F5" stroke="#BBDAC9"/>
+    <text x="178" y="114" text-anchor="middle" font-size="6.0" font-weight="600" fill="#1B6B4A">Direct Baseband-to-RF Wave-Domain TX (Zhang &amp; Cui 2021)</text>
+    <rect x="24" y="124" width="66" height="32" rx="4" fill="#162647"/>
+    <text x="57" y="138" text-anchor="middle" font-size="5.2" font-weight="600" fill="#FCFBF9">FPGA</text>
+    <text x="57" y="149" text-anchor="middle" font-size="4.6" fill="#DCE8F4">Bits → (d, t₀)</text>
+    <line x1="92" y1="140" x2="128" y2="140" stroke="#162647" stroke-width="1.5" marker-end="url(#a70b)"/>
+    <rect x="132" y="122" width="90" height="36" rx="4" fill="#DCEEE4" stroke="#1B6B4A" stroke-width="1.3"/>
+    <text x="177" y="137" text-anchor="middle" font-size="5.3" font-weight="600" fill="#1B6B4A">1-Bit PIN TDCM</text>
+    <text x="177" y="149" text-anchor="middle" font-size="4.6" fill="#162647">Γ(t) ∈ &#x7B;−1, +1&#x7D;</text>
+    <line x1="177" y1="178" x2="177" y2="161" stroke="#647182" stroke-width="1.4" marker-end="url(#a70b)"/>
+    <text x="177" y="187" text-anchor="middle" font-size="4.8" fill="#475569">Single CW Feed Horn (f₀ = 28 GHz)</text>
+    <line x1="224" y1="140" x2="262" y2="140" stroke="#1B6B4A" stroke-width="1.8" marker-end="url(#a70g)"/>
+    <rect x="266" y="122" width="68" height="36" rx="4" fill="#FFFFFF" stroke="#1B6B4A"/>
+    <text x="300" y="137" text-anchor="middle" font-size="5.1" font-weight="600" fill="#1B6B4A">16-QAM RF</text>
+    <text x="300" y="149" text-anchor="middle" font-size="4.6" fill="#162647">at f₀ + f_m</text>
+    <!-- Formula card -->
+    <rect x="14" y="204" width="328" height="68" rx="5" fill="#F8F9FC" stroke="#DCE3EE"/>
+    <text x="178" y="220" text-anchor="middle" font-size="6.1" font-weight="600" fill="#162647">Exact 1-Bit +1st Harmonic Constellation Synthesis</text>
+    <text x="178" y="238" text-anchor="middle" font-size="6.0" font-weight="600" fill="#1B6B4A">a_+1(d, t₀) = (2/π) sin(π d) · exp(−j 2π t₀ / T₀)</text>
+    <text x="178" y="254" text-anchor="middle" font-size="5.0" fill="#475569">Duty cycle d ∈ (0, 0.5] sets ring radius |a_+1|; cyclic delay t₀ sets phase ∠a_+1!</text>
+    <text x="178" y="265" text-anchor="middle" font-size="4.7" fill="#8B2635">Trade-off: max 40.5% (+1) efficiency; unused m = 0, −1, ±3 harmonics need filtering.</text>
+  </g>
+  <g transform="translate(390,22)">
+    <rect x="0" y="0" width="370" height="286" rx="6" fill="#FFFFFF" stroke="#E6E3DC"/>
+    <text x="185" y="21" text-anchor="middle" font-size="10.2" font-weight="600" fill="#162647">Synthesized 16-QAM Harmonic Constellation</text>
+    <text x="185" y="34" text-anchor="middle" font-size="6.7" fill="#647182">Three concentric duty-cycle rings inside disk |a_+1| ≤ 2/π = 0.637</text>
+    <!-- Concentric rings -->
+    <circle cx="185" cy="144" r="87.0" fill="none" stroke="#1B6B4A" stroke-width="0.9" stroke-dasharray="3,2"/>
+    <circle cx="185" cy="144" r="64.8" fill="none" stroke="#162647" stroke-width="0.9" stroke-dasharray="3,2"/>
+    <circle cx="185" cy="144" r="29.0" fill="none" stroke="#8B2635" stroke-width="0.9" stroke-dasharray="3,2"/>
+    <!-- Axes -->
+    <line x1="82" y1="144" x2="288" y2="144" stroke="#94A3B8" stroke-width="0.9"/>
+    <line x1="185" y1="48" x2="185" y2="236" stroke="#94A3B8" stroke-width="0.9"/>
+    <text x="294" y="146" font-size="5.3" font-weight="600" fill="#162647">Re(a_+1)</text>
+    <text x="189" y="54" font-size="5.3" font-weight="600" fill="#162647">Im(a_+1)</text>
+    <circle cx="123.5" cy="205.5" r="3.6" fill="#1B6B4A"/><circle cx="123.5" cy="164.5" r="3.6" fill="#162647"/><circle cx="123.5" cy="123.5" r="3.6" fill="#162647"/><circle cx="123.5" cy="82.5" r="3.6" fill="#1B6B4A"/><circle cx="164.5" cy="205.5" r="3.6" fill="#162647"/><circle cx="164.5" cy="164.5" r="3.6" fill="#8B2635"/><circle cx="164.5" cy="123.5" r="3.6" fill="#8B2635"/><circle cx="164.5" cy="82.5" r="3.6" fill="#162647"/><circle cx="205.5" cy="205.5" r="3.6" fill="#162647"/><circle cx="205.5" cy="164.5" r="3.6" fill="#8B2635"/><circle cx="205.5" cy="123.5" r="3.6" fill="#8B2635"/><circle cx="205.5" cy="82.5" r="3.6" fill="#162647"/><circle cx="246.5" cy="205.5" r="3.6" fill="#1B6B4A"/><circle cx="246.5" cy="164.5" r="3.6" fill="#162647"/><circle cx="246.5" cy="123.5" r="3.6" fill="#162647"/><circle cx="246.5" cy="82.5" r="3.6" fill="#1B6B4A"/>
+    <text x="278" y="76" font-size="4.7" font-weight="600" fill="#1B6B4A">Outer: d = 0.500</text>
+    <text x="278" y="86" font-size="4.6" fill="#1B6B4A">(40.5% power)</text>
+    <text x="278" y="108" font-size="4.7" font-weight="600" fill="#162647">Mid: d = 0.268</text>
+    <text x="278" y="118" font-size="4.6" fill="#162647">(22.5% power)</text>
+    <text x="278" y="178" font-size="4.7" font-weight="600" fill="#8B2635">Inner: d = 0.108</text>
+    <text x="278" y="188" font-size="4.6" fill="#8B2635">(4.5% power)</text>
+    <rect x="20" y="246" width="330" height="30" rx="4" fill="#FBF1DE" stroke="#E0CFA8"/>
+    <text x="185" y="259" text-anchor="middle" font-size="5.0" font-weight="600" fill="#6E5227">Avg. 16-QAM +1st harmonic power: 22.5% (PAPR = 2.55 dB) with 1-bit PINs!</text>
+    <text x="185" y="270" text-anchor="middle" font-size="4.6" fill="#475569">28 GHz + f_m = 1 MHz: timing jitter Δt₀ ≤ 5 ns keeps phase error &lt; 1.8° (&lt; 3% EVM).</text>
+  </g>
+</svg>
