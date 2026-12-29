@@ -11,7 +11,7 @@ track: 'Track B — Included'
 module: 'Module 4: 6G RIS, Coding, Space-Time & CMA Antennas'
 status: 'complete'
 last_updated: '2026-12-28'
-summary: 'Replaces continuous analog meta-atoms with discrete b-bit digital coding words ('0'/'1', '00'–'11') driven by FPGA shift registers, linking Shannon spatial entropy directly to far-field beam steering vs. diffuse scattering.'
+summary: 'Replaces continuous analog meta-atoms with discrete b-bit digital coding words (''0''/''1'', ''00''–''11'') driven by FPGA shift registers, linking Shannon spatial entropy directly to far-field beam steering vs. diffuse scattering.'
 core_equation: 'H_1 = -\sum_{i=1}^{2^b} p_i\log_2 p_i, \qquad \phi_k = \frac{2\pi k}{2^b}\;\;(k = 0,\dots,2^b - 1)'
 prerequisites: ['C02', 'C22', 'C50']
 related_concepts: ['C62', 'C63', 'C66', 'C68']

@@ -77,7 +77,7 @@ Define normalized sheet resistance $x = R_s / \eta_0$ ($\eta_0 = 376.73\;\Omega$
 
 For a free-standing ITO film vs. a $\lambda_d/4$ PEC-backed Salisbury screen:
 
-| Sheet Resistance $R_s$ | $x = R_s/\eta_0$ | Free-Standing $\|R\|^2$ / $\|T\|^2$ / $A$ | PEC-Backed $A_{\text{PEC}}$ |
+| Sheet Resistance $R_s$ | $x = R_s/\eta_0$ | Free-Standing $|R|^2$ / $|T|^2$ / $A$ | PEC-Backed $A_{\text{PEC}}$ |
 | :---: | :---: | :---: | :---: |
 | **$37.7\;\Omega/\text{sq}$** | $0.10$ | $69.4\%$ / $2.8\%$ / $27.8\%$ | $33.1\%$ |
 | **$94.2\;\Omega/\text{sq}$** | $0.25$ | $44.4\%$ / $11.1\%$ / $44.4\%$ | $64.0\%$ |

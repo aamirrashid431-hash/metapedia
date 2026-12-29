@@ -2,7 +2,7 @@
 id: 'C64'
 type: 'concept'
 slug: 'tunable-functional-materials-vo2-gst-graphene-liquid-crystals'
-title: 'Tunable Functional Materials (\text{VO}_2, GST, Graphene, Liquid Crystals)'
+title: 'Tunable Functional Materials (VO₂, GST, Graphene, Liquid Crystals)'
 short_title: 'Tunable Functional Materials…'
 domain: 'Domain 7: Active, Programmable, Space-Time & 6G RIS Theory'
 priority: 'Recommended'
@@ -30,7 +30,7 @@ aliases: ['Tunable Metasurface Materials', 'VO2 Metasurfaces', 'GST Phase-Change
 
 - **Why lumped switches fail above ~60 GHz:** Package inductance ($L_p \sim 0.1\text{–}0.5\;\text{nH}$) and parasitic capacitance ($C_p \sim 30\text{–}100\;\text{fF}$) self-resonate below sub-THz bands, forcing designers to tune the *constitutive material itself* directly inside the meta-atom gap or substrate [@abdelraouf2022].
 - **Four distinct switching mechanisms:**
-  1. **$\text{VO}_2$ (volatile MIT):** Crossing the critical temperature $T_c \approx 68\,^\circ\text{C}$ collapses the insulating monoclinic bandgap into a rutile metallic phase, jumping conductivity by $\sim 10^4\times$ (ideal for THz/IR amplitude switches and reconfigurable absorbers; thermal speed $\mu\text{s–ms}$, ultrafast optical pump $\text{ps}$).
+  1. **$\text{VO}_2$ (volatile MIT):** Crossing the critical temperature $T_c \approx 68\,{}^\circ\text{C}$ collapses the insulating monoclinic bandgap into a rutile metallic phase, jumping conductivity by $\sim 10^4\times$ (ideal for THz/IR amplitude switches and reconfigurable absorbers; thermal speed $\mu\text{s–ms}$, ultrafast optical pump $\text{ps}$).
   2. **$\text{GST} / \text{GSST}$ (non-volatile phase change):** Laser or Joule heating pulses quench between amorphous ($a$) and crystalline ($c$) states with giant index contrast $\Delta n \approx 1.5\text{–}2.5$ in the near/mid-IR. Once switched, state retention requires **$0\;\text{W}$ static power**!
   3. **Graphene (volatile electrostatic gating):** Gate bias $V_g$ shifts the Fermi level / chemical potential $\mu_c$, continuously tuning the complex surface conductivity $\sigma_g(\omega, \mu_c)$ at $\text{ps–ns}$ RC-limited speeds in THz and mid-IR bands.
   4. **Liquid crystals (volatile birefringence):** Low-frequency AC bias ($V_{\text{AC}} \sim 1\text{–}10\;\text{V}$) rotates rod-like molecules inside a thin cavity ($5\text{–}50\;\mu\text{m}$), tuning effective permittivity continuously from $\varepsilon_\perp$ to $\varepsilon_\parallel$ ($\Delta\varepsilon_r \approx 0.6\text{–}1.0$ at mmWave, $\Delta n \approx 0.2$ optical) with minimal static power but slow $10\text{–}500\;\text{ms}$ response [@wang2023].
@@ -59,7 +59,7 @@ $$
 \varepsilon_{\text{eff}}(\theta_{\text{tilt}}) = \frac{\varepsilon_\parallel \varepsilon_\perp}{\varepsilon_\perp \cos^2\theta_{\text{tilt}} + \varepsilon_\parallel \sin^2\theta_{\text{tilt}}}, \qquad \Delta n_{\text{LC}} = \sqrt{\varepsilon_\parallel} - \sqrt{\varepsilon_\perp}
 $$
 
-For **$\text{VO}_2$**, the metallic state follows a lossy Drude dispersion $\varepsilon_m(\omega) = \varepsilon_\infty - \omega_p^2 / (\omega^2 - j\gamma\omega)$ (with $\operatorname{Im}(\varepsilon_m) \le 0$ under $e^{+j\omega t}$), while mixed-domain intermediate states near $68\,^\circ\text{C}$ are commonly approximated with Bruggeman effective-medium theory [@abdelraouf2022].
+For **$\text{VO}_2$**, the metallic state follows a lossy Drude dispersion $\varepsilon_m(\omega) = \varepsilon_\infty - \omega_p^2 / (\omega^2 - j\gamma\omega)$ (with $\operatorname{Im}(\varepsilon_m) \le 0$ under $e^{+j\omega t}$), while mixed-domain intermediate states near $68\,{}^\circ\text{C}$ are commonly approximated with Bruggeman effective-medium theory [@abdelraouf2022].
 
 ### 2. SI Symbol & Parameter Table
 
@@ -69,20 +69,20 @@ For **$\text{VO}_2$**, the metallic state follows a lossy Drude dispersion $\var
 | $\mu_c$ | Graphene chemical potential | $\text{J}$ (or $\text{eV}$) | $0.05\text{–}0.8\;\text{eV}$ |
 | $\Gamma = 1/\tau$ | Carrier scattering rate | $\text{s}^{-1}$ | $10^{12}\text{–}10^{13}\;\text{s}^{-1}$ |
 | $\Delta n$ | Optical refractive-index shift | $1$ | $0.2$ (LC), $1.5\text{–}2.5$ (GST) |
-| $T_c$ | $\text{VO}_2$ MIT critical temperature | $\text{K}$ (or $^\circ\text{C}$) | $\approx 341\;\text{K}$ ($68\,^\circ\text{C}$) |
+| $T_c$ | $\text{VO}_2$ MIT critical temperature | $\text{K}$ (or $^\circ\text{C}$) | $\approx 341\;\text{K}$ ($68\,{}^\circ\text{C}$) |
 
 ## Regime of Validity & Physical Limits
 
 - **Loss–modulation trade-off ([[L09]], [[C65]]):** Large tuning depth generally couples to increased resistive loss near resonance. Conventional $\text{GST}$ suffers noticeable absorption at $\lambda = 1.55\;\mu\text{m}$ in the crystalline phase, motivating low-loss alloys like $\text{GSST}$ or $\text{Sb}_2\text{S}_3$/$\text{Sb}_2\text{Se}_3$ [@abdelraouf2022].
 - **Phase-quantization vs. continuous bias ([[L10]]):** Continuous LC/graphene/$\text{VO}_2$ tuning can approach analog phase control without 1-bit twin lobes—provided thermal hysteresis ($\text{VO}_2$) or amplitude–phase coupling ([[C65]]) does not collapse usable states to discrete high/low contrast.
 - **RC speed & aperture scaling ([[L14]]):** Gating large-area graphene arrays introduces parasitic gate-oxide capacitance $C_g$, lowering modulation bandwidth $f_{3\text{dB}} = (2\pi R_s C_g)^{-1}$ well below intrinsic carrier relaxation.
-- **Thermal drift & endurance:** $\text{VO}_2$ exhibits a $\sim 5\text{–}10\,^\circ\text{C}$ hysteresis loop requiring closed-loop thermal control for multi-level states; $\text{GST}$ cycling endurance degrades above $\sim 10^6\text{–}10^8$ melt–quench pulses if over-heated.
+- **Thermal drift & endurance:** $\text{VO}_2$ exhibits a $\sim 5\text{–}10\,{}^\circ\text{C}$ hysteresis loop requiring closed-loop thermal control for multi-level states; $\text{GST}$ cycling endurance degrades above $\sim 10^6\text{–}10^8$ melt–quench pulses if over-heated.
 
 ## Design Guidelines & Engineering Trade-offs
 
 | Platform | Primary Band | Switching Speed | Volatility | Key Strength | Primary Bottleneck |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **$\text{VO}_2$** | THz / IR | $\mu\text{s–ms}$ (thermal); $\text{ps}$ (optical) | Volatile ($68\,^\circ\text{C}$) | Giant $\sim 10^4\times$ $\sigma$ contrast | Continuous heater power, hysteresis |
+| **$\text{VO}_2$** | THz / IR | $\mu\text{s–ms}$ (thermal); $\text{ps}$ (optical) | Volatile ($68\,{}^\circ\text{C}$) | Giant $\sim 10^4\times$ $\sigma$ contrast | Continuous heater power, hysteresis |
 | **$\text{GST} / \text{GSST}$** | Near- / Mid-IR | $10\;\text{ns–}\mu\text{s}$ | **Non-volatile** | $0\;\text{W}$ hold, $\Delta n \approx 1.5\text{–}2.5$ | Thermal reset energy, crystalline loss |
 | **Graphene** | THz / Mid-IR | $\text{ps–ns}$ (RC-limited) | Volatile ($V_g$) | Fast continuous electrostatic tuning | Sheet loss ($\Gamma$), small $1\text{–}2\%$ single-pass modulation |
 | **Liquid Crystal** | mmWave–Optical | $10\text{–}500\;\text{ms}$ | Volatile ($V_{\text{AC}}$) | Low-cost large panels, $\Delta\varepsilon_r \approx 0.6$ | Slow millisecond switching |

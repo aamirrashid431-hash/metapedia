@@ -47,7 +47,7 @@ $$
 \mathbf{m} \;=\; \frac{1}{2}\int_V \mathbf{r}\times\mathbf{J}(\mathbf{r})\,d^3r
 $$
 
-When particle size grows comparable to $\lambda_0/2$ (common in Si nanodisks), higher-order spherical-Bessel terms combine the Cartesian electric dipole $\mathbf{p}$ with the toroidal dipole $\mathbf{T} = \frac{1}{10c_0}\int_V [(\mathbf{r}\cdot\mathbf{J})\mathbf{r} - 2r^2\mathbf{J}]\,d^3r$ into the exact total electric dipole $\mathbf{p}_{\text{tot}} \approx \mathbf{p} + j k_0 \mathbf{T}$ (under $e^{+j\omega t}$; replace $+j \to -i$ in $e^{-i\omega t}$ optics papers), whose destructive interference ($\mathbf{p} = -j k_0 \mathbf{T}$) forms a non-radiating **anapole** ([[C13]]) [@miroshnichenko2015; @alaee2018].
+When particle size grows comparable to $\lambda_0/2$ (common in Si nanodisks), higher-order spherical-Bessel terms combine the Cartesian electric dipole $\mathbf{p}$ with the toroidal dipole $\mathbf{T} = \frac{1}{10c_0}\int_V [(\mathbf{r}\cdot\mathbf{J})\mathbf{r} - 2r^2\mathbf{J}]\,d^3r$ into the exact total electric dipole $\mathbf{p}_{\text{tot}} \approx \mathbf{p} - j k_0 \mathbf{T}$ (under $e^{+j\omega t}$; substituting $-j \to +i$ gives $\mathbf{p} + i k_0 \mathbf{T}$ in $e^{-i\omega t}$ optics papers), whose destructive interference ($\mathbf{p} = +j k_0 \mathbf{T}$) forms a non-radiating **anapole** ([[C13]]) [@miroshnichenko2015; @alaee2018].
 
 In the far field ($k_0 r \gg 1$), the scattered electric field from collocated $\mathbf{p}$ and $\mathbf{m}$ is:
 

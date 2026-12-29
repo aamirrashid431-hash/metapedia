@@ -60,6 +60,7 @@ body {
   color: var(--ink-primary);
   font-family: var(--font-sans);
   line-height: 1.65;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -1204,6 +1205,7 @@ pre code {
   padding: 2.1rem 2.35rem;
   box-shadow: var(--shadow-soft);
   min-width: 0;
+  overflow-x: clip;
 }
 
 .article-header {
@@ -1857,7 +1859,10 @@ pre code {
     max-width: none;
   }
   .wiki-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .wiki-grid > * {
+    min-width: 0;
   }
   .infobox {
     position: static;
@@ -1867,7 +1872,7 @@ pre code {
     padding: 1.35rem 1.2rem;
   }
   .concept-grid, .az-list, .flagship-grid, .limits-grid, .prev-next-nav {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

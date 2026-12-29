@@ -229,8 +229,8 @@ function renderInline(text, ctx) {
     return stash(`$${escapeHtml(expr)}$`);
   });
 
-  // 3. Protect wiki-links [[ID]] or [[ID|Label]]
-  s = s.replace(/\[\[([A-Za-z]\d+)(?:\|([^\]]+))?\]\]/g, (_, rawId, label) => {
+  // 3. Protect wiki-links [[ID]] or [[ID|Label]] (including table-escaped [[ID\|Label]])
+  s = s.replace(/\[\[([A-Za-z]\d+)(?:\\?\|([^\]]+))?\]\]/g, (_, rawId, label) => {
     const id = rawId.toUpperCase();
     const target = entryMap.get(id);
     if (!target) {
@@ -278,8 +278,8 @@ function renderInline(text, ctx) {
     return `<a href="${resolvedUrl}"${attrs}>${label}</a>`;
   });
 
-  // 7. Bold and italic
-  s = s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  // 7. Bold (supporting nested *italic*) and italic
+  s = s.replace(/\*\*((?:(?!\*\*).)+)\*\*/g, "<strong>$1</strong>");
   s = s.replace(/\*([^*]+)\*/g, "<em>$1</em>");
 
   // 8. Restore stashed tokens
@@ -367,7 +367,13 @@ function renderMarkdown(md, ctx) {
       const plain = content.replace(/[*`[\]]/g, "").replace(/\|/g, " ");
       const id = slugify(plain) || `sec-${toc.length + 1}`;
       if (level === 2 || level === 3) {
-        toc.push({ level, id, text: plain.replace(/\$[^$]*\$/g, (m) => m.slice(1, -1)) });
+        const tocText = content
+          .replace(/\[\[([A-Za-z]\d+)(?:\\?\|([^\]]+))?\]\]/g, (_, rawId, lbl) => (lbl ? lbl.trim() : rawId.toUpperCase()))
+          .replace(/\[((?:@[a-zA-Z0-9_-]+(?:\s*[;,]\s*)?)+)\]/g, "")
+          .replace(/\*\*((?:(?!\*\*).)+)\*\*/g, "$1")
+          .replace(/`([^`]+)`/g, "$1")
+          .trim();
+        toc.push({ level, id, text: tocText });
       }
       out.push(`<h${level} id="${id}">${renderInline(content, ctx)}</h${level}>`);
       i++;
@@ -392,7 +398,7 @@ function renderMarkdown(md, ctx) {
           .filter(Boolean)
           .map((p) => `<p>${renderInline(p.replace(/\n/g, " "), ctx)}</p>`)
           .join("");
-        out.push(`<div class="callout callout-${kind}"><div class="callout-title">${escapeHtml(title)}</div>${inner}</div>`);
+        out.push(`<div class="callout callout-${kind}"><div class="callout-title">${renderInline(title, ctx)}</div>${inner}</div>`);
       } else {
         const inner = qLines
           .join("\n")
@@ -521,6 +527,7 @@ function pageShell({ title, description, canonicalPath, depthPrefix, activeNav, 
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@${KATEX_VER}/dist/katex.min.css" crossorigin="anonymous" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23162647'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='38' font-weight='600' fill='%23FAF9F6'%3EM%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="${depthPrefix}assets/wiki.css" />
   ${jsonLdScript}
 </head>
@@ -1187,7 +1194,11 @@ function main() {
 
         <div class="progress-banner">
           <div class="progress-text">
-            <strong>${completeEntries.length} / ${entries.length} Complete</strong> (${pct}%) · ${baselineCount} baseline quick-reference entries expanding at 6 pages/day
+            <strong>${completeEntries.length} / ${entries.length} Complete</strong> (${pct}%) · ${
+              baselineCount === 0
+                ? `All ${concepts.length} theoretical concepts &amp; ${limits.length} physical limits published at flagship depth`
+                : `${baselineCount} baseline quick-reference entries expanding at 6 pages/day`
+            }
           </div>
           <div class="progress-bar-wrap" aria-label="Encyclopedia completion progress">
             <div class="progress-bar-fill" style="width:${Math.max(2, pct)}%"></div>

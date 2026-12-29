@@ -46,7 +46,7 @@ Let any $N$-port linear, time-invariant (LTI) metasurface, antenna array, or per
 
 ## Physical Origin & Proof Sketch
 
-### 1. Lorentz Reaction Derivation (`e^{+j\omega t}`)
+### 1. Lorentz Reaction Derivation ($e^{+j\omega t}$)
 Take two independent time-harmonic electromagnetic states $(\mathbf{E}_1, \mathbf{H}_1)$ driven by $(\mathbf{J}_1, \mathbf{M}_1)$ and $(\mathbf{E}_2, \mathbf{H}_2)$ driven by $(\mathbf{J}_2, \mathbf{M}_2)$ at the same frequency $\omega$ in Maxwell's curl equations ($\nabla\times\mathbf{E} = -j\omega\mathbf{B} - \mathbf{M}$ and $\nabla\times\mathbf{H} = +j\omega\mathbf{D} + \mathbf{J}$). Applying the vector identity $\nabla\cdot(\mathbf{A}\times\mathbf{B}) = \mathbf{B}\cdot(\nabla\times\mathbf{A}) - \mathbf{A}\cdot(\nabla\times\mathbf{B})$ to the cross-flux $\mathbf{E}_1\times\mathbf{H}_2 - \mathbf{E}_2\times\mathbf{H}_1$ gives:
 
 $$
